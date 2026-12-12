@@ -1,3 +1,4 @@
+import { featuredLeather } from "@/data/featured-leather";
 import { Hero } from "@/components/home/Hero";
 import { StatsBar } from "@/components/home/StatsBar";
 import { Divisions } from "@/components/home/Divisions";
@@ -22,7 +23,7 @@ export default function Home() {
       <Hero />
       <StatsBar />
       <Divisions />
-      <FeaturedLeather />
+      <FeaturedLeather products={featuredLeather} />
       <RiceShowcase />
       <SaltShowcase />
       <AboutTeaser />

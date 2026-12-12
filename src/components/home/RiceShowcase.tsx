@@ -4,7 +4,7 @@ import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Placeholder } from "@/components/ui/Placeholder";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
-import { riceVarieties } from "@/data/rice";
+import { homeRiceVarieties as riceVarieties, riceHomeSpecRows } from "@/data/rice";
 
 export function RiceShowcase() {
   const [i, setI] = useState(0);
@@ -67,7 +67,7 @@ export function RiceShowcase() {
               <h3 className="font-display text-3xl font-bold">{v.name}</h3>
               <p className="mt-2 text-ink/70">{v.tagline}</p>
               <dl className="mt-6 divide-y divide-rice/20 rounded-[14px] bg-white px-5 shadow-sm">
-                {v.specs.map((s, n) => (
+                {riceHomeSpecRows(v).map((s, n) => (
                   <div
                     key={s.label}
                     className="grid animate-[spec-in_0.4s_var(--ease-premium)_both] grid-cols-[8rem_1fr] gap-3 py-3.5 text-sm"

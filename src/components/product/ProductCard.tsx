@@ -1,7 +1,8 @@
 "use client";
 import Image from "next/image";
 import { Eye } from "lucide-react";
-import { colourHex, type FeaturedLeather } from "@/data/featured-leather";
+import { colourHex } from "@/data/colours";
+import type { FeaturedLeather } from "@/data/featured-leather";
 import { absUrl } from "@/lib/urls";
 import { AddToInquiryButton } from "@/components/inquiry/AddToInquiryButton";
 import { WhatsAppButton } from "@/components/inquiry/WhatsAppButton";

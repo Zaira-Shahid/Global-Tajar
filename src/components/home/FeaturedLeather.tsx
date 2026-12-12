@@ -7,9 +7,9 @@ import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { ProductCard } from "@/components/product/ProductCard";
 import { QuickView } from "@/components/product/QuickView";
-import { featuredLeather, type FeaturedLeather as P } from "@/data/featured-leather";
+import type { FeaturedLeather as P } from "@/data/featured-leather";
 
-export function FeaturedLeather() {
+export function FeaturedLeather({ products: featuredLeather }: { products: P[] }) {
   const [emblaRef, embla] = useEmblaCarousel({ align: "start", dragFree: false, containScroll: "trimSnaps" });
   const [canPrev, setPrev] = useState(false);
   const [canNext, setNext] = useState(true);

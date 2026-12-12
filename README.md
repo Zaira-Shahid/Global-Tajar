@@ -26,3 +26,22 @@ See [.env.example](.env.example): `RESEND_API_KEY`, `QUOTE_TO_EMAILS`, `TURNSTIL
 ## Images
 
 Real images only, via `shop()` (Shopify CDN) and `gt()` (globaltajar.com). Missing photos use labelled placeholders marked `TODO(client-photo)`.
+
+## Data (Phase 3)
+
+| File | What it is |
+|---|---|
+| `src/data/leather.json` | Generated: 75 leather styles / 161 colour variants (images as Shopify file names — use `shop()`). |
+| `src/data/leather.ts` | Typed loader, B2B defaults (MOQ, lead time, customisation, packaging), `getStyle`, `stylesInCategory`, `oldHandleRedirects`. |
+| `src/data/leather-categories.ts` | The 8 B2B categories and sub-categories (brief §6.1). |
+| `src/data/rice.ts`, `salt.ts` | Rice varieties/specs and salt categories/grades (brief §7–§8). `null` = "On request". |
+| `team.ts`, `faq.ts`, `timeline.ts`, `certifications.ts`, `countries.ts` | Site content from the current site + brief. |
+
+Regenerate the leather catalogue (needs internet; reads `hidesleather.com` product JSON, never prices/stock/reviews):
+
+```bash
+npm run data:leather                                  # fetch + build
+node --experimental-strip-types scripts/verify-data.mjs   # integrity checks
+```
+
+`scripts/build-leather.mjs` holds the grouping rules, category mapping, gender/use tags, retail-text filter and the list of excluded photos.

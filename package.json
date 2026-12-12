@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "data:leather": "node scripts/fetch-leather.mjs && node scripts/build-leather.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

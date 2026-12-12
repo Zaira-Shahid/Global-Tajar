@@ -17,9 +17,9 @@ export function SaltShowcase() {
         />
         <div className="mt-14 columns-1 gap-5 sm:columns-2 lg:columns-4 [&>*]:mb-5">
           {saltTiles.map((t, i) => (
-            <Reveal key={t.slug} delay={(i % 4) * 0.06} className="break-inside-avoid">
+            <Reveal key={t.name} delay={(i % 4) * 0.06} className="break-inside-avoid">
               <Link
-                href={`/salt/${t.slug}`}
+                href={`/salt/${t.category}`}
                 className={`group relative block overflow-hidden rounded-[14px] shadow-sm ${t.aspect}`}
               >
                 {t.image ? (
