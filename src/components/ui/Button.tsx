@@ -7,7 +7,7 @@ const styles: Record<Variant, string> = {
   gold: "bg-gold text-navy-deep hover:bg-gold-soft",
   "navy-outline": "border border-navy text-navy hover:bg-navy hover:text-cream",
   "light-outline": "border border-cream/60 text-cream hover:bg-cream hover:text-navy",
-  whatsapp: "bg-whatsapp text-white hover:brightness-110",
+  whatsapp: "bg-whatsapp text-navy-deep hover:brightness-110",
 };
 
 type Props = {

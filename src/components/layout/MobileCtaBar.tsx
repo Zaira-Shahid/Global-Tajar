@@ -9,7 +9,7 @@ export function MobileCtaBar() {
         href={waLink()}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex items-center justify-center gap-2 rounded-full bg-whatsapp py-3 text-sm font-semibold text-white"
+        className="flex items-center justify-center gap-2 rounded-full bg-whatsapp py-3 text-sm font-semibold text-navy-deep"
       >
         <MessageCircle size={18} aria-hidden /> WhatsApp
       </a>

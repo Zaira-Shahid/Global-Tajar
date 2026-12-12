@@ -9,19 +9,18 @@ import { MobileCtaBar } from "@/components/layout/MobileCtaBar";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { CookieBar } from "@/components/layout/CookieBar";
 import { Analytics } from "@/components/layout/Analytics";
+import { Providers } from "@/components/Providers";
 import "./globals.css";
 
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
   display: "swap",
 });
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
   subsets: ["latin"],
-  weight: ["600", "700"],
   display: "swap",
 });
 
@@ -46,7 +45,8 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        <Header />
+        <Providers>
+          <Header />
         <MainOffset>{children}</MainOffset>
         <Footer />
         <WhatsAppFab />
@@ -54,6 +54,7 @@ export default function RootLayout({
         <BackToTop />
         <CookieBar />
         <Analytics />
+        </Providers>
       </body>
     </html>
   );

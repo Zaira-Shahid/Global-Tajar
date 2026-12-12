@@ -85,3 +85,64 @@ h4 {
   from { opacity: 0; transform: translateY(12px) scale(0.96); }
   to { opacity: 1; transform: none; }
 }
+
+@keyframes kenburns {
+  from { transform: scale(1) translate3d(0, 0, 0); }
+  to { transform: scale(1.12) translate3d(-1.5%, -1%, 0); }
+}
+@keyframes scroll-cue {
+  0% { transform: translateY(0); opacity: 1; }
+  80% { transform: translateY(14px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 0; }
+}
+@keyframes dash-flow {
+  to { stroke-dashoffset: -24; }
+}
+.route-line path {
+  stroke-dasharray: 4 6;
+  animation: dash-flow 1.6s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-line path { animation: none; }
+}
+
+/* World map (react-simple-maps v5 uses plain CSS) */
+.map-geo { fill: #16365a; stroke: #0a1d30; stroke-width: 0.4; outline: none; }
+.map-hit { fill: #3d6a9a; cursor: pointer; transition: fill 0.2s; }
+.map-hit:hover { fill: #c8a24a; }
+.map-pk { fill: #c8a24a; cursor: pointer; }
+.map-pk:hover { fill: #e4cf94; }
+
+/* Scroll reveals (replace framer-motion to keep the bundle small) */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition: opacity 0.6s var(--ease-premium), transform 0.6s var(--ease-premium);
+}
+.reveal-clip {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.1s var(--ease-premium);
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+.reveal-clip.is-in {
+  clip-path: inset(0 0 0 0);
+}
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal-clip { clip-path: none; transition: none; }
+}
+@keyframes word-up {
+  from { transform: translate3d(0, 110%, 0); }
+  to { transform: none; }
+}
+@keyframes spec-in {
+  from { opacity: 0; transform: translate3d(-16px, 0, 0); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes icon-pop {
+  0%, 100% { transform: scale(1); }
+  45% { transform: scale(1.18) rotate(-6deg); }
+}

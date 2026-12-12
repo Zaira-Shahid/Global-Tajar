@@ -183,6 +183,7 @@ export function Header() {
       {mobile && (
         <div
           id="mobile-menu"
+          data-lenis-prevent
           className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto bg-navy px-6 pb-28 pt-6 lg:hidden"
         >
           <ul className="divide-y divide-white/10">

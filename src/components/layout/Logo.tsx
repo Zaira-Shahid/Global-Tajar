@@ -15,8 +15,9 @@ export function Logo({ compact = false }: { compact?: boolean }) {
       <Image
         src={gt("logo.png")}
         alt={site.name}
-        width={750}
-        height={250}
+        width={168}
+        height={56}
+        sizes="168px"
         priority
         className={`w-auto transition-all duration-300 ${compact ? "h-11" : "h-14"}`}
       />

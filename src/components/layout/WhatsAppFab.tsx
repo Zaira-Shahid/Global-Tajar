@@ -44,7 +44,7 @@ export function WhatsAppFab() {
                   href={waLink(undefined, c.division)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-full bg-whatsapp px-4 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
+                  className="flex items-center justify-between rounded-full bg-whatsapp px-4 py-2.5 text-sm font-semibold text-navy-deep transition hover:brightness-110"
                 >
                   {c.label}
                   <MessageCircle size={16} aria-hidden />
@@ -59,7 +59,7 @@ export function WhatsAppFab() {
         aria-label={open ? "Close WhatsApp menu" : "Chat on WhatsApp"}
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className="relative flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-lg transition hover:scale-105"
+        className="relative flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-navy-deep shadow-lg transition hover:scale-105"
       >
         <span aria-hidden className="absolute inset-0 animate-ping rounded-full bg-whatsapp/50 motion-reduce:hidden" />
         {open ? <X size={26} aria-hidden className="relative" /> : <MessageCircle size={26} aria-hidden className="relative" />}

@@ -24,6 +24,7 @@
     "react-phone-number-input": "^3.4.18",
     "react-simple-maps": "^5.0.5",
     "resend": "^6.44.0",
+    "world-atlas": "^2.0.2",
     "yet-another-react-lightbox": "^3.33.2",
     "zod": "^4.6.7",
     "zustand": "^5.1.0"

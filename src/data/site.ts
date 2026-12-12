@@ -20,5 +20,7 @@ export const site = {
     instagram: "",
     youtube: "",
   } as Record<string, string>,
+  /** Flip to true only when real B2B testimonials exist (never reuse retail reviews). */
+  flags: { testimonials: false },
   stats: { countries: 40, years: 12, buyers: 500, divisions: 3 },
 } as const;

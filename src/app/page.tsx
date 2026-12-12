@@ -1,14 +1,41 @@
-import { site } from "@/data/site";
+import { Hero } from "@/components/home/Hero";
+import { StatsBar } from "@/components/home/StatsBar";
+import { Divisions } from "@/components/home/Divisions";
+import { FeaturedLeather } from "@/components/home/FeaturedLeather";
+import { RiceShowcase } from "@/components/home/RiceShowcase";
+import { SaltShowcase } from "@/components/home/SaltShowcase";
+import { AboutTeaser } from "@/components/home/AboutTeaser";
+import { WhyChooseUs } from "@/components/home/WhyChooseUs";
+import { HowWeWork } from "@/components/home/HowWeWork";
+import { PrivateLabel } from "@/components/home/PrivateLabel";
+import { GlobalReach } from "@/components/home/GlobalReach";
+import { Certifications } from "@/components/home/Certifications";
+import { LeadershipPreview } from "@/components/home/LeadershipPreview";
+import { Testimonials } from "@/components/home/Testimonials";
+import { LatestPosts } from "@/components/home/LatestPosts";
+import { FaqAccordion } from "@/components/home/FaqAccordion";
+import { FinalCta } from "@/components/home/FinalCta";
 
-// Phase 0 placeholder — replaced by the real landing page in Phase 2.
 export default function Home() {
   return (
-    <main className="flex min-h-[80vh] flex-col items-center justify-center gap-4 bg-navy px-6 text-center">
-      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-        Phase 0 · Project setup
-      </p>
-      <h1 className="font-display text-4xl text-cream md:text-6xl">{site.name}</h1>
-      <p className="max-w-xl text-cream/80">{site.tagline}</p>
-    </main>
+    <>
+      <Hero />
+      <StatsBar />
+      <Divisions />
+      <FeaturedLeather />
+      <RiceShowcase />
+      <SaltShowcase />
+      <AboutTeaser />
+      <WhyChooseUs />
+      <HowWeWork />
+      <PrivateLabel />
+      <GlobalReach />
+      <Certifications />
+      <LeadershipPreview />
+      <Testimonials />
+      <LatestPosts />
+      <FaqAccordion />
+      <FinalCta />
+    </>
   );
 }
