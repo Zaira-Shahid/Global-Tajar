@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* Global Tajar design tokens — see GLOBAL_TAJAR_BUILD_PLAN.md §2 */
+:root {
+  --navy: #0f2a44;
+  --navy-deep: #0a1d30;
+  --gold: #c8a24a;
+  --gold-soft: #e4cf94;
+  --cream: #f4f1ea;
+  --ink: #1b1b1b;
+  --leather: #7a4a2a;
+  --rice: #5e7f3a;
+  --salt: #d98c8c;
+  --whatsapp: #25d366;
+
+  --radius-card: 14px;
+  --shadow-card: 0 20px 60px -20px rgba(15, 42, 68, 0.35);
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-leather: var(--leather);
+  --color-rice: var(--rice);
+  --color-salt: var(--salt);
+  --color-whatsapp: var(--whatsapp);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+
+  --radius-card: 14px;
+  --shadow-card: 0 20px 60px -20px rgba(15, 42, 68, 0.35);
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --container-site: 1280px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--navy);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Division accent colours, applied via data-division on a wrapper (Phase 5) */
+[data-division="leather"] { --accent: var(--leather); }
+[data-division="rice"] { --accent: var(--rice); }
+[data-division="salt"] { --accent: var(--salt); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
