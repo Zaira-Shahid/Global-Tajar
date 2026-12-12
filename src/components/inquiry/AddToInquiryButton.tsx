@@ -18,11 +18,12 @@ export function AddToInquiryButton({
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const added = mounted && inList;
+  const text = added ? "In list" : compact ? "Inquiry" : "Add to Inquiry List";
   return (
     <button
       type="button"
       onClick={() => add(item)}
-      aria-label={added ? `${item.name} is in your inquiry list` : `Add ${item.name} to inquiry list`}
+      aria-label={`${text}: ${item.name}`}
       className={clsx(
         "inline-flex items-center justify-center gap-1.5 rounded-full border px-3 py-2 text-xs font-semibold transition-colors",
         added ? "border-rice bg-rice text-white" : "border-navy text-navy hover:bg-navy hover:text-cream",
@@ -30,7 +31,7 @@ export function AddToInquiryButton({
       )}
     >
       {added ? <Check size={14} aria-hidden /> : <Plus size={14} aria-hidden />}
-      {added ? "In list" : compact ? "Inquiry" : "Add to Inquiry List"}
+      {text}
     </button>
   );
 }

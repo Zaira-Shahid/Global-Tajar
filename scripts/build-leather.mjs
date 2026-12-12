@@ -116,6 +116,11 @@ for (const p of raw) {
   } else s.colours.push({ name: colour, oldHandles: [p.handle], images });
 }
 
+/* ---------- default colour order: warm browns first, black later (drives the lead photo of each style) ---------- */
+const RANK = ["saddle brown", "saddle", "brown", "dark brown", "hazelnut brown", "hazelnut", "antique brown", "serena brown", "coffee brown", "tan", "cognac", "mahogany"];
+const rank = (n) => { const i = RANK.indexOf(n.toLowerCase()); return i === -1 ? (/black/i.test(n) ? 50 : 20) : i; };
+for (const s of styles.values()) s.colours.sort((a, b) => rank(a.name) - rank(b.name));
+
 /* ---------- enrich ---------- */
 const MEN = /^(men|men-bags|men-jackets|men-wallets)$/;
 const WOMEN = /^(women|women-bags|women-jackets|women-wallets|full-grain-leather-wallets-for-women|gifts-for-her)$/;

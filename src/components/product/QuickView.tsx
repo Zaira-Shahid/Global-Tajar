@@ -27,7 +27,10 @@ export function QuickView({ product, onClose }: { product: FeaturedLeather | nul
               <li>• Logo embossing, colours and packaging on request</li>
             </ul>
             <div className="mt-auto flex flex-wrap gap-2 pt-2">
-              <Button href={`/contact?product=${product.slug}`} onClick={onClose} className="!py-2.5">
+              <Button href={productPath(product)} onClick={onClose} className="!py-2.5">
+                View Details
+              </Button>
+              <Button href={`/contact?product=${product.slug}`} onClick={onClose} variant="navy-outline" className="!py-2.5">
                 Get a Quote
               </Button>
               <WhatsAppButton product={product.name} division="Leather" url={absUrl(productPath(product))} className="!px-5 !py-2.5 !text-sm" />

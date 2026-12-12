@@ -27,3 +27,24 @@ export const colourHex: Record<string, string> = {
   hazelnut: "#a0693b",
   bordeaux: "#5c1a2b",
 };
+
+/** Filter families so "Saddle Brown", "Antique Brown" and "Coffee Brown" group as Brown. */
+export const colourFamily = (name: string): string | null => {
+  const n = name.toLowerCase();
+  if (n === "standard") return null;
+  if (n.includes("black")) return "Black";
+  if (n.includes("tan")) return "Tan";
+  if (n.includes("blue")) return "Blue";
+  if (n.includes("red") && !n.includes("lining")) return "Red";
+  if (n.includes("bordeaux")) return "Burgundy";
+  if (n.includes("orange")) return "Orange";
+  if (/brown|saddle|mahogany|hazelnut|cognac|wood grain|coffee|serena/.test(n)) return "Brown";
+  return "Other";
+};
+
+/** Real leather swatch textures from the old catalogue (plan §Phase 4). Others fall back to colourHex. */
+export const swatchFile: Record<string, string> = {
+  "saddle brown": "Saddle_brown.png",
+  "antique brown": "Antique_brown.png",
+  black: "Black.png",
+};

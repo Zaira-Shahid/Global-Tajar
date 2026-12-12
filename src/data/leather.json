@@ -25,19 +25,6 @@
   "publishedAt": "2024-05-21T08:03:04-03:00",
   "colours": [
    {
-    "name": "Serena Brown",
-    "oldHandles": [
-     "6-cards-leather-wallet-serena-brown"
-    ],
-    "images": [
-     "6-cards-leather-wallet-09_18fb0249-6449-4691-bd0e-1885af76acf6.jpg",
-     "6-cards-leather-wallet-08_de3d1601-d5ea-4679-b07b-dd34069c15d0.jpg",
-     "6-cards-leather-wallet-07_f59e49be-53e5-4496-99d0-389f62482c35.jpg",
-     "6-cards-leather-wallet-010_02341585-8948-4970-9c89-322eb5f48538.jpg",
-     "6-cards-leather-wallet-011_45fa2d08-8194-40d4-a793-e801d1d1537a.jpg"
-    ]
-   },
-   {
     "name": "Dark Brown",
     "oldHandles": [
      "6-cards-leather-wallet"
@@ -51,6 +38,19 @@
      "6-cards-leather-wallet-06_9a4e2e0d-1f34-422e-9c8a-e42d59ce639d.jpg",
      "6-cards-leather-wallet-011_2de1088c-fba1-4979-a09e-9a533144adad.jpg",
      "6-cards-leather-wallet-012_1c56d3ee-ec71-4416-8908-0ba81d41c04c.png"
+    ]
+   },
+   {
+    "name": "Serena Brown",
+    "oldHandles": [
+     "6-cards-leather-wallet-serena-brown"
+    ],
+    "images": [
+     "6-cards-leather-wallet-09_18fb0249-6449-4691-bd0e-1885af76acf6.jpg",
+     "6-cards-leather-wallet-08_de3d1601-d5ea-4679-b07b-dd34069c15d0.jpg",
+     "6-cards-leather-wallet-07_f59e49be-53e5-4496-99d0-389f62482c35.jpg",
+     "6-cards-leather-wallet-010_02341585-8948-4970-9c89-322eb5f48538.jpg",
+     "6-cards-leather-wallet-011_45fa2d08-8194-40d4-a793-e801d1d1537a.jpg"
     ]
    }
   ]
@@ -195,6 +195,25 @@
   "publishedAt": "2024-05-21T08:27:34-03:00",
   "colours": [
    {
+    "name": "Brown",
+    "oldHandles": [
+     "alpha-leather-duffle-23"
+    ],
+    "images": [
+     "alpha-46l-leather-duffle-890438_01.jpg",
+     "1_01.jpg",
+     "alpha-46l-leather-duffle-125175_01.jpg",
+     "alpha-46l-leather-duffle-385093_01.jpg",
+     "alpha-46l-leather-duffle-776746_01.jpg",
+     "alpha-46l-leather-duffle-109359_01.jpg",
+     "alpha-46l-leather-duffle-539119_01.jpg",
+     "alpha-46l-leather-duffle-853219_01.jpg",
+     "alpha-46l-leather-duffle-133436_01.jpg",
+     "alpha-46l-leather-duffle-938260_01.jpg",
+     "alpha-46l-leather-duffle-370068_01.jpg"
+    ]
+   },
+   {
     "name": "Black",
     "oldHandles": [
      "alpha-46l-leather-duffle-black"
@@ -213,25 +232,6 @@
      "alpha-46l-leather-duffle-349668_01.jpg",
      "alpha-46l-leather-duffle-670179_01.jpg",
      "alpha-46l-leather-duffle-402907_01.jpg"
-    ]
-   },
-   {
-    "name": "Brown",
-    "oldHandles": [
-     "alpha-leather-duffle-23"
-    ],
-    "images": [
-     "alpha-46l-leather-duffle-890438_01.jpg",
-     "1_01.jpg",
-     "alpha-46l-leather-duffle-125175_01.jpg",
-     "alpha-46l-leather-duffle-385093_01.jpg",
-     "alpha-46l-leather-duffle-776746_01.jpg",
-     "alpha-46l-leather-duffle-109359_01.jpg",
-     "alpha-46l-leather-duffle-539119_01.jpg",
-     "alpha-46l-leather-duffle-853219_01.jpg",
-     "alpha-46l-leather-duffle-133436_01.jpg",
-     "alpha-46l-leather-duffle-938260_01.jpg",
-     "alpha-46l-leather-duffle-370068_01.jpg"
     ]
    }
   ]
@@ -446,14 +446,14 @@
   "publishedAt": "2026-09-14T07:11:03-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Brown",
     "oldHandles": [
-     "classic-card-wallet-black"
+     "classic-card-wallet-brown"
     ],
     "images": [
-     "cardholder_Black___3_8801dc13-9ffa-40ff-94f2-4ed9e4e47e07.jpg",
-     "cardholder_Black___4_061514b0-4e72-407c-83f8-1672993cc27f.jpg",
-     "cardholder_Black___5_daa4d401-4d3b-4c38-a591-3d1d569fbfd3.jpg"
+     "cardholder_Side___1_8f41fa0b-06af-45a2-b430-8d23204d6995.jpg",
+     "cardholder_Side___2_c8532b8c-b259-4496-8bab-cc2e27eaf766.jpg",
+     "cardholder_Side___3_dddb3266-fec4-4fa4-8901-8acf5b77593a.jpg"
     ]
    },
    {
@@ -468,14 +468,14 @@
     ]
    },
    {
-    "name": "Brown",
+    "name": "Black",
     "oldHandles": [
-     "classic-card-wallet-brown"
+     "classic-card-wallet-black"
     ],
     "images": [
-     "cardholder_Side___1_8f41fa0b-06af-45a2-b430-8d23204d6995.jpg",
-     "cardholder_Side___2_c8532b8c-b259-4496-8bab-cc2e27eaf766.jpg",
-     "cardholder_Side___3_dddb3266-fec4-4fa4-8901-8acf5b77593a.jpg"
+     "cardholder_Black___3_8801dc13-9ffa-40ff-94f2-4ed9e4e47e07.jpg",
+     "cardholder_Black___4_061514b0-4e72-407c-83f8-1672993cc27f.jpg",
+     "cardholder_Black___5_daa4d401-4d3b-4c38-a591-3d1d569fbfd3.jpg"
     ]
    }
   ]
@@ -705,6 +705,21 @@
   "publishedAt": "2024-05-21T07:09:03-03:00",
   "colours": [
    {
+    "name": "Saddle Brown",
+    "oldHandles": [
+     "coarse-leather-messenger-bag-3-0-saddle-brown"
+    ],
+    "images": [
+     "coarse-leather-messenger-20-298475.jpg",
+     "products/coarse-leather-messenger-20-758903.jpg",
+     "products/coarse-leather-messenger-20-180730.jpg",
+     "products/coarse-leather-messenger-20-241882.jpg",
+     "products/coarse-leather-messenger-20-892615.jpg",
+     "products/coarse-leather-messenger-20-442201.jpg",
+     "Packaging_01.jpg"
+    ]
+   },
+   {
     "name": "Antique Brown",
     "oldHandles": [
      "coarse-leather-messenger-2-0-antique-brown"
@@ -734,21 +749,6 @@
      "coarse-leather-messenger-20-843605_c930a813-4ecc-4495-ae97-18f785fbca1b.jpg",
      "coarse-leather-messenger-20-675785_14290005-b9ae-4e7a-9054-98ce651f89c1.jpg",
      "coarse-leather-messenger-20-846232_a7a6a7c5-6619-4a72-8c9b-b4a862529648.jpg",
-     "Packaging_01.jpg"
-    ]
-   },
-   {
-    "name": "Saddle Brown",
-    "oldHandles": [
-     "coarse-leather-messenger-bag-3-0-saddle-brown"
-    ],
-    "images": [
-     "coarse-leather-messenger-20-298475.jpg",
-     "products/coarse-leather-messenger-20-758903.jpg",
-     "products/coarse-leather-messenger-20-180730.jpg",
-     "products/coarse-leather-messenger-20-241882.jpg",
-     "products/coarse-leather-messenger-20-892615.jpg",
-     "products/coarse-leather-messenger-20-442201.jpg",
      "Packaging_01.jpg"
     ]
    }
@@ -781,6 +781,33 @@
   "bestseller": false,
   "publishedAt": "2024-05-21T08:16:33-03:00",
   "colours": [
+   {
+    "name": "Saddle Brown",
+    "oldHandles": [
+     "complete-leather-briefcase-17-saddle-brown"
+    ],
+    "images": [
+     "complete-leather-briefcase-17-212200_abbdbc49-bdb5-42f8-9b37-4673e61cb0ec.jpg",
+     "complete-leather-briefcase-17-773036_38bee8f3-a362-4d1e-96a7-d86b2c15e0e2.jpg",
+     "complete-leather-briefcase-17-615323_7cf861d9-c9bb-419d-8494-6a6df90a7e2e.jpg",
+     "complete-leather-briefcase-17-347615_3cb4a8dc-382f-4fb1-921d-3857f24335bd.jpg",
+     "products/complete-leather-briefcase-17-681764.jpg",
+     "complete-leather-briefcase-17-538922_9bedbc31-ea05-4561-8679-f7d370836d3a.jpg",
+     "products/complete-leather-briefcase-17-643952.jpg",
+     "complete-leather-briefcase-17-175232_d9a3a0a9-242a-48bb-bf0d-89d1e7214dfe.jpg",
+     "complete-leather-briefcase-17-788658_0d5db4ac-e97e-49f5-b9e8-b563321d527b.jpg",
+     "complete-leather-briefcase-17-784026_7c36cefe-46bf-424d-be32-6f2852664b5c.jpg",
+     "complete-leather-briefcase-17-745287_ddb204c7-717d-41bd-9999-978ccd30dcf9.jpg",
+     "complete-leather-briefcase-17-501091_6868de14-4a76-452d-9431-9b80f318f077.jpg",
+     "complete-leather-briefcase-17-693915_88000a57-d506-4d65-9960-0a30a1efddca.jpg",
+     "complete-leather-briefcase-15-411909_21e150c8-a42b-40c4-93b5-35e521cea159.jpg",
+     "complete-leather-briefcase-15-740619_e12bfb53-3819-4ad6-a024-bd33f948c60b.jpg",
+     "complete-leather-briefcase-15-644987_76686242-f686-4bc8-991a-e61d61907fc0.jpg",
+     "complete-leather-briefcase-15-290710.jpg",
+     "complete-leather-briefcase-15-145408.jpg",
+     "Packaging_1_copy-min_1_8d551506-ae41-42e5-a7ce-f74ba14a587c.jpg"
+    ]
+   },
    {
     "name": "Antique Brown",
     "oldHandles": [
@@ -834,33 +861,6 @@
      "complete-leather-briefcase-17-337455_b6d6b498-270f-4ee8-b4e5-d280f972ed27.jpg",
      "Packaging_1_copy-min_1_ce86de6f-0141-4909-b0cb-db431b625d66.jpg"
     ]
-   },
-   {
-    "name": "Saddle Brown",
-    "oldHandles": [
-     "complete-leather-briefcase-17-saddle-brown"
-    ],
-    "images": [
-     "complete-leather-briefcase-17-212200_abbdbc49-bdb5-42f8-9b37-4673e61cb0ec.jpg",
-     "complete-leather-briefcase-17-773036_38bee8f3-a362-4d1e-96a7-d86b2c15e0e2.jpg",
-     "complete-leather-briefcase-17-615323_7cf861d9-c9bb-419d-8494-6a6df90a7e2e.jpg",
-     "complete-leather-briefcase-17-347615_3cb4a8dc-382f-4fb1-921d-3857f24335bd.jpg",
-     "products/complete-leather-briefcase-17-681764.jpg",
-     "complete-leather-briefcase-17-538922_9bedbc31-ea05-4561-8679-f7d370836d3a.jpg",
-     "products/complete-leather-briefcase-17-643952.jpg",
-     "complete-leather-briefcase-17-175232_d9a3a0a9-242a-48bb-bf0d-89d1e7214dfe.jpg",
-     "complete-leather-briefcase-17-788658_0d5db4ac-e97e-49f5-b9e8-b563321d527b.jpg",
-     "complete-leather-briefcase-17-784026_7c36cefe-46bf-424d-be32-6f2852664b5c.jpg",
-     "complete-leather-briefcase-17-745287_ddb204c7-717d-41bd-9999-978ccd30dcf9.jpg",
-     "complete-leather-briefcase-17-501091_6868de14-4a76-452d-9431-9b80f318f077.jpg",
-     "complete-leather-briefcase-17-693915_88000a57-d506-4d65-9960-0a30a1efddca.jpg",
-     "complete-leather-briefcase-15-411909_21e150c8-a42b-40c4-93b5-35e521cea159.jpg",
-     "complete-leather-briefcase-15-740619_e12bfb53-3819-4ad6-a024-bd33f948c60b.jpg",
-     "complete-leather-briefcase-15-644987_76686242-f686-4bc8-991a-e61d61907fc0.jpg",
-     "complete-leather-briefcase-15-290710.jpg",
-     "complete-leather-briefcase-15-145408.jpg",
-     "Packaging_1_copy-min_1_8d551506-ae41-42e5-a7ce-f74ba14a587c.jpg"
-    ]
    }
   ]
  },
@@ -892,16 +892,20 @@
   "publishedAt": "2024-05-21T03:31:17-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "crossbody-leather-tote-black"
+     "crossbody-leather-tote-saddle-brown"
     ],
     "images": [
-     "crossbody-leather-tote-655338_394137c8-27c4-4295-9f84-222792e8c6d4.jpg",
-     "crossbody-leather-tote-321984_4278c530-1a2b-4b9e-8719-4bfe445850de.jpg",
-     "crossbody-leather-tote-499568_d579abd6-54b8-4d25-bf77-43c40136b975.jpg",
-     "crossbody-leather-tote-767479_c8f75f17-94b1-4da8-b301-2d7e5ef74761.jpg",
-     "crossbody-leather-tote-879492_3838033b-d488-47ef-bf34-6ddd488f3a3c.jpg"
+     "crossbody-leather-tote-393078.jpg",
+     "crossbody-leather-tote-287430.jpg",
+     "crossbody-leather-tote-762304.jpg",
+     "crossbody-leather-tote-247408.jpg",
+     "crossbody-leather-tote-773159.jpg",
+     "crossbody-leather-tote-279881.jpg",
+     "crossbody-leather-tote-879443.jpg",
+     "crossbody-leather-tote-985395.jpg",
+     "crossbody-leather-tote-717562.jpg"
     ]
    },
    {
@@ -919,20 +923,16 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "crossbody-leather-tote-saddle-brown"
+     "crossbody-leather-tote-black"
     ],
     "images": [
-     "crossbody-leather-tote-393078.jpg",
-     "crossbody-leather-tote-287430.jpg",
-     "crossbody-leather-tote-762304.jpg",
-     "crossbody-leather-tote-247408.jpg",
-     "crossbody-leather-tote-773159.jpg",
-     "crossbody-leather-tote-279881.jpg",
-     "crossbody-leather-tote-879443.jpg",
-     "crossbody-leather-tote-985395.jpg",
-     "crossbody-leather-tote-717562.jpg"
+     "crossbody-leather-tote-655338_394137c8-27c4-4295-9f84-222792e8c6d4.jpg",
+     "crossbody-leather-tote-321984_4278c530-1a2b-4b9e-8719-4bfe445850de.jpg",
+     "crossbody-leather-tote-499568_d579abd6-54b8-4d25-bf77-43c40136b975.jpg",
+     "crossbody-leather-tote-767479_c8f75f17-94b1-4da8-b301-2d7e5ef74761.jpg",
+     "crossbody-leather-tote-879492_3838033b-d488-47ef-bf34-6ddd488f3a3c.jpg"
     ]
    }
   ]
@@ -1134,15 +1134,16 @@
   "publishedAt": "2024-06-12T09:41:27-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "executive-tourist-gift-set-black"
+     "executive-tourist-gift-set-saddle-brown"
     ],
     "images": [
-     "Exectourist.jpg",
-     "5_59013edc-75c8-4911-834e-73a26445ae97.jpg",
+     "Photoroom_20240310_153937_ef743e55-d75d-481a-acaa-0e70a94f0471.jpg",
+     "6_ecc7b7c7-d475-431b-8d91-a7d8d743808c.jpg",
      "Photoroom_20240310_153752.jpg",
-     "Photoroom_20240310_173329_a2d001ed-5094-4959-947a-c8fed6538924.jpg"
+     "Photoroom_20240310_173035_1677429f-466e-4254-a06d-905ca6b98ca7.jpg",
+     "7_f6310917-c873-4a15-adae-673b734f0bf4.jpg"
     ]
    },
    {
@@ -1157,16 +1158,15 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "executive-tourist-gift-set-saddle-brown"
+     "executive-tourist-gift-set-black"
     ],
     "images": [
-     "Photoroom_20240310_153937_ef743e55-d75d-481a-acaa-0e70a94f0471.jpg",
-     "6_ecc7b7c7-d475-431b-8d91-a7d8d743808c.jpg",
+     "Exectourist.jpg",
+     "5_59013edc-75c8-4911-834e-73a26445ae97.jpg",
      "Photoroom_20240310_153752.jpg",
-     "Photoroom_20240310_173035_1677429f-466e-4254-a06d-905ca6b98ca7.jpg",
-     "7_f6310917-c873-4a15-adae-673b734f0bf4.jpg"
+     "Photoroom_20240310_173329_a2d001ed-5094-4959-947a-c8fed6538924.jpg"
     ]
    }
   ]
@@ -1195,13 +1195,13 @@
   "publishedAt": "2024-06-12T11:07:19-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "executive-traveler-gift-set-black"
+     "executive-traveler-gift-set"
     ],
     "images": [
-     "et4.jpg",
-     "et5.jpg"
+     "et3.jpg",
+     "4_127eaa5b-5908-4404-ae22-3cce8a67a859.jpg"
     ]
    },
    {
@@ -1215,13 +1215,13 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "executive-traveler-gift-set"
+     "executive-traveler-gift-set-black"
     ],
     "images": [
-     "et3.jpg",
-     "4_127eaa5b-5908-4404-ae22-3cce8a67a859.jpg"
+     "et4.jpg",
+     "et5.jpg"
     ]
    }
   ]
@@ -1291,18 +1291,23 @@
   "publishedAt": "2024-05-21T10:21:36-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "front-pocket-leather-briefcase-black"
+     "front-pocket-leather-briefcase-antique-brown"
     ],
     "images": [
-     "front-pocket-leather-briefcase-882802_74b37e4f-71ac-43ce-876d-99b98c09e837.jpg",
-     "front-pocket-leather-briefcase-968489_bd4b05d4-774c-45f2-9380-5cb0cd038c62.jpg",
-     "front-pocket-leather-briefcase-151264_206e7e4b-79d6-4504-82ef-b6ae19f698fd.jpg",
-     "DSC6679-min-min_032eddcc-69ce-4fa0-96a7-03881b316e9c.jpg",
-     "front-pocket-leather-briefcase-156192_b7a3bf6a-c97a-4fec-9ebc-bc9cce928789.jpg",
-     "front-pocket-leather-briefcase-108521_f4676e18-bc9d-454d-b4f7-d954fa4a6b03_1.jpg",
-     "Packaging_1_copy-min_4b720e92-9862-4f2b-9c76-76df2c502350.jpg"
+     "products/front-pocket-leather-briefcase-300592.jpg",
+     "products/front-pocket-leather-briefcase-314576.jpg",
+     "products/front-pocket-leather-briefcase-702179.jpg",
+     "products/front-pocket-leather-briefcase-689636.jpg",
+     "products/front-pocket-leather-briefcase-466169.jpg",
+     "products/front-pocket-leather-briefcase-666247.jpg",
+     "products/front-pocket-leather-briefcase-436791.jpg",
+     "products/front-pocket-leather-briefcase-684712.jpg",
+     "products/front-pocket-leather-briefcase-798469.jpg",
+     "products/front-pocket-leather-briefcase-449263.jpg",
+     "products/front-pocket-leather-briefcase-120675.jpg",
+     "Packaging_1_copy-min_a73b6ceb-1a1d-454e-b4d1-3bea91cfc542.jpg"
     ]
    },
    {
@@ -1321,23 +1326,18 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "front-pocket-leather-briefcase-antique-brown"
+     "front-pocket-leather-briefcase-black"
     ],
     "images": [
-     "products/front-pocket-leather-briefcase-300592.jpg",
-     "products/front-pocket-leather-briefcase-314576.jpg",
-     "products/front-pocket-leather-briefcase-702179.jpg",
-     "products/front-pocket-leather-briefcase-689636.jpg",
-     "products/front-pocket-leather-briefcase-466169.jpg",
-     "products/front-pocket-leather-briefcase-666247.jpg",
-     "products/front-pocket-leather-briefcase-436791.jpg",
-     "products/front-pocket-leather-briefcase-684712.jpg",
-     "products/front-pocket-leather-briefcase-798469.jpg",
-     "products/front-pocket-leather-briefcase-449263.jpg",
-     "products/front-pocket-leather-briefcase-120675.jpg",
-     "Packaging_1_copy-min_a73b6ceb-1a1d-454e-b4d1-3bea91cfc542.jpg"
+     "front-pocket-leather-briefcase-882802_74b37e4f-71ac-43ce-876d-99b98c09e837.jpg",
+     "front-pocket-leather-briefcase-968489_bd4b05d4-774c-45f2-9380-5cb0cd038c62.jpg",
+     "front-pocket-leather-briefcase-151264_206e7e4b-79d6-4504-82ef-b6ae19f698fd.jpg",
+     "DSC6679-min-min_032eddcc-69ce-4fa0-96a7-03881b316e9c.jpg",
+     "front-pocket-leather-briefcase-156192_b7a3bf6a-c97a-4fec-9ebc-bc9cce928789.jpg",
+     "front-pocket-leather-briefcase-108521_f4676e18-bc9d-454d-b4f7-d954fa4a6b03_1.jpg",
+     "Packaging_1_copy-min_4b720e92-9862-4f2b-9c76-76df2c502350.jpg"
     ]
    }
   ]
@@ -1374,18 +1374,6 @@
   "publishedAt": "2026-12-11T07:32:35-04:00",
   "colours": [
    {
-    "name": "Dark Brown",
-    "oldHandles": [
-     "heritage-leather-belt-dark-brown"
-    ],
-    "images": [
-     "heritage-leather-belt-dark-brown-1.jpg",
-     "heritage-leather-belt-dark-brown-5.jpg",
-     "heritage-leather-belt-dark-brown-2.jpg",
-     "heritage-leather-belt-dark-brown-3.jpg"
-    ]
-   },
-   {
     "name": "Brown",
     "oldHandles": [
      "heritage-leather-belt-brown"
@@ -1395,6 +1383,18 @@
      "6_2_ae237f29-2d8f-4478-b394-59348b4cc4e6.png",
      "3_2_e4a7f795-8e6b-45a4-b5fa-e5f2f065e75e.png",
      "2_2_5d86cba1-a29d-4827-98e6-c257bf1d81c9.png"
+    ]
+   },
+   {
+    "name": "Dark Brown",
+    "oldHandles": [
+     "heritage-leather-belt-dark-brown"
+    ],
+    "images": [
+     "heritage-leather-belt-dark-brown-1.jpg",
+     "heritage-leather-belt-dark-brown-5.jpg",
+     "heritage-leather-belt-dark-brown-2.jpg",
+     "heritage-leather-belt-dark-brown-3.jpg"
     ]
    },
    {
@@ -1448,6 +1448,19 @@
   "publishedAt": "2024-05-21T05:52:58-03:00",
   "colours": [
    {
+    "name": "Saddle",
+    "oldHandles": [
+     "kelly-leather-backpack-saddle"
+    ],
+    "images": [
+     "Hides-175_1_3ef535af-762f-4f9f-8612-45daeeeae869.jpg",
+     "Hides-174_5524ee36-7103-42aa-a38d-f520156cb5d9.jpg",
+     "Hides-173_562262f4-65a8-4255-98bb-6c84675765fa.jpg",
+     "Hides-172_b6fb2241-3d6e-426a-af7a-2fbeef130730.jpg",
+     "Hides-171_76ac6d4b-92f8-4b29-938b-dbf08157764e.jpg"
+    ]
+   },
+   {
     "name": "Tan",
     "oldHandles": [
      "kelly-leather-backpack-tan"
@@ -1458,20 +1471,6 @@
      "Hides-181_1ff809a6-5b9b-4faa-b422-e5f32c86e9f2.jpg",
      "Hides-184_326aa29c-92a4-4d47-a603-647f6859b892.jpg",
      "Hides-297_5b5a46e3-caf3-4e89-83da-9c61a23afb1d.jpg"
-    ]
-   },
-   {
-    "name": "Black",
-    "oldHandles": [
-     "kelly-leather-backpack-black-1"
-    ],
-    "images": [
-     "Hides-167_05621409-ecb4-4020-b312-82a7ddb0d421.jpg",
-     "Hides-168_4f8a8497-de95-48c3-8fb5-a1109fa3f6be.jpg",
-     "Hides-166_9edf0a7a-fa16-4ea1-bc48-65fb113ea20e.jpg",
-     "il_794xN.1466362426_djlm_5c981ad5-44ac-4c2f-8dac-af9ad414716f.jpg",
-     "Hides-293_c09e0309-79f4-404c-8de9-a18c65f96e6b.jpg",
-     "il_794xN.1513615685_1nqk_a953ae8f-a350-413b-8d80-3c2709ca70d3.jpg"
     ]
    },
    {
@@ -1501,16 +1500,17 @@
     ]
    },
    {
-    "name": "Saddle",
+    "name": "Black",
     "oldHandles": [
-     "kelly-leather-backpack-saddle"
+     "kelly-leather-backpack-black-1"
     ],
     "images": [
-     "Hides-175_1_3ef535af-762f-4f9f-8612-45daeeeae869.jpg",
-     "Hides-174_5524ee36-7103-42aa-a38d-f520156cb5d9.jpg",
-     "Hides-173_562262f4-65a8-4255-98bb-6c84675765fa.jpg",
-     "Hides-172_b6fb2241-3d6e-426a-af7a-2fbeef130730.jpg",
-     "Hides-171_76ac6d4b-92f8-4b29-938b-dbf08157764e.jpg"
+     "Hides-167_05621409-ecb4-4020-b312-82a7ddb0d421.jpg",
+     "Hides-168_4f8a8497-de95-48c3-8fb5-a1109fa3f6be.jpg",
+     "Hides-166_9edf0a7a-fa16-4ea1-bc48-65fb113ea20e.jpg",
+     "il_794xN.1466362426_djlm_5c981ad5-44ac-4c2f-8dac-af9ad414716f.jpg",
+     "Hides-293_c09e0309-79f4-404c-8de9-a18c65f96e6b.jpg",
+     "il_794xN.1513615685_1nqk_a953ae8f-a350-413b-8d80-3c2709ca70d3.jpg"
     ]
    }
   ]
@@ -1587,24 +1587,6 @@
   "publishedAt": "2024-05-21T05:20:32-03:00",
   "colours": [
    {
-    "name": "Black",
-    "oldHandles": [
-     "leather-backpack-rucksack-black"
-    ],
-    "images": [
-     "leather-backpack-rucksack-black-01.jpg",
-     "leather-backpack-rucksack-black-02.jpg",
-     "leather-backpack-rucksack-black-03.jpg",
-     "leather-backpack-rucksack-black-04.jpg",
-     "leather-backpack-rucksack-black-05.jpg",
-     "leather-backpack-rucksack-black-06.jpg",
-     "leather-backpack-rucksack-black-07.jpg",
-     "leather-backpack-rucksack-black-08.jpg",
-     "leather-backpack-rucksack-black-09.jpg",
-     "leather-backpack-rucksack-black-10.jpg"
-    ]
-   },
-   {
     "name": "Saddle Brown",
     "oldHandles": [
      "leather-backpack-rucksack"
@@ -1623,6 +1605,24 @@
      "leather-backpack-rucksack-450403.jpg",
      "leather-backpack-rucksack-495592.jpg",
      "Packaging_1_copy_b9ae7c64-7bf0-496e-befa-09861ef2e0ae.jpg"
+    ]
+   },
+   {
+    "name": "Black",
+    "oldHandles": [
+     "leather-backpack-rucksack-black"
+    ],
+    "images": [
+     "leather-backpack-rucksack-black-01.jpg",
+     "leather-backpack-rucksack-black-02.jpg",
+     "leather-backpack-rucksack-black-03.jpg",
+     "leather-backpack-rucksack-black-04.jpg",
+     "leather-backpack-rucksack-black-05.jpg",
+     "leather-backpack-rucksack-black-06.jpg",
+     "leather-backpack-rucksack-black-07.jpg",
+     "leather-backpack-rucksack-black-08.jpg",
+     "leather-backpack-rucksack-black-09.jpg",
+     "leather-backpack-rucksack-black-10.jpg"
     ]
    }
   ]
@@ -1720,17 +1720,22 @@
   "publishedAt": "2024-05-21T06:43:49-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "leather-dopp-kit-black"
+     "leather-dopp-kit-saddle-brown"
     ],
     "images": [
-     "leather-dopp-kit-642398_3d9b19b6-f053-4f15-a46a-472c3e1bd9c4.jpg",
-     "leather-dopp-kit-706019_5c116024-ea00-4267-a0db-cc74ce46fc56.jpg",
-     "leather-dopp-kit-993949_124072e1-2264-4d1a-b848-381f167126c4.jpg",
-     "leather-dopp-kit-888876_5111a131-87df-435f-b396-90e6d0d27f4a.jpg",
-     "leather-dopp-kit-676618_9c201837-e765-4b84-a1ad-a7a61c291e0e.jpg",
-     "leather-dopp-kit-839142.jpg"
+     "leather-dopp-kit-372042_0b12b1ef-d0f2-4e47-9bb1-cb8b07042f8b.jpg",
+     "leather-dopp-kit-722033.jpg",
+     "leather-dopp-kit-163891.jpg",
+     "leather-dopp-kit-757502.jpg",
+     "leather-dopp-kit-886901.jpg",
+     "leather-dopp-kit-611648.jpg",
+     "leather-dopp-kit-626692.jpg",
+     "leather-dopp-kit-800991.jpg",
+     "leather-dopp-kit-656599.jpg",
+     "leather-dopp-kit-944080.jpg",
+     "leather-dopp-kit-839142_ab76c9e5-6e5e-42ac-9e8e-91ffb60d900d.jpg"
     ]
    },
    {
@@ -1749,22 +1754,17 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "leather-dopp-kit-saddle-brown"
+     "leather-dopp-kit-black"
     ],
     "images": [
-     "leather-dopp-kit-372042_0b12b1ef-d0f2-4e47-9bb1-cb8b07042f8b.jpg",
-     "leather-dopp-kit-722033.jpg",
-     "leather-dopp-kit-163891.jpg",
-     "leather-dopp-kit-757502.jpg",
-     "leather-dopp-kit-886901.jpg",
-     "leather-dopp-kit-611648.jpg",
-     "leather-dopp-kit-626692.jpg",
-     "leather-dopp-kit-800991.jpg",
-     "leather-dopp-kit-656599.jpg",
-     "leather-dopp-kit-944080.jpg",
-     "leather-dopp-kit-839142_ab76c9e5-6e5e-42ac-9e8e-91ffb60d900d.jpg"
+     "leather-dopp-kit-642398_3d9b19b6-f053-4f15-a46a-472c3e1bd9c4.jpg",
+     "leather-dopp-kit-706019_5c116024-ea00-4267-a0db-cc74ce46fc56.jpg",
+     "leather-dopp-kit-993949_124072e1-2264-4d1a-b848-381f167126c4.jpg",
+     "leather-dopp-kit-888876_5111a131-87df-435f-b396-90e6d0d27f4a.jpg",
+     "leather-dopp-kit-676618_9c201837-e765-4b84-a1ad-a7a61c291e0e.jpg",
+     "leather-dopp-kit-839142.jpg"
     ]
    }
   ]
@@ -1970,18 +1970,6 @@
   "publishedAt": "2022-10-27T15:11:27-03:00",
   "colours": [
    {
-    "name": "Black",
-    "oldHandles": [
-     "leather-handbag-black"
-    ],
-    "images": [
-     "leather-handbag-black-348763_8beddacc-640d-4ec7-a316-d17f0a1baf31.jpg",
-     "leather-handbag-black-607637_636ad402-ec37-49f0-a5b9-a3e49733d5a8.jpg",
-     "leather-handbag-black-826655_6a2bdad5-cbc0-479c-bdc6-f243be4803b5.jpg",
-     "leather-handbag-black-750046_8355ba90-f6ee-4983-b0b2-8720055cd33f.jpg"
-    ]
-   },
-   {
     "name": "Saddle Brown",
     "oldHandles": [
      "leather-handbag-saddle-brown"
@@ -1994,6 +1982,18 @@
      "leather-handbag-20-saddle-brown-328071_383c210d-daa9-4ecb-966a-fab4737565d9.jpg",
      "leather-handbag-20-saddle-brown-269437_25b6d46e-2bfa-4fd3-acd8-7dcf7b46e562.jpg",
      "DSC4242_f0cb6140-9da1-4cc4-8bbd-c8c03b9acd55.jpg"
+    ]
+   },
+   {
+    "name": "Black",
+    "oldHandles": [
+     "leather-handbag-black"
+    ],
+    "images": [
+     "leather-handbag-black-348763_8beddacc-640d-4ec7-a316-d17f0a1baf31.jpg",
+     "leather-handbag-black-607637_636ad402-ec37-49f0-a5b9-a3e49733d5a8.jpg",
+     "leather-handbag-black-826655_6a2bdad5-cbc0-479c-bdc6-f243be4803b5.jpg",
+     "leather-handbag-black-750046_8355ba90-f6ee-4983-b0b2-8720055cd33f.jpg"
     ]
    }
   ]
@@ -2024,14 +2024,13 @@
   "publishedAt": "2026-09-28T03:23:26-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Brown",
     "oldHandles": [
-     "leather-key-chain-black"
+     "leather-key-chain-brown"
     ],
     "images": [
-     "DOUBLE_HOOK_KEY_LOGO_Side___1.jpg",
-     "DOUBLE_HOOK_KEY_LOGO_Side___3.jpg",
      "DOUBLE_HOOK_KEY_LOGO_Side___2.jpg",
+     "DOUBLE_HOOK_KEY_LOGO_Side___1.jpg",
      "J.S._1.png"
     ]
    },
@@ -2047,13 +2046,14 @@
     ]
    },
    {
-    "name": "Brown",
+    "name": "Black",
     "oldHandles": [
-     "leather-key-chain-brown"
+     "leather-key-chain-black"
     ],
     "images": [
-     "DOUBLE_HOOK_KEY_LOGO_Side___2.jpg",
      "DOUBLE_HOOK_KEY_LOGO_Side___1.jpg",
+     "DOUBLE_HOOK_KEY_LOGO_Side___3.jpg",
+     "DOUBLE_HOOK_KEY_LOGO_Side___2.jpg",
      "J.S._1.png"
     ]
    }
@@ -2088,19 +2088,6 @@
   "publishedAt": "2024-05-21T08:37:25-03:00",
   "colours": [
    {
-    "name": "Black",
-    "oldHandles": [
-     "leather-makeup-bag-black"
-    ],
-    "images": [
-     "leather-makeup-bag-791591_630a515c-080b-4660-ac76-f31321065f2b.png",
-     "leather-makeup-bag-616874_d1b7aec2-4d64-4b28-808d-09af449c5783.png",
-     "leather-makeup-bag-541908_e2eb6893-bf5c-41ee-b731-9a6c56f62d26.png",
-     "leather-makeup-bag-198790_c9f4b145-4ac2-42b9-88a1-3b8a69e503c1.png",
-     "leather-makeup-bag-624236_f8b7cc25-03b9-4e88-81ec-720eaeac3584.png"
-    ]
-   },
-   {
     "name": "Saddle Brown",
     "oldHandles": [
      "leather-makeup-bag-saddle-brown"
@@ -2112,6 +2099,19 @@
      "leather-makeup-bag-203887_1421785a-90e2-422c-a0c9-93e960545968.png",
      "leather-makeup-bag-251998_d83f8bf1-7f81-4233-b9dc-10f5dd3f1a5c.png",
      "leather-makeup-bag-148000_09f5b175-8094-4c1e-b3bf-1f6ce68e6c8e.png"
+    ]
+   },
+   {
+    "name": "Black",
+    "oldHandles": [
+     "leather-makeup-bag-black"
+    ],
+    "images": [
+     "leather-makeup-bag-791591_630a515c-080b-4660-ac76-f31321065f2b.png",
+     "leather-makeup-bag-616874_d1b7aec2-4d64-4b28-808d-09af449c5783.png",
+     "leather-makeup-bag-541908_e2eb6893-bf5c-41ee-b731-9a6c56f62d26.png",
+     "leather-makeup-bag-198790_c9f4b145-4ac2-42b9-88a1-3b8a69e503c1.png",
+     "leather-makeup-bag-624236_f8b7cc25-03b9-4e88-81ec-720eaeac3584.png"
     ]
    }
   ]
@@ -2238,6 +2238,17 @@
   "publishedAt": "2024-05-21T10:13:25-03:00",
   "colours": [
    {
+    "name": "Saddle Brown",
+    "oldHandles": [
+     "leather-laptop-tote-antique-brown"
+    ],
+    "images": [
+     "leather-tech-tote-701545_8b1f5c97-31ef-4c9a-86bc-1041ebafbb70.jpg",
+     "leather-tech-tote-561273_6e2b41d8-5056-4483-b0d3-9294274e9e39.jpg",
+     "leather-tech-tote-822172_a117971c-b32d-4220-9704-c33a9046d281.jpg"
+    ]
+   },
+   {
     "name": "Antique Brown",
     "oldHandles": [
      "leather-tech-tote-antique-brown"
@@ -2261,17 +2272,6 @@
      "leather-tech-tote-892712_e95f8bca-678c-48ce-a97c-1d752beab611.jpg",
      "leather-tech-tote-619998_14fe8444-1efc-4cdd-8c69-6a16802b0601.jpg",
      "leather-tech-tote-553882_26e085e8-2fa3-4dcf-9e45-e79a9df66874.jpg"
-    ]
-   },
-   {
-    "name": "Saddle Brown",
-    "oldHandles": [
-     "leather-laptop-tote-antique-brown"
-    ],
-    "images": [
-     "leather-tech-tote-701545_8b1f5c97-31ef-4c9a-86bc-1041ebafbb70.jpg",
-     "leather-tech-tote-561273_6e2b41d8-5056-4483-b0d3-9294274e9e39.jpg",
-     "leather-tech-tote-822172_a117971c-b32d-4220-9704-c33a9046d281.jpg"
     ]
    }
   ]
@@ -2346,6 +2346,31 @@
   "publishedAt": "2024-05-21T05:41:23-03:00",
   "colours": [
    {
+    "name": "Saddle Brown",
+    "oldHandles": [
+     "leather-tote-bag-saddle-brown"
+    ],
+    "images": [
+     "classic-leather-tote-172487.jpg",
+     "classic-leather-tote-188343.jpg",
+     "classic-leather-tote-976696_c4f763bf-5fe0-4163-aa3d-e5e96b7c9986.jpg",
+     "classic-leather-tote-361229_87f59fa5-6e6a-4c6f-89dc-3d0d95021c5f.jpg",
+     "classic-leather-tote-492241.jpg",
+     "leather-tote-with-zipper-627295_d95a8cf2-59af-416b-bf37-ea77749fdd94.jpg",
+     "leather-tote-with-zipper-232676_2860cf3d-2138-41a8-9e0a-a7f38ac3ef7b.jpg",
+     "leather-tote-with-zipper-626215_a53c6239-001a-49b4-bf01-f16469a68bdb.jpg",
+     "leather-tote-with-zipper-774584_88fcee89-9820-4d0b-bdbb-2907750807ae.jpg",
+     "leather-tote-with-zipper-620078_45ad60ae-15b5-4f4b-82c4-5a5255772e7b.jpg",
+     "leather-tote-with-zipper-246824_5f92094d-4dfc-42e5-9ed3-6cb28f1b872d.jpg",
+     "leather-tote-with-zipper-940111.jpg",
+     "leather-tote-with-zipper-715960.jpg",
+     "leather-tote-with-zipper-377218_6e44d9b1-9e1b-4582-9104-f61cd60e9459.jpg",
+     "leather-tote-with-zipper-459856.jpg",
+     "leather-tote-with-zipper-847312.jpg",
+     "Packaging_1_copy-min_1_2ae2361f-5a37-4bc6-8a2b-5bc45433ee7e_1.jpg"
+    ]
+   },
+   {
     "name": "Hazelnut Brown",
     "oldHandles": [
      "classic-leather-tote-hazelnut-brown"
@@ -2378,31 +2403,6 @@
      "leather-tote-with-zipper-618983_53404030-9525-40db-99e8-dd4b4701b0a5.jpg",
      "leather-tote-with-zipper-158073_79bbc7e1-df07-43c3-a3e0-73cb8f910da8.jpg",
      "classic-leather-tote-916532_865ba550-684d-4cc5-bce4-c0a2b6c11f5e_1.jpg"
-    ]
-   },
-   {
-    "name": "Saddle Brown",
-    "oldHandles": [
-     "leather-tote-bag-saddle-brown"
-    ],
-    "images": [
-     "classic-leather-tote-172487.jpg",
-     "classic-leather-tote-188343.jpg",
-     "classic-leather-tote-976696_c4f763bf-5fe0-4163-aa3d-e5e96b7c9986.jpg",
-     "classic-leather-tote-361229_87f59fa5-6e6a-4c6f-89dc-3d0d95021c5f.jpg",
-     "classic-leather-tote-492241.jpg",
-     "leather-tote-with-zipper-627295_d95a8cf2-59af-416b-bf37-ea77749fdd94.jpg",
-     "leather-tote-with-zipper-232676_2860cf3d-2138-41a8-9e0a-a7f38ac3ef7b.jpg",
-     "leather-tote-with-zipper-626215_a53c6239-001a-49b4-bf01-f16469a68bdb.jpg",
-     "leather-tote-with-zipper-774584_88fcee89-9820-4d0b-bdbb-2907750807ae.jpg",
-     "leather-tote-with-zipper-620078_45ad60ae-15b5-4f4b-82c4-5a5255772e7b.jpg",
-     "leather-tote-with-zipper-246824_5f92094d-4dfc-42e5-9ed3-6cb28f1b872d.jpg",
-     "leather-tote-with-zipper-940111.jpg",
-     "leather-tote-with-zipper-715960.jpg",
-     "leather-tote-with-zipper-377218_6e44d9b1-9e1b-4582-9104-f61cd60e9459.jpg",
-     "leather-tote-with-zipper-459856.jpg",
-     "leather-tote-with-zipper-847312.jpg",
-     "Packaging_1_copy-min_1_2ae2361f-5a37-4bc6-8a2b-5bc45433ee7e_1.jpg"
     ]
    }
   ]
@@ -2600,21 +2600,6 @@
   "publishedAt": "2024-05-21T05:25:51-03:00",
   "colours": [
    {
-    "name": "Serena Brown",
-    "oldHandles": [
-     "mid-wing-leather-wallet-serena-brown"
-    ],
-    "images": [
-     "mid-wing-leather-wallet-230055_26322f79-f89f-4db1-b6b6-7048f926b88c_1.jpg",
-     "mid-wing-leather-wallet-287864_cbf402d7-a9bf-4db9-a5a9-ed7777b68468_1.jpg",
-     "mid-wing-leather-wallet-884913_8af4d645-f99e-4398-98d6-f70351715861_1.jpg",
-     "mid-wing-leather-wallet-881794_c2cbc81e-eed6-4cb1-a6b7-0009bc9044ba_1.jpg",
-     "mid-wing-leather-wallet-308839_c0bb7fb2-737b-48be-a65b-569e0a5a0ba7_1.jpg",
-     "mid-wing-leather-wallet-350610_a61d7ab2-07a2-45e7-b00c-689e45a041cc_1.jpg",
-     "mid-wing-leather-wallet-612898_f8f89e7e-ea8d-4534-a91a-0c23e0569c6f_1.jpg"
-    ]
-   },
-   {
     "name": "Dark Brown",
     "oldHandles": [
      "mid-wing-leather-wallet-dark-brown"
@@ -2628,6 +2613,21 @@
      "mid-wing-leather-wallet-230055_1.jpg",
      "mid-wing-leather-wallet-612898_1.jpg",
      "mid-wing-leather-wallet-328544.jpg"
+    ]
+   },
+   {
+    "name": "Serena Brown",
+    "oldHandles": [
+     "mid-wing-leather-wallet-serena-brown"
+    ],
+    "images": [
+     "mid-wing-leather-wallet-230055_26322f79-f89f-4db1-b6b6-7048f926b88c_1.jpg",
+     "mid-wing-leather-wallet-287864_cbf402d7-a9bf-4db9-a5a9-ed7777b68468_1.jpg",
+     "mid-wing-leather-wallet-884913_8af4d645-f99e-4398-98d6-f70351715861_1.jpg",
+     "mid-wing-leather-wallet-881794_c2cbc81e-eed6-4cb1-a6b7-0009bc9044ba_1.jpg",
+     "mid-wing-leather-wallet-308839_c0bb7fb2-737b-48be-a65b-569e0a5a0ba7_1.jpg",
+     "mid-wing-leather-wallet-350610_a61d7ab2-07a2-45e7-b00c-689e45a041cc_1.jpg",
+     "mid-wing-leather-wallet-612898_f8f89e7e-ea8d-4534-a91a-0c23e0569c6f_1.jpg"
     ]
    }
   ]
@@ -2767,6 +2767,21 @@
     ]
    },
    {
+    "name": "Dark Brown",
+    "oldHandles": [
+     "dark-brown-mini-tote"
+    ],
+    "images": [
+     "Darkbrownmini2.jpg",
+     "Darkbrownmini6.jpg",
+     "Darkbrownmini5.jpg",
+     "Darkbrownmini4.jpg",
+     "Darkbrownmini1.jpg",
+     "Darkbrownmini7.jpg",
+     "WhatsApp_Image_2024-07-02_at_15.07.32_3.jpg"
+    ]
+   },
+   {
     "name": "Hazelnut",
     "oldHandles": [
      "hazelnut-mini-tote"
@@ -2783,18 +2798,18 @@
     ]
    },
    {
-    "name": "Dark Brown",
+    "name": "Bordeaux",
     "oldHandles": [
-     "dark-brown-mini-tote"
+     "bordeaux-mini-totes"
     ],
     "images": [
-     "Darkbrownmini2.jpg",
-     "Darkbrownmini6.jpg",
-     "Darkbrownmini5.jpg",
-     "Darkbrownmini4.jpg",
-     "Darkbrownmini1.jpg",
-     "Darkbrownmini7.jpg",
-     "WhatsApp_Image_2024-07-02_at_15.07.32_3.jpg"
+     "Bordeauxmini6.jpg",
+     "Bordeauxmini2.jpg",
+     "Bordeauxmini3.jpg",
+     "Bordeauxmini5.jpg",
+     "Bordeauxmini7_1.jpg",
+     "Bordeauxmini8.jpg",
+     "WhatsApp_Image_2024-07-02_at_15.07.32_2_01.jpg"
     ]
    },
    {
@@ -2813,21 +2828,6 @@
      "Photoroom_20240313_215220.jpg",
      "Hides_minitote.jpg",
      "12_efa5e244-8483-4368-a557-6dc4cb1027a4_01.jpg",
-     "WhatsApp_Image_2024-07-02_at_15.07.32_2_01.jpg"
-    ]
-   },
-   {
-    "name": "Bordeaux",
-    "oldHandles": [
-     "bordeaux-mini-totes"
-    ],
-    "images": [
-     "Bordeauxmini6.jpg",
-     "Bordeauxmini2.jpg",
-     "Bordeauxmini3.jpg",
-     "Bordeauxmini5.jpg",
-     "Bordeauxmini7_1.jpg",
-     "Bordeauxmini8.jpg",
      "WhatsApp_Image_2024-07-02_at_15.07.32_2_01.jpg"
     ]
    }
@@ -3014,43 +3014,6 @@
   "publishedAt": "2024-05-21T08:36:01-03:00",
   "colours": [
    {
-    "name": "Saffiano Black",
-    "oldHandles": [
-     "nexus-leather-belt-bag-saffiano-black"
-    ],
-    "images": [
-     "nexus-leather-belt-bag-saffiano-black2.jpg",
-     "nexus-leather-belt-bag-saffiano-black-04_9bce2be8-c996-4002-b943-139333839c1e.jpg",
-     "nexus-leather-belt-bag-saffiano-black0.jpg",
-     "nexus-leather-belt-bag-saffiano-black1.jpg"
-    ]
-   },
-   {
-    "name": "Croco Black",
-    "oldHandles": [
-     "nexus-leather-belt-bag-croco-black"
-    ],
-    "images": [
-     "nexus-leather-belt-bag-croco-black-01_7cd69d27-715a-4606-8081-daf21646cb31.jpg",
-     "nexus-leather-belt-bag-croco-black_3f5a0e9e-109d-443a-af06-5ee14812820d.jpg",
-     "nexus-leather-belt-bag-croco-black0.jpg",
-     "nexus-leather-belt-bag-croco-black1.jpg"
-    ]
-   },
-   {
-    "name": "Antique Brown",
-    "oldHandles": [
-     "nexus-leather-belt-bag-antique-brown"
-    ],
-    "images": [
-     "nexus-leather-belt-bag-antique-brown__05.jpg",
-     "Fannyontablewebready_15_1.jpg",
-     "nexus-leather-belt-bag-007_faec7ce8-d3e3-47ca-bfd1-a32bd41b9cd0.jpg",
-     "nexus-leather-belt-bag-antique-brown__01.jpg",
-     "nexus-leather-belt-bag-antique-brown__02.jpg"
-    ]
-   },
-   {
     "name": "Saddle Brown",
     "oldHandles": [
      "nexus-leather-belt-bag-saddle-brown"
@@ -3072,6 +3035,43 @@
      "nexus-leather-belt-bag-haselunt-03_bc089c81-777b-4b1f-9e1a-6aec4acbad0c.jpg",
      "nexus-leather-belt-bag-hazelnut_0001.jpg",
      "nexus-leather-belt-bag-hazelnut_0002.jpg"
+    ]
+   },
+   {
+    "name": "Antique Brown",
+    "oldHandles": [
+     "nexus-leather-belt-bag-antique-brown"
+    ],
+    "images": [
+     "nexus-leather-belt-bag-antique-brown__05.jpg",
+     "Fannyontablewebready_15_1.jpg",
+     "nexus-leather-belt-bag-007_faec7ce8-d3e3-47ca-bfd1-a32bd41b9cd0.jpg",
+     "nexus-leather-belt-bag-antique-brown__01.jpg",
+     "nexus-leather-belt-bag-antique-brown__02.jpg"
+    ]
+   },
+   {
+    "name": "Saffiano Black",
+    "oldHandles": [
+     "nexus-leather-belt-bag-saffiano-black"
+    ],
+    "images": [
+     "nexus-leather-belt-bag-saffiano-black2.jpg",
+     "nexus-leather-belt-bag-saffiano-black-04_9bce2be8-c996-4002-b943-139333839c1e.jpg",
+     "nexus-leather-belt-bag-saffiano-black0.jpg",
+     "nexus-leather-belt-bag-saffiano-black1.jpg"
+    ]
+   },
+   {
+    "name": "Croco Black",
+    "oldHandles": [
+     "nexus-leather-belt-bag-croco-black"
+    ],
+    "images": [
+     "nexus-leather-belt-bag-croco-black-01_7cd69d27-715a-4606-8081-daf21646cb31.jpg",
+     "nexus-leather-belt-bag-croco-black_3f5a0e9e-109d-443a-af06-5ee14812820d.jpg",
+     "nexus-leather-belt-bag-croco-black0.jpg",
+     "nexus-leather-belt-bag-croco-black1.jpg"
     ]
    }
   ]
@@ -3224,6 +3224,30 @@
   "publishedAt": "2024-05-21T09:21:58-03:00",
   "colours": [
    {
+    "name": "Saddle Brown",
+    "oldHandles": [
+     "rasage-toiletry-kit-saddle-brown"
+    ],
+    "images": [
+     "rasage-toiletry-kit-545196_488221a6-2333-4efb-ae75-3272ea272362_1.jpg",
+     "rasage-toiletry-kit-517366_c8605a9b-0fa0-4f4f-8611-3b80ed90d815_1.jpg",
+     "rasage-toiletry-kit-700075_fa2ae1bd-5544-4040-8f9a-633b7f187136.jpg",
+     "rasage-toiletry-kit-159770_c0ea2820-89ed-4a25-8a18-62ffe5ec61dd.jpg"
+    ]
+   },
+   {
+    "name": "Antique Brown",
+    "oldHandles": [
+     "rasage-toiletry-kit-antique-brown"
+    ],
+    "images": [
+     "rasage-toiletry-kit-321423_1.jpg",
+     "rasage-toiletry-kit-696821_1.jpg",
+     "rasage-toiletry-kit-856102_6b09c1ad-c667-45a1-a2ea-d603ab3a5024.jpg",
+     "rasage-toiletry-kit-492215_8793c6d7-9fbb-4c02-9a33-8306b89f858a.jpg"
+    ]
+   },
+   {
     "name": "Tan",
     "oldHandles": [
      "rasage-toiletry-kit-tan"
@@ -3237,18 +3261,6 @@
     ]
    },
    {
-    "name": "Saddle Brown",
-    "oldHandles": [
-     "rasage-toiletry-kit-saddle-brown"
-    ],
-    "images": [
-     "rasage-toiletry-kit-545196_488221a6-2333-4efb-ae75-3272ea272362_1.jpg",
-     "rasage-toiletry-kit-517366_c8605a9b-0fa0-4f4f-8611-3b80ed90d815_1.jpg",
-     "rasage-toiletry-kit-700075_fa2ae1bd-5544-4040-8f9a-633b7f187136.jpg",
-     "rasage-toiletry-kit-159770_c0ea2820-89ed-4a25-8a18-62ffe5ec61dd.jpg"
-    ]
-   },
-   {
     "name": "Black",
     "oldHandles": [
      "rasage-toiletry-kit-black"
@@ -3259,18 +3271,6 @@
      "rasage-toiletry-kit-733743_1.jpg",
      "rasage-toiletry-kit-607169_1.jpg",
      "rasage-toiletry-kit-868621_9f6282a7-3576-4664-99a2-ec4091cea8be.jpg"
-    ]
-   },
-   {
-    "name": "Antique Brown",
-    "oldHandles": [
-     "rasage-toiletry-kit-antique-brown"
-    ],
-    "images": [
-     "rasage-toiletry-kit-321423_1.jpg",
-     "rasage-toiletry-kit-696821_1.jpg",
-     "rasage-toiletry-kit-856102_6b09c1ad-c667-45a1-a2ea-d603ab3a5024.jpg",
-     "rasage-toiletry-kit-492215_8793c6d7-9fbb-4c02-9a33-8306b89f858a.jpg"
     ]
    }
   ]
@@ -3704,6 +3704,28 @@
   "publishedAt": "2024-05-21T08:26:02-03:00",
   "colours": [
    {
+    "name": "Dark Brown",
+    "oldHandles": [
+     "slim-leather-briefcase-17-dark-brown"
+    ],
+    "images": [
+     "MGP1114-Editcopy_3_1.jpg",
+     "slim-leather-briefcase-449915_1.jpg",
+     "slim-leather-briefcase-867628_1.jpg",
+     "slim-leather-briefcase-204035_1.jpg",
+     "slim-leather-briefcase-701045_1.jpg",
+     "slim-leather-briefcase-316731_1.jpg",
+     "slim-leather-briefcase-178159_1.jpg",
+     "slim-leather-briefcase-947707_1.jpg",
+     "slim-leather-briefcase-273733_1.jpg",
+     "slim-leather-briefcase-557515_1.jpg",
+     "slim-leather-briefcase-931435_1.jpg",
+     "slim-leather-briefcase-943867_1.jpg",
+     "slim-leather-briefcase-705339_1.jpg",
+     "Packaging_1_copy-min_8158983f-d364-4c54-92f8-324f3d74345d_1.jpg"
+    ]
+   },
+   {
     "name": "Serena Brown",
     "oldHandles": [
      "slim-leather-briefcase-17-serena-brown"
@@ -3743,28 +3765,6 @@
      "slim-leather-briefcase-484190_6e07a758-14dd-4cac-9ee5-9d174b72eb76_1.jpg",
      "slim-leather-briefcase-293900_084b5753-dd69-42d7-895f-00f2478e6224_1.jpg",
      "Packaging_1_copy-min_0e3296c0-f1f1-4bc6-90b1-e12d9ab61625_1.jpg"
-    ]
-   },
-   {
-    "name": "Dark Brown",
-    "oldHandles": [
-     "slim-leather-briefcase-17-dark-brown"
-    ],
-    "images": [
-     "MGP1114-Editcopy_3_1.jpg",
-     "slim-leather-briefcase-449915_1.jpg",
-     "slim-leather-briefcase-867628_1.jpg",
-     "slim-leather-briefcase-204035_1.jpg",
-     "slim-leather-briefcase-701045_1.jpg",
-     "slim-leather-briefcase-316731_1.jpg",
-     "slim-leather-briefcase-178159_1.jpg",
-     "slim-leather-briefcase-947707_1.jpg",
-     "slim-leather-briefcase-273733_1.jpg",
-     "slim-leather-briefcase-557515_1.jpg",
-     "slim-leather-briefcase-931435_1.jpg",
-     "slim-leather-briefcase-943867_1.jpg",
-     "slim-leather-briefcase-705339_1.jpg",
-     "Packaging_1_copy-min_8158983f-d364-4c54-92f8-324f3d74345d_1.jpg"
     ]
    }
   ]
@@ -3842,6 +3842,22 @@
   "publishedAt": "2024-05-21T05:46:09-03:00",
   "colours": [
    {
+    "name": "Saddle",
+    "oldHandles": [
+     "tech-leather-backpack-saddle"
+    ],
+    "images": [
+     "tech-leather-backpack-374174_1.jpg",
+     "ETSY-6_1.jpg",
+     "ETSY-2_1.jpg",
+     "Hides-199_1.jpg",
+     "Hides-300_1.jpg",
+     "Hides-200_1.jpg",
+     "il_794xN.1688958338_ozak.jpg",
+     "il_794xN.1736426533_8zeh.jpg"
+    ]
+   },
+   {
     "name": "Tan",
     "oldHandles": [
      "tech-leather-backpack-tan"
@@ -3894,22 +3910,6 @@
      "4_5_-min_1.jpg",
      "tech-leather-backpack-921118_ecc239f9-d40f-415c-8f13-132e992f5a97_1.jpg"
     ]
-   },
-   {
-    "name": "Saddle",
-    "oldHandles": [
-     "tech-leather-backpack-saddle"
-    ],
-    "images": [
-     "tech-leather-backpack-374174_1.jpg",
-     "ETSY-6_1.jpg",
-     "ETSY-2_1.jpg",
-     "Hides-199_1.jpg",
-     "Hides-300_1.jpg",
-     "Hides-200_1.jpg",
-     "il_794xN.1688958338_ozak.jpg",
-     "il_794xN.1736426533_8zeh.jpg"
-    ]
    }
   ]
  },
@@ -3942,6 +3942,25 @@
   "publishedAt": "2024-10-30T04:14:04-03:00",
   "colours": [
    {
+    "name": "Saddle Brown",
+    "oldHandles": [
+     "leather-tech-sleeve-saddle-brown"
+    ],
+    "images": [
+     "leather-tech-sleeve-saddle-brown-006.jpg",
+     "leather-tech-sleeve-saddle-brown-002.jpg",
+     "leather-tech-sleeve-saddle-brown-003.jpg",
+     "leather-tech-sleeve-saddle-brown-004.jpg",
+     "leather-tech-sleeve-saddle-brown-005.jpg",
+     "leather-tech-sleeve-saddle-brown-008.jpg",
+     "leather-tech-sleeve-saddle-brown-009.jpg",
+     "leather-tech-sleeve-saddle-brown-0010.jpg",
+     "leather-tech-sleeve-saddle-brown-0011.jpg",
+     "leather-tech-sleeve-saddle-brown-00back.jpg",
+     "leather-tech-sleeve-saddle-brown-0012344.jpg"
+    ]
+   },
+   {
     "name": "Black",
     "oldHandles": [
      "leather-tech-sleeve-black"
@@ -3959,25 +3978,6 @@
      "13_76742b23-9d9d-4ce7-b5a3-fe3259bd2813.jpg",
      "15_f4c56cb8-a396-47f4-b7ac-bf39ee4c2696.jpg",
      "1233.jpg"
-    ]
-   },
-   {
-    "name": "Saddle Brown",
-    "oldHandles": [
-     "leather-tech-sleeve-saddle-brown"
-    ],
-    "images": [
-     "leather-tech-sleeve-saddle-brown-006.jpg",
-     "leather-tech-sleeve-saddle-brown-002.jpg",
-     "leather-tech-sleeve-saddle-brown-003.jpg",
-     "leather-tech-sleeve-saddle-brown-004.jpg",
-     "leather-tech-sleeve-saddle-brown-005.jpg",
-     "leather-tech-sleeve-saddle-brown-008.jpg",
-     "leather-tech-sleeve-saddle-brown-009.jpg",
-     "leather-tech-sleeve-saddle-brown-0010.jpg",
-     "leather-tech-sleeve-saddle-brown-0011.jpg",
-     "leather-tech-sleeve-saddle-brown-00back.jpg",
-     "leather-tech-sleeve-saddle-brown-0012344.jpg"
     ]
    }
   ]
@@ -4117,22 +4117,24 @@
   "publishedAt": "2024-05-21T05:08:44-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "tourist-50l-leather-duffle-black"
+     "tourist-50l-leather-duffle-saddle-brown"
     ],
     "images": [
-     "tourist-50l-leather-duffle-935329_7c08dd0b-0d11-4878-94e9-53b84077feef_1.jpg",
-     "tourist-50l-leather-duffle-179253_bc27fa0a-5829-46e2-a1a0-7bd0b26d20de_1.jpg",
-     "tourist-50l-leather-duffle-452856_a2baa4bb-980a-431d-82b8-01ccb1a6fd1c_1.jpg",
-     "tourist-50l-leather-duffle-832269_c0e2d796-639a-4c82-bf86-8da2a1542040_1.jpg",
-     "tourist-50l-leather-duffle-783827_bad67792-599f-4c1a-ae76-8d803771b62b_1.jpg",
-     "tourist-50l-leather-duffle-521166_3002684a-3eb8-41ed-9e9c-d072fcf01894_1.jpg",
-     "tourist-50l-leather-duffle-708127_95170524-9a60-422a-b71c-fa78a03e55a8_1.jpg",
-     "tourist-50l-leather-duffle-986465_e31e3964-867f-4815-8b07-7a7b3ed307d8_1.jpg",
-     "tourist-50l-leather-duffle-748739_d4d20ac7-a404-45b2-8413-dcda54b4150a_1.jpg",
-     "tourist-50l-leather-duffle-994166_9c8d95d6-72bf-408c-b9a3-e768abd546c9_1.jpg",
-     "tourist-50l-leather-duffle-542004_fb47bfca-0887-4263-9b6d-c0aef03d20af_1.jpg"
+     "DSC04018_1_-min_1.jpg",
+     "tourist-50l-leather-duffle-526871_1.jpg",
+     "tourist-50l-leather-duffle-943336_1.jpg",
+     "tourist-50l-leather-duffle-355844_1.jpg",
+     "tourist-50l-leather-duffle-873455_1.jpg",
+     "tourist-50l-leather-duffle-951558_1.jpg",
+     "tourist-50l-leather-duffle-634766_1.jpg",
+     "tourist-50l-leather-duffle-949840_1.jpg",
+     "tourist-50l-leather-duffle-731802_1.jpg",
+     "tourist-50l-leather-duffle-580949_1.jpg",
+     "tourist-50l-leather-duffle-492466_1.jpg",
+     "tourist-50l-leather-duffle-224930_1.jpg",
+     "tourist-50l-leather-duffle-802260_1.jpg"
     ]
    },
    {
@@ -4152,24 +4154,22 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "tourist-50l-leather-duffle-saddle-brown"
+     "tourist-50l-leather-duffle-black"
     ],
     "images": [
-     "DSC04018_1_-min_1.jpg",
-     "tourist-50l-leather-duffle-526871_1.jpg",
-     "tourist-50l-leather-duffle-943336_1.jpg",
-     "tourist-50l-leather-duffle-355844_1.jpg",
-     "tourist-50l-leather-duffle-873455_1.jpg",
-     "tourist-50l-leather-duffle-951558_1.jpg",
-     "tourist-50l-leather-duffle-634766_1.jpg",
-     "tourist-50l-leather-duffle-949840_1.jpg",
-     "tourist-50l-leather-duffle-731802_1.jpg",
-     "tourist-50l-leather-duffle-580949_1.jpg",
-     "tourist-50l-leather-duffle-492466_1.jpg",
-     "tourist-50l-leather-duffle-224930_1.jpg",
-     "tourist-50l-leather-duffle-802260_1.jpg"
+     "tourist-50l-leather-duffle-935329_7c08dd0b-0d11-4878-94e9-53b84077feef_1.jpg",
+     "tourist-50l-leather-duffle-179253_bc27fa0a-5829-46e2-a1a0-7bd0b26d20de_1.jpg",
+     "tourist-50l-leather-duffle-452856_a2baa4bb-980a-431d-82b8-01ccb1a6fd1c_1.jpg",
+     "tourist-50l-leather-duffle-832269_c0e2d796-639a-4c82-bf86-8da2a1542040_1.jpg",
+     "tourist-50l-leather-duffle-783827_bad67792-599f-4c1a-ae76-8d803771b62b_1.jpg",
+     "tourist-50l-leather-duffle-521166_3002684a-3eb8-41ed-9e9c-d072fcf01894_1.jpg",
+     "tourist-50l-leather-duffle-708127_95170524-9a60-422a-b71c-fa78a03e55a8_1.jpg",
+     "tourist-50l-leather-duffle-986465_e31e3964-867f-4815-8b07-7a7b3ed307d8_1.jpg",
+     "tourist-50l-leather-duffle-748739_d4d20ac7-a404-45b2-8413-dcda54b4150a_1.jpg",
+     "tourist-50l-leather-duffle-994166_9c8d95d6-72bf-408c-b9a3-e768abd546c9_1.jpg",
+     "tourist-50l-leather-duffle-542004_fb47bfca-0887-4263-9b6d-c0aef03d20af_1.jpg"
     ]
    }
   ]
@@ -4280,21 +4280,24 @@
   "publishedAt": "2024-05-21T05:16:47-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "traveler-45l-leather-duffle-black"
+     "traveler-45l-leather-duffle-saddle-brown"
     ],
     "images": [
-     "traveler-45l-leather-duffle-467628_b2265900-f6b2-42be-8c56-d1c036e285c5_1.jpg",
-     "traveler-45l-leather-duffle-614944_6e43f561-fa62-44d5-84a4-67f512f3c0be_1.jpg",
-     "traveler-45l-leather-duffle-286908_19a70754-15ad-431e-b0b7-af7510ed94ac_1.jpg",
-     "traveler-45l-leather-duffle-615339_59142fb8-47e7-4791-a58f-782a650028ff_1.jpg",
-     "traveler-45l-leather-duffle-197135_2b354597-e6e4-4870-b472-a32ea7d28ae3_1.jpg",
-     "traveler-45l-leather-duffle-779160_6072e715-c56b-41a1-b788-840dd617db8d_1.jpg",
-     "traveler-45l-leather-duffle-401378_3aef267f-f5dc-4d8d-a11a-089e5b7979c6_1.jpg",
-     "traveler-45l-leather-duffle-450864_b66d2ab7-705b-4747-997f-078a9020e453_1.jpg",
-     "traveler-45l-leather-duffle-338963_2e66a83f-c02d-4fdc-9cbb-d2567599a31d_1.jpg",
-     "traveler-45l-leather-duffle-336597_3b38f580-f77b-4b7f-8393-c4f8d30ee4b1_1.jpg"
+     "MAR07429_1_1_-min_1_1.jpg",
+     "traveler-45l-leather-duffle-221858_1.jpg",
+     "traveler-45l-leather-duffle-530916_1.jpg",
+     "traveler-45l-leather-duffle-529685_1.jpg",
+     "traveler-45l-leather-duffle-171264_1.jpg",
+     "traveler-45l-leather-duffle-253586_1.jpg",
+     "traveler-45l-leather-duffle-618422_1.jpg",
+     "traveler-45l-leather-duffle-318767_1.jpg",
+     "traveler-45l-leather-duffle-495929_1.jpg",
+     "traveler-45l-leather-duffle-629933_1.jpg",
+     "traveler-45l-leather-duffle-411196_1.jpg",
+     "traveler-45l-leather-duffle-875596_1.jpg",
+     "traveler-45l-leather-duffle-551132_1.jpg"
     ]
    },
    {
@@ -4315,24 +4318,21 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "traveler-45l-leather-duffle-saddle-brown"
+     "traveler-45l-leather-duffle-black"
     ],
     "images": [
-     "MAR07429_1_1_-min_1_1.jpg",
-     "traveler-45l-leather-duffle-221858_1.jpg",
-     "traveler-45l-leather-duffle-530916_1.jpg",
-     "traveler-45l-leather-duffle-529685_1.jpg",
-     "traveler-45l-leather-duffle-171264_1.jpg",
-     "traveler-45l-leather-duffle-253586_1.jpg",
-     "traveler-45l-leather-duffle-618422_1.jpg",
-     "traveler-45l-leather-duffle-318767_1.jpg",
-     "traveler-45l-leather-duffle-495929_1.jpg",
-     "traveler-45l-leather-duffle-629933_1.jpg",
-     "traveler-45l-leather-duffle-411196_1.jpg",
-     "traveler-45l-leather-duffle-875596_1.jpg",
-     "traveler-45l-leather-duffle-551132_1.jpg"
+     "traveler-45l-leather-duffle-467628_b2265900-f6b2-42be-8c56-d1c036e285c5_1.jpg",
+     "traveler-45l-leather-duffle-614944_6e43f561-fa62-44d5-84a4-67f512f3c0be_1.jpg",
+     "traveler-45l-leather-duffle-286908_19a70754-15ad-431e-b0b7-af7510ed94ac_1.jpg",
+     "traveler-45l-leather-duffle-615339_59142fb8-47e7-4791-a58f-782a650028ff_1.jpg",
+     "traveler-45l-leather-duffle-197135_2b354597-e6e4-4870-b472-a32ea7d28ae3_1.jpg",
+     "traveler-45l-leather-duffle-779160_6072e715-c56b-41a1-b788-840dd617db8d_1.jpg",
+     "traveler-45l-leather-duffle-401378_3aef267f-f5dc-4d8d-a11a-089e5b7979c6_1.jpg",
+     "traveler-45l-leather-duffle-450864_b66d2ab7-705b-4747-997f-078a9020e453_1.jpg",
+     "traveler-45l-leather-duffle-338963_2e66a83f-c02d-4fdc-9cbb-d2567599a31d_1.jpg",
+     "traveler-45l-leather-duffle-336597_3b38f580-f77b-4b7f-8393-c4f8d30ee4b1_1.jpg"
     ]
    }
   ]
@@ -4361,15 +4361,18 @@
   "publishedAt": "2024-05-21T07:52:46-03:00",
   "colours": [
    {
-    "name": "Black",
+    "name": "Saddle Brown",
     "oldHandles": [
-     "urban-leather-messenger-black"
+     "urban-leather-messenger-saddle-brown"
     ],
     "images": [
-     "urban-leather-messenger-322951_72678178-69b9-4a06-a72a-9a5633449918_1.jpg",
-     "urban-leather-messenger-695273_5764943d-154f-4355-bcb6-dc64f78cd72f.jpg",
-     "urban-leather-messenger-262432_762f6d4d-0433-41fa-b954-c1159e0b2c8b.jpg",
-     "urban-leather-messenger-883109_791e0122-cda6-49e3-8251-04b2c4d55f46.jpg"
+     "MGP1696copy_4_1.jpg",
+     "products/urban-leather-messenger-369221.jpg",
+     "products/urban-leather-messenger-153199.jpg",
+     "products/urban-leather-messenger-640454.jpg",
+     "products/urban-leather-messenger-126443.jpg",
+     "WhatsApp_Image_2024-06-21_at_10.42.18-min_29e98cd7-e6df-4689-9331-94df9d8a33c9.jpg",
+     "57_3bfaf21c-4eb1-499a-a777-76450cff9328_1.jpg"
     ]
    },
    {
@@ -4387,18 +4390,15 @@
     ]
    },
    {
-    "name": "Saddle Brown",
+    "name": "Black",
     "oldHandles": [
-     "urban-leather-messenger-saddle-brown"
+     "urban-leather-messenger-black"
     ],
     "images": [
-     "MGP1696copy_4_1.jpg",
-     "products/urban-leather-messenger-369221.jpg",
-     "products/urban-leather-messenger-153199.jpg",
-     "products/urban-leather-messenger-640454.jpg",
-     "products/urban-leather-messenger-126443.jpg",
-     "WhatsApp_Image_2024-06-21_at_10.42.18-min_29e98cd7-e6df-4689-9331-94df9d8a33c9.jpg",
-     "57_3bfaf21c-4eb1-499a-a777-76450cff9328_1.jpg"
+     "urban-leather-messenger-322951_72678178-69b9-4a06-a72a-9a5633449918_1.jpg",
+     "urban-leather-messenger-695273_5764943d-154f-4355-bcb6-dc64f78cd72f.jpg",
+     "urban-leather-messenger-262432_762f6d4d-0433-41fa-b954-c1159e0b2c8b.jpg",
+     "urban-leather-messenger-883109_791e0122-cda6-49e3-8251-04b2c4d55f46.jpg"
     ]
    }
   ]
