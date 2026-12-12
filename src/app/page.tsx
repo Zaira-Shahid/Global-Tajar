@@ -3,7 +3,7 @@ import { site } from "@/data/site";
 // Phase 0 placeholder — replaced by the real landing page in Phase 2.
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center gap-4 bg-navy px-6 text-center">
+    <main className="flex min-h-[80vh] flex-col items-center justify-center gap-4 bg-navy px-6 text-center">
       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
         Phase 0 · Project setup
       </p>
