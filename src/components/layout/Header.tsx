@@ -19,6 +19,7 @@ export function Header() {
   const [productsOpen, setProductsOpen] = useState(false);
   const [openDiv, setOpenDiv] = useState<string | null>(null);
   const count = useInquiry((s) => s.items.length);
+  const setInquiryOpen = useInquiry((s) => s.setOpen);
   const [hydrated, setHydrated] = useState(false);
   const navRef = useRef<HTMLElement>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -141,8 +142,10 @@ export function Header() {
           </ul>
 
           <div className="flex items-center gap-2 md:gap-3">
-            <Link
-              href="/inquiry-list"
+            <button
+              type="button"
+              onClick={() => setInquiryOpen(true)}
+              aria-haspopup="dialog"
               aria-label={`Inquiry list${hydrated && count ? `, ${count} item${count > 1 ? "s" : ""}` : ""}`}
               className="relative rounded-full p-2 text-cream transition-colors hover:text-gold"
             >
@@ -152,7 +155,7 @@ export function Header() {
                   {count}
                 </span>
               )}
-            </Link>
+            </button>
             <Link
               href="/contact"
               className="hidden rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-navy-deep transition-colors hover:bg-gold-soft sm:inline-flex"

@@ -45,3 +45,12 @@ node --experimental-strip-types scripts/verify-data.mjs   # integrity checks
 ```
 
 `scripts/build-leather.mjs` holds the grouping rules, category mapping, gender/use tags, retail-text filter and the list of excluded photos.
+
+## Quote, Inquiry List & WhatsApp (Phase 6)
+
+- **Inquiry List** — `src/lib/inquiry-store.ts` (zustand, saved in the browser), header drawer, `/inquiry-list` page. Quantities start at each product's MOQ.
+- **Forms** — `QuoteForm` (`/contact`, `/inquiry-list`) and `SampleForm` (`/contact?request=samples|catalogue|spec-sheet`). One zod schema (`src/lib/quote-schema.ts`) validates in the browser **and** in the API.
+- **API** — `POST /api/quote` and `/api/samples`: honeypot → per-IP rate limit (5/hour) → Turnstile → validation → Resend team email + buyer auto-reply → `/thank-you`.
+- **Without `RESEND_API_KEY`** the API logs the email to the console in development and returns a clear 503 in production (the form then offers WhatsApp). Set the keys in `.env.local` (see `.env.example`).
+- **Attachments** are limited to 4 MB (Vercel request limit); the brief's 10 MB needs file storage — planned with the CMS phase.
+- **WhatsApp** — `src/lib/whatsapp.ts`: product messages follow brief §11.3; the thank-you page prefills the submitted details.

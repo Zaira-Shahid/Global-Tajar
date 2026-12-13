@@ -8,6 +8,7 @@ import { WhatsAppFab } from "@/components/layout/WhatsAppFab";
 import { MobileCtaBar } from "@/components/layout/MobileCtaBar";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { CookieBar } from "@/components/layout/CookieBar";
+import { InquiryListDrawer } from "@/components/inquiry/InquiryListDrawer";
 import { Analytics } from "@/components/layout/Analytics";
 import { Providers } from "@/components/Providers";
 import "./globals.css";
@@ -53,6 +54,7 @@ export default function RootLayout({
         <MobileCtaBar />
         <BackToTop />
         <CookieBar />
+        <InquiryListDrawer />
         <Analytics />
         </Providers>
       </body>

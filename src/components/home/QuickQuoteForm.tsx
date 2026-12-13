@@ -2,7 +2,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { site } from "@/data/site";
+import { useRouter } from "next/navigation";
 
 const schema = z.object({
   name: z.string().min(2, "Please enter your name"),
@@ -17,16 +17,18 @@ const field =
   "w-full rounded-lg border border-white/20 bg-white/10 px-4 py-3 text-sm text-cream placeholder:text-cream/50 focus:border-gold focus:outline-none";
 
 export default function QuickQuoteForm() {
+  const router = useRouter();
   const {
     register,
     handleSubmit,
     formState: { errors, isSubmitSuccessful },
   } = useForm<Values>({ resolver: zodResolver(schema) });
 
-  // TODO(phase-6): POST to /api/quote (Resend + Turnstile). Until then the inquiry is handed to WhatsApp.
+  // Hand the details to the full quote form (/contact), which collects company, phone and sends the email.
   const onSubmit = (v: Values) => {
-    const text = `Hello Global Tajar, I would like a quote.\nName: ${v.name}\nEmail: ${v.email}\nDivision: ${v.division}\nQuantity: ${v.quantity}${v.message ? `\nMessage: ${v.message}` : ""}`;
-    window.open(`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    const div = v.division === "Leather Goods" ? "leather" : v.division === "Premium Rice" ? "rice" : "salt";
+    const q = new URLSearchParams({ name: v.name, email: v.email, division: div, message: `Quantity: ${v.quantity}${v.message ? `\n${v.message}` : ""}` });
+    router.push(`/contact?${q.toString()}`);
   };
 
   return (
@@ -64,7 +66,7 @@ export default function QuickQuoteForm() {
             Get a Free Quote
           </button>
           <p className="mt-3 text-center text-xs text-cream/60" aria-live="polite">
-            {isSubmitSuccessful ? "Opening WhatsApp with your details…" : "We reply within 24 hours."}
+            {isSubmitSuccessful ? "Taking you to the quote form…" : "Next step: company and phone, then we reply within 24 hours."}
           </p>
         </form>
   );
