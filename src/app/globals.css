@@ -50,13 +50,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1,
-h2,
-h3,
-h4 {
-  font-family: var(--font-display);
-  font-weight: 700;
-  color: var(--navy);
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: var(--navy);
+  }
 }
 
 :focus-visible {
@@ -146,3 +148,8 @@ h4 {
   0%, 100% { transform: scale(1); }
   45% { transform: scale(1.18) rotate(-6deg); }
 }
+
+/* Division accents: --accent = brand colour, --accent-text = darker shade that passes contrast for text on cream/white. */
+[data-division="leather"] { --accent-text: #7a4a2a; }
+[data-division="rice"] { --accent-text: #3f5a24; }
+[data-division="salt"] { --accent-text: #9a4a4a; }

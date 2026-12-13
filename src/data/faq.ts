@@ -60,7 +60,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "Where does your Himalayan salt come from?",
-        a: "Directly from the Khewra Salt Mines in Pakistan's Punjab — the world's largest salt deposit source of Himalayan pink salt.",
+        a: "Directly from the Khewra Salt Mines in Pakistan's Punjab, one of the world's largest salt mines.",
       },
     ],
   },

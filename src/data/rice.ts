@@ -24,6 +24,8 @@ export type RiceVariety = {
   tagline: string;
   image: string | null; // null → labelled placeholder
   types: string[];
+  /** Product-page copy built only from verified site facts + the brief. */
+  description: string;
   /** Shown as a tab on the home page. */
   home: boolean;
   spec: RiceSpec;
@@ -43,6 +45,7 @@ export const riceVarieties: RiceVariety[] = [
     tagline: "Extra-long aged grains with exceptional aroma.",
     image: gt("r1.jpg"),
     types: ["White (steam)", "Sella — golden & creamy", "Brown"],
+    description: "Extra-long aged Basmati with a grain length of 8.3 mm and above and exceptional aroma, SGS certified. Available as white (steam), sella (parboiled, golden and creamy) and brown. Milled, sorted and packed to international food-grade standards for global retail and food service.",
     home: true,
     spec: { grainLength: "8.3 mm+ (SGS certified)", moisture: "12% max", broken: "2% max", purity: null, polish: null, cropYear: null, packing, container20: null, container40: null, moq: "5 MT" },
   },
@@ -52,6 +55,7 @@ export const riceVarieties: RiceVariety[] = [
     tagline: "Elongates to 22 mm on cooking — a Gulf and EU favourite.",
     image: gt("r3.jpg"),
     types: ["Steam", "White sella", "Golden sella"],
+    description: "Parboiled 1121 Basmati elongates to 22 mm on cooking and is a Gulf and EU market favourite. Available as steam, white sella and golden sella, milled and sorted to international standards.",
     home: true,
     spec: { grainLength: "8.3 mm+ raw · up to 22 mm cooked (Sella)", moisture: "12.5% max", broken: "2% max", purity: null, polish: null, cropYear: null, packing, container20: null, container40: null, moq: "5 MT" },
   },
@@ -61,6 +65,7 @@ export const riceVarieties: RiceVariety[] = [
     tagline: "Early-maturing Basmati in steam and sella finishes.",
     image: null,
     types: ["Steam", "Sella"],
+    description: "1509 Basmati is available in steam and sella finishes, milled and sorted for export. Full specifications are confirmed on quotation.",
     home: true,
     spec: { grainLength: "8.3 mm+", moisture: "12.5% max", broken: "2% max", purity: null, polish: null, cropYear: null, packing, container20: null, container40: null, moq: "5 MT" },
   },
@@ -70,6 +75,7 @@ export const riceVarieties: RiceVariety[] = [
     tagline: "Non-Basmati long grain for volume and food-service buyers.",
     image: null,
     types: ["White", "Sella"],
+    description: "PK-386 is a non-Basmati long-grain rice available as white and sella, suited to volume and food-service buyers. Full specifications are confirmed on quotation.",
     home: false,
     spec: { grainLength: null, moisture: null, broken: null, purity: null, polish: null, cropYear: null, packing, container20: null, container40: null, moq: "5 MT" },
   },
@@ -79,6 +85,7 @@ export const riceVarieties: RiceVariety[] = [
     tagline: "Long-grain white and parboiled — the volume workhorse.",
     image: gt("r2.jpg"),
     types: ["Long grain white", "Parboiled"],
+    description: "Food-service grade long-grain rice in white and parboiled forms. IRRI-6 is available with 5% or 25% brokens, with a minimum order of 10 metric tons.",
     home: true,
     spec: { grainLength: "Long grain", moisture: "14% max", broken: "5% or 25%", purity: null, polish: null, cropYear: null, packing, container20: null, container40: null, moq: "10 MT" },
   },
@@ -88,6 +95,7 @@ export const riceVarieties: RiceVariety[] = [
     tagline: "100%, 25% and 5% broken grades for industry and feed.",
     image: null,
     types: ["100% broken", "25% broken", "5% broken"],
+    description: "Broken rice in 100%, 25% and 5% broken grades for industrial, food-processing and feed buyers. Specifications are confirmed on quotation.",
     home: true,
     spec: { grainLength: "Broken kernels", moisture: "14% max", broken: "100% · 25% · 5% grades", purity: null, polish: null, cropYear: null, packing, container20: null, container40: null, moq: "5 MT" },
   },
@@ -116,3 +124,12 @@ export const riceHomeSpecRows = (v: RiceVariety) =>
   rows(v.spec)
     .filter(([label, value]) => value && ["Grain length", "Moisture", "Broken", "Packing", "MOQ"].includes(label))
     .map(([label, value]) => ({ label, value: value as string }));
+
+/** Shared B2B box content for rice pages. Lead time is not provided by the client yet. */
+export const riceB2B = (v: RiceVariety) => ({
+  moq: v.spec.moq,
+  leadTime: "Confirmed on quotation",
+  sample: true,
+  customisation: ["Private-label printed bags", "Custom pack sizes"],
+  packaging: ["Retail packs: 1 / 2 / 5 / 10 kg", "PP bags: 25 / 50 kg", "Jute bags: 25 / 50 kg"],
+});

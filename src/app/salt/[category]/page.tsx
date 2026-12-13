@@ -1,0 +1,57 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { DivisionProductPage } from "@/components/division/DivisionProductPage";
+import { getSaltCategory, saltB2B, saltCategories, saltGrades } from "@/data/salt";
+
+export const dynamicParams = false;
+export const generateStaticParams = () => saltCategories.map((c) => ({ category: c.slug }));
+
+type Props = { params: Promise<{ category: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { category } = await params;
+  const c = getSaltCategory(category);
+  if (!c) return {};
+  return {
+    title: `${c.name} — Wholesale Export from Pakistan`,
+    description: `${c.blurb} MOQ ${c.moq}. Private label and custom packaging available.`,
+    alternates: { canonical: `/salt/${c.slug}` },
+  };
+}
+
+export default async function SaltCategoryPage({ params }: Props) {
+  const { category } = await params;
+  const c = getSaltCategory(category);
+  if (!c) notFound();
+
+  const sized = saltGrades.filter((g) => g.size).map((g) => `${g.grade} ${g.size}`);
+  const specs = [
+    { label: "Origin", value: "Khewra Salt Mines, Pakistan" },
+    { label: "Products", value: c.products.join(" · ") },
+    ...(c.slug === "edible-pink-salt" ? [{ label: "Mesh sizes", value: `${sized.join(" · ")} · other grades on request` }] : []),
+    { label: "MOQ", value: c.moq },
+    { label: "Packaging", value: c.packaging.join(" · ") },
+  ];
+  const keySpecs = specs.filter((s) => ["Origin", "Products", "MOQ"].includes(s.label));
+  const related = saltCategories.filter((x) => x.slug !== c.slug).slice(0, 3);
+
+  return (
+    <DivisionProductPage
+      division="salt"
+      divisionName="Pink Himalayan Salt"
+      basePath="/salt"
+      slug={c.slug}
+      name={c.name}
+      tagline={c.blurb}
+      description={c.description}
+      image={c.image}
+      typesLabel="Products & grades"
+      types={c.products}
+      specs={specs}
+      keySpecs={keySpecs}
+      b2b={saltB2B(c)}
+      related={related.map((r) => ({ slug: r.slug, name: r.name, text: r.blurb, image: r.image }))}
+      relatedTitle="Other Salt Categories"
+    />
+  );
+}

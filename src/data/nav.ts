@@ -28,7 +28,7 @@ export const divisions: Division[] = [
     key: "leather",
     label: "Leather Goods",
     href: "/leather",
-    image: shop("Corporate_gifting_1.jpg", 600),
+    image: shop("MAR07429_1_1_-min_1_1.jpg", 400),
     blurb: "Handcrafted full-grain leather, made in Pakistan.",
     links: [
       { label: "Travel Bags", href: "/leather/travel-bags" },

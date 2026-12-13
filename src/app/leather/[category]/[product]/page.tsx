@@ -1,16 +1,15 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Clock, Globe2, ShieldCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { Tabs } from "@/components/ui/Tabs";
 import { ProductDetail, type DetailColour } from "@/components/product/ProductDetail";
+import { ShippingTab } from "@/components/product/ShippingTab";
+import { TrustStrip } from "@/components/product/TrustStrip";
 import { RelatedRow } from "@/components/product/RelatedRow";
-import { certifications } from "@/data/certifications";
 import { getStyle, leatherStyles, stylesInCategory, styleUrl } from "@/data/leather";
 import { categoryBySlug, leatherCategories } from "@/data/leather-categories";
-import { exportDocuments, paymentTerms, shippingTerms } from "@/data/timeline";
 import { shop } from "@/lib/images";
 import { toCard } from "@/lib/leather-view";
 import { absUrl } from "@/lib/urls";
@@ -133,26 +132,7 @@ export default async function ProductPage({ params }: Props) {
     {
       id: "shipping",
       label: "Packaging & Shipping",
-      content: (
-        <div className="grid max-w-4xl gap-8 text-sm md:grid-cols-2">
-          <div>
-            <h3 className="font-display text-lg font-bold">Packaging</h3>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-ink/80">{s.b2b.packaging.map((p) => <li key={p}>{p}</li>)}</ul>
-            <h3 className="mt-6 font-display text-lg font-bold">Payment</h3>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-ink/80">{paymentTerms.map((p) => <li key={p}>{p}</li>)}</ul>
-          </div>
-          <div>
-            <h3 className="font-display text-lg font-bold">Shipping terms</h3>
-            <ul className="mt-2 space-y-2 text-ink/80">
-              {shippingTerms.map((t) => (
-                <li key={t.term}><strong className="text-navy">{t.term}</strong> — {t.text}</li>
-              ))}
-            </ul>
-            <h3 className="mt-6 font-display text-lg font-bold">Documents</h3>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-ink/80">{exportDocuments.map((d) => <li key={d}>{d}</li>)}</ul>
-          </div>
-        </div>
-      ),
+      content: <ShippingTab packaging={s.b2b.packaging} />,
     },
   ];
 
@@ -188,21 +168,9 @@ export default async function ProductPage({ params }: Props) {
           <Tabs label="Product information" tabs={tabs} />
         </div>
 
-        {/* Trust strip */}
-        <ul className="mt-10 grid gap-4 rounded-[14px] bg-navy p-6 text-cream sm:grid-cols-3" aria-label="Why buy from Global Tajar">
-          <li className="flex items-center gap-3">
-            <ShieldCheck aria-hidden className="shrink-0 text-gold" />
-            <span className="text-sm">{certifications.slice(0, 3).map((c) => c.name).join(" · ")}</span>
-          </li>
-          <li className="flex items-center gap-3">
-            <Globe2 aria-hidden className="shrink-0 text-gold" />
-            <span className="text-sm">Exported to {site.stats.countries}+ countries</span>
-          </li>
-          <li className="flex items-center gap-3">
-            <Clock aria-hidden className="shrink-0 text-gold" />
-            <span className="text-sm">Reply within 24 hours</span>
-          </li>
-        </ul>
+        <div className="mt-10">
+          <TrustStrip />
+        </div>
       </div>
 
       {related.length > 0 && (

@@ -28,7 +28,7 @@ const cards = [
   {
     key: "salt",
     title: "Pink Himalayan Salt",
-    text: "100% natural Khewra salt in culinary, bulk, spa and décor grades — directly from the world's largest salt deposit.",
+    text: "100% natural Khewra salt in culinary, bulk, spa and décor grades — straight from the Khewra Salt Mines.",
     href: "/salt",
     image: gt("salt.webp"),
     contain: false,

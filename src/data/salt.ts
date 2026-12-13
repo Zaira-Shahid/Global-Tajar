@@ -11,6 +11,9 @@ export type SaltCategory = {
   image: string | null;
   products: string[];
   moq: string;
+  description: string;
+  customisation: string[];
+  packaging: string[];
 };
 
 export const saltCategories: SaltCategory[] = [
@@ -21,6 +24,9 @@ export const saltCategories: SaltCategory[] = [
     image: gt("salt.webp"),
     products: ["Fine (0.3–0.5 mm)", "Medium", "Coarse (2–5 mm)", "Granules", "Chunks", "Grinder bottles"],
     moq: "1 MT (retail jars: 2,000 units)",
+    description: "Natural Himalayan pink salt for culinary use, sourced directly from the Khewra Salt Mines. Available from fine (0.3–0.5 mm) to coarse (2–5 mm), as granules and chunks, and in grinder bottles. Supplied in bulk or as retail-ready private-label jars.",
+    customisation: ["Private-label jars and pouches","Custom grades on request","Grinder bottles"],
+    packaging: ["Bulk: 25 kg bags or 1 MT","Retail-ready glass / PET jars (private label)","Grinder bottles"],
   },
   {
     slug: "black-white-himalayan",
@@ -29,6 +35,9 @@ export const saltCategories: SaltCategory[] = [
     image: gt("s2.webp"),
     products: ["Kala namak (black)", "White Himalayan salt"],
     moq: "1 MT",
+    description: "Kala namak (black salt) and white Himalayan salt for culinary use, supplied in bulk or retail packs.",
+    customisation: ["Private-label retail packs","Custom grades on request"],
+    packaging: ["Bulk bags","Retail packs"],
   },
   {
     slug: "lamps-decor",
@@ -37,6 +46,9 @@ export const saltCategories: SaltCategory[] = [
     image: null,
     products: ["Natural lamps", "Carved / shaped lamps", "USB lamps", "Candle holders"],
     moq: "500 pcs",
+    description: "Natural and hand-carved Himalayan salt lamps, USB lamps and candle holders for retail and wholesale. Minimum order 500 pieces.",
+    customisation: ["Sizes and shapes on request","Branded gift packaging"],
+    packaging: ["Export cartons","Custom branded packaging on request"],
   },
   {
     slug: "cooking-blocks",
@@ -45,6 +57,9 @@ export const saltCategories: SaltCategory[] = [
     image: null,
     products: ["Cooking / serving plates", "Slabs", "Bowls", "Shot glasses"],
     moq: "On request",
+    description: "Cooking and serving plates, slabs, bowls and shot glasses cut from Himalayan salt.",
+    customisation: ["Sizes and shapes on request","Branded gift packaging"],
+    packaging: ["Export cartons","Custom branded packaging on request"],
   },
   {
     slug: "bath-spa",
@@ -53,6 +68,9 @@ export const saltCategories: SaltCategory[] = [
     image: null,
     products: ["Bath salt", "Massage stones", "Salt tiles / bricks"],
     moq: "On request",
+    description: "Bath salt, massage stones and salt tiles or bricks for spa and wellness brands.",
+    customisation: ["Private-label packs","Custom grades on request"],
+    packaging: ["Export cartons","Custom branded packaging on request"],
   },
   {
     slug: "animal-lick",
@@ -61,6 +79,9 @@ export const saltCategories: SaltCategory[] = [
     image: null,
     products: ["Lick blocks", "Lick rocks with rope"],
     moq: "On request",
+    description: "Mineral salt lick blocks and rocks for livestock, with rope on request.",
+    customisation: ["Custom block sizes on request"],
+    packaging: ["Export cartons","Custom branded packaging on request"],
   },
   {
     slug: "industrial-salt",
@@ -69,6 +90,9 @@ export const saltCategories: SaltCategory[] = [
     image: null,
     products: ["De-icing", "Water softening", "Industrial grades"],
     moq: "1 MT",
+    description: "Bulk salt for de-icing, water softening and industrial use. Minimum order 1 metric ton.",
+    customisation: ["Custom grades on request"],
+    packaging: ["Bulk bags","Bulk loading"],
   },
 ];
 export const getSaltCategory = (slug: string) => saltCategories.find((c) => c.slug === slug);
@@ -101,3 +125,11 @@ export const saltTiles: SaltTile[] = [
   { category: "edible-pink-salt", name: "Coarse Pink Crystals", caption: "Culinary & bath grades", image: gt("s3.avif"), aspect: "aspect-square" },
   { category: "animal-lick", name: "Animal Lick", caption: "Mineral salt blocks", image: null, aspect: "aspect-[4/3]" },
 ];
+
+export const saltB2B = (c: SaltCategory) => ({
+  moq: c.moq,
+  leadTime: "Confirmed on quotation",
+  sample: true,
+  customisation: c.customisation,
+  packaging: c.packaging,
+});

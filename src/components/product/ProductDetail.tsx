@@ -1,12 +1,13 @@
 "use client";
 import { useState } from "react";
 import Image from "next/image";
-import { ClipboardCheck, FileText } from "lucide-react";
+import { FileText } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { AddToInquiryButton } from "@/components/inquiry/AddToInquiryButton";
 import { WhatsAppButton } from "@/components/inquiry/WhatsAppButton";
 import { colourHex, swatchFile } from "@/data/colours";
 import { shop } from "@/lib/images";
+import { B2BBox } from "./B2BBox";
 import { ProductGallery, type GalleryImage } from "./ProductGallery";
 
 export type DetailColour = { name: string; images: GalleryImage[] };
@@ -87,34 +88,9 @@ export function ProductDetail(p: DetailProps) {
           ))}
         </dl>
 
-        {/* B2B box instead of a price */}
-        <section aria-label="Wholesale information" className="mt-6 rounded-[14px] border-2 border-gold/60 bg-white p-5">
-          <h2 className="flex items-center gap-2 font-display text-lg font-bold">
-            <ClipboardCheck size={20} aria-hidden className="text-gold" /> Wholesale &amp; private label
-          </h2>
-          <dl className="mt-3 space-y-2 text-sm">
-            <div className="grid grid-cols-[7rem_1fr] gap-3">
-              <dt className="font-semibold text-navy">MOQ</dt>
-              <dd>{p.b2b.moq}</dd>
-            </div>
-            <div className="grid grid-cols-[7rem_1fr] gap-3">
-              <dt className="font-semibold text-navy">Lead time</dt>
-              <dd>{p.b2b.leadTime}</dd>
-            </div>
-            <div className="grid grid-cols-[7rem_1fr] gap-3">
-              <dt className="font-semibold text-navy">Samples</dt>
-              <dd>{p.b2b.sample ? "Available on request" : "On request"}</dd>
-            </div>
-            <div className="grid grid-cols-[7rem_1fr] gap-3">
-              <dt className="font-semibold text-navy">Customisation</dt>
-              <dd>{p.b2b.customisation.join(" · ")}</dd>
-            </div>
-            <div className="grid grid-cols-[7rem_1fr] gap-3">
-              <dt className="font-semibold text-navy">Packaging</dt>
-              <dd>{p.b2b.packaging.join(" · ")}</dd>
-            </div>
-          </dl>
-        </section>
+        <div className="mt-6">
+          <B2BBox b2b={p.b2b} />
+        </div>
 
         <div className="mt-6 flex flex-wrap gap-3">
           <Button href={`/contact?product=${p.slug}&division=leather`}>Get a Quote for this product</Button>
