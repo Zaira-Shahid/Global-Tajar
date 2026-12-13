@@ -43,3 +43,22 @@ export const shippingTerms = [
 ];
 export const exportDocuments = ["Commercial invoice", "Packing list", "Bill of lading / airway bill", "Certificate of origin", "Phytosanitary / health certificates", "SGS reports", "Custom compliance documents"];
 export const paymentTerms = ["T/T (telegraphic transfer)", "Letter of Credit (L/C)", "Typically 30% advance, 70% before shipment — or as agreed in the contract"];
+
+// How We Work — full detail for the interactive stepper (current globaltajar.com "How We Work" page).
+export const processDetails = [
+  { title: "Send your inquiry", text: "Submit your requirements through the quote form, WhatsApp or email. Include the product type, quantity, destination and any specific requirements. Our team responds within 24 hours." },
+  { title: "Receive quotation", text: "We send a detailed pro-forma invoice with unit pricing, MOQ, packaging options, shipping terms (FOB / CIF), lead time and payment terms — all costs listed, no hidden fees." },
+  { title: "Sample approval", text: "We dispatch product samples for your inspection and approval. Samples can be customised with your branding where applicable. We only proceed to production after your approval." },
+  { title: "Production & packaging", text: "After payment confirmation (typically 30% advance) we begin production and custom packaging. Regular production updates and factory photos are shared with you throughout." },
+  { title: "Quality inspection", text: "Every order undergoes pre-shipment inspection. Third-party inspection by SGS, Bureau Veritas or Intertek is available on request. A quality report and photos are shared before final dispatch." },
+  { title: "Shipping & delivery", text: "We handle customs, export documentation and freight booking, and provide the complete document set: commercial invoice, packing list, bill of lading / airway bill, certificate of origin, health certificates and more." },
+];
+
+export const exportSupport = [
+  { title: "Documentation", text: "Commercial invoice, packing list, bill of lading / airway bill, certificate of origin, health certificates, SGS reports and custom compliance documents." },
+  { title: "Customs clearance", text: "Pakistan export clearance handled on your behalf, including NTN registration, WeBOC filing and export rebate processing." },
+  { title: "Freight booking", text: "Sea freight (FCL / LCL) and air freight with leading shipping lines from Karachi, Lahore and Port Qasim." },
+  { title: "Custom packaging", text: "Private label, OEM packaging, branded cartons, retail-ready packs and gift packaging — approved by your design team before production." },
+  { title: "Pre-shipment inspection", text: "In-house QC and optional third-party inspection by SGS, Bureau Veritas or Intertek, with reports provided before shipment approval." },
+  { title: "After-sales support", text: "Post-shipment support, claims handling and re-order management, with a dedicated account manager beyond delivery." },
+];

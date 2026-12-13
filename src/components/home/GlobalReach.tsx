@@ -10,7 +10,7 @@ const Skeleton = () => <div className="aspect-[2/1] w-full animate-pulse rounded
 // Map (d3 + topojson) only loads once the section is near the viewport.
 const WorldMap = dynamic(() => import("./WorldMap"), { ssr: false, loading: Skeleton });
 
-export function GlobalReach() {
+export function GlobalReach({ showCta = true }: { showCta?: boolean }) {
   const [ref, near] = useInView<HTMLDivElement>("400px 0px");
   return (
     <Section id="global-reach">
@@ -36,9 +36,11 @@ export function GlobalReach() {
         ))}
       </div>
       <p className="mt-6 text-center text-sm text-ink/70">A selection of our key markets — ask us about your destination.</p>
-      <div className="mt-6 text-center">
-        <Button href="/global-reach">Explore Global Reach</Button>
-      </div>
+      {showCta && (
+        <div className="mt-6 text-center">
+          <Button href="/global-reach">Explore Global Reach</Button>
+        </div>
+      )}
     </Section>
   );
 }

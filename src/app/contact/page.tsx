@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 type SP = Record<string, string | string[] | undefined>;
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v)?.slice(0, 500);
 
+// TODO(client-address): add the Google Map embed (brief §10) once the real office address is provided.
 export default async function ContactPage({ searchParams }: { searchParams: Promise<SP> }) {
   const sp = await searchParams;
   const siteKey = process.env.TURNSTILE_SITE_KEY;

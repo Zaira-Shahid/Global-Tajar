@@ -17,7 +17,7 @@ const PhoneField = dynamic(() => import("./PhoneField"), {
   loading: () => <input id="q-phone" disabled placeholder="+92 300 1234567" className={fieldCls} aria-label="WhatsApp / phone (loading)" />,
 });
 
-export type QuoteInitial = Partial<Pick<QuoteValues, "name" | "email" | "products" | "divisions" | "message" | "quantity" | "unit">>;
+export type QuoteInitial = Partial<Pick<QuoteValues, "name" | "email" | "products" | "divisions" | "message" | "quantity" | "unit" | "privateLabel">>;
 
 export function QuoteForm({ siteKey, initial = {}, useInquiryList = true }: { siteKey?: string; initial?: QuoteInitial; useInquiryList?: boolean }) {
   const router = useRouter();
@@ -52,7 +52,7 @@ export function QuoteForm({ siteKey, initial = {}, useInquiryList = true }: { si
       products: initial.products ?? "",
       quantity: initial.quantity ?? "",
       unit: initial.unit ?? "pcs",
-      privateLabel: "",
+      privateLabel: initial.privateLabel ?? "",
       shippingTerm: "",
       port: "",
       message: initial.message ?? "",

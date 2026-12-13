@@ -10,7 +10,7 @@ import { certifications } from "@/data/certifications";
 const icons = { iso: BadgeCheck, sgs: Microscope, haccp: Leaf, tdap: Landmark, exim: Ship };
 const CertLightbox = dynamic(() => import("./CertLightbox"), { ssr: false });
 
-export function Certifications() {
+export function Certifications({ showCta = true }: { showCta?: boolean }) {
   const [open, setOpen] = useState<number | null>(null);
   const withScan = certifications.filter((c) => c.scan);
   return (
@@ -41,9 +41,11 @@ export function Certifications() {
         })}
       </ul>
       {open !== null && <CertLightbox slides={withScan.map((c) => ({ src: c.scan!, alt: c.name }))} index={open} onClose={() => setOpen(null)} />}
-      <div className="mt-10 text-center">
-        <Button href="/quality">Our Quality Process</Button>
-      </div>
+      {showCta && (
+        <div className="mt-10 text-center">
+          <Button href="/quality">Our Quality Process</Button>
+        </div>
+      )}
     </Section>
   );
 }
