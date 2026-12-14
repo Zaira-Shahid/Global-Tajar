@@ -121,7 +121,8 @@ export async function Footer() {
           <p className="leading-6">
             © {new Date().getFullYear()} {site.name}. All rights reserved.{" "}
             <Link href="/privacy" className="hover:text-gold">Privacy</Link> ·{" "}
-            <Link href="/terms" className="hover:text-gold">Terms</Link>
+            <Link href="/terms" className="hover:text-gold">Terms</Link> ·{" "}
+            <Link href="/photo-credits" className="hover:text-gold">Photo credits</Link>
           </p>
         </div>
       </div>

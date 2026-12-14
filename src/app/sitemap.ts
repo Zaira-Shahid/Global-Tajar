@@ -37,5 +37,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("/contact", 0.8),
     entry("/privacy", 0.2, "yearly"),
     entry("/terms", 0.2, "yearly"),
+    entry("/photo-credits", 0.1, "yearly"),
   ];
 }

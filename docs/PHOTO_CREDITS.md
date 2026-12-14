@@ -16,6 +16,10 @@ commercial use, no attribution required); listed here for the record. Apart from
 | rice-long-white.jpg | wordpress.org/photos/photo/37069274da (CC0) |
 | salt-spa.jpg | stocksnap.io/photo/hands-spa-HOCHOH7BHJ (CC0) |
 
+Further photos (public domain and CC BY) are listed in `src/data/photo-credits.ts`, which drives the `/photo-credits`
+page. **Keep that page while any CC BY photo is in use.** The leather workshop and grain-mill pictures on the About page
+are not Global Tajar facilities and are labelled as illustrative.
+
 `public/images/site/` holds copies of the client's own photos and logo from the old globaltajar.com, saved because the
 domain stopped resolving in December 2026. The five team photos were recovered from the image cache (about 750 px wide,
 re-encoded) — ask the client for the originals.

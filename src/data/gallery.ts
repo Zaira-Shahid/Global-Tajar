@@ -35,9 +35,9 @@ export function buildGallery(styles: LeatherStyle[], categories: LeatherCategory
     photo("salt-0", local("khewra-mine-lake"), "Khewra Salt Mine", "Salt", "wide"),
     photo("salt-1", local("salt-pink-jar"), "Pink salt crystals in a jar", "Salt", "square"),
     photo("salt-5", local("khewra-mine-walls"), "Salt walls in the Khewra mine", "Salt", "square"),
-    photo("salt-2", gt("s1.webp"), "Fine pink salt and rock salt chunks", "Salt", "square"),
+    photo("salt-2", local("salt-rock"), "Chunk of pink rock salt", "Salt", "square"),
     photo("salt-3", gt("s2.webp"), "Black, white and pink Himalayan salts", "Salt", "square"),
-    photo("salt-4", gt("s3.avif"), "Coarse pink salt crystals", "Salt", "square"),
+    photo("salt-4", local("salt-crystals"), "Pink salt crystals", "Salt", "square"),
     photo("team-0", ceo.photo, `${ceo.name}, ${ceo.title}`, "Team", "tall"),
     ...team.map((m, i) => photo(`team-${i + 1}`, m.photo, `${m.name}, ${m.title}`, "Team", "tall")),
   ];

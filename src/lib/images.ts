@@ -22,4 +22,4 @@ export const BLUR = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53M
  * TODO(client-photo): replace with the client's product photography.
  */
 export const local = (name: string) => `/images/photos/${name}.jpg`;
-export const isIllustrative = (src?: string | null) => !!src && src.includes("/images/photos/") && !src.includes("khewra");
+export const isIllustrative = (src?: string | null) => !!src && src.includes("/images/photos/") && !src.includes("khewra-mine");

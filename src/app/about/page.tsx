@@ -5,7 +5,6 @@ import { ArrowRight, Eye, Handshake, Leaf, Target, Timer, Award } from "lucide-r
 import { Counter } from "@/components/ui/Counter";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHero } from "@/components/ui/PageHero";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { Certifications } from "@/components/home/Certifications";
@@ -23,10 +22,10 @@ export const metadata: Metadata = {
 
 const icons = [Award, Handshake, Timer, Leaf];
 const facilities = [
-  { name: "Lahore facility", text: "Our head office and new facility, inaugurated in 2025." },
-  { name: "Sialkot partner factories", text: "Leather goods manufacturing with our Sialkot partners." },
-  { name: "Khewra salt mines", text: "Himalayan salt sourced directly from Khewra, Punjab.", photo: local("khewra-mine-walls") },
-  { name: "Punjab rice mills", text: "Basmati and long-grain rice milled and packed in Punjab." },
+  { name: "Lahore facility", text: "Our head office and new facility, inaugurated in 2025.", photo: local("lahore-badshahi"), alt: "Badshahi Mosque, Lahore", tag: "Lahore city" },
+  { name: "Sialkot partner factories", text: "Leather goods manufacturing with our Sialkot partners.", photo: local("leather-workshop"), alt: "A leather workshop", tag: "Illustrative photo" },
+  { name: "Khewra salt mines", text: "Himalayan salt sourced directly from Khewra, Punjab.", photo: local("khewra-mine-walls"), alt: "Inside the Khewra Salt Mine", tag: null },
+  { name: "Punjab rice mills", text: "Basmati and long-grain rice milled and packed in Punjab.", photo: local("rice-processing"), alt: "Grain being unloaded at a mill", tag: "Illustrative photo" },
 ];
 
 export const revalidate = 300;
@@ -124,8 +123,9 @@ export default async function AboutPage() {
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {facilities.map((f) => (
             <li key={f.name} className="overflow-hidden rounded-[14px] bg-cream shadow-sm">
-              <div className="aspect-[4/3]">
-                {f.photo ? <Image src={f.photo} alt={f.name} width={640} height={480} className="h-full w-full object-cover" /> : <Placeholder label={f.name} division="leather" />}
+              <div className="relative aspect-[4/3]">
+                <Image src={f.photo} alt={f.alt} fill sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className="object-cover" />
+                {f.tag && <span className="absolute bottom-2 right-2 rounded-full bg-navy-deep/75 px-3 py-1 text-xs text-cream">{f.tag}</span>}
               </div>
               <p className="p-4 text-sm text-ink/75">{f.text}</p>
             </li>
