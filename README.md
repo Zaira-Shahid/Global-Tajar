@@ -54,3 +54,11 @@ node --experimental-strip-types scripts/verify-data.mjs   # integrity checks
 - **Without `RESEND_API_KEY`** the API logs the email to the console in development and returns a clear 503 in production (the form then offers WhatsApp). Set the keys in `.env.local` (see `.env.example`).
 - **Attachments** are limited to 4 MB (Vercel request limit); the brief's 10 MB needs file storage — planned with the CMS phase.
 - **WhatsApp** — `src/lib/whatsapp.ts`: product messages follow brief §11.3; the thank-you page prefills the submitted details.
+
+## SEO, analytics & accessibility (Phase 8)
+
+- **Metadata** — every page has a unique title (≤ 65 chars), description and canonical URL. Set `NEXT_PUBLIC_SITE_URL` in production; it drives canonicals, sitemap and share images.
+- **Share images** — `opengraph-image.tsx` at the root and per division (`/leather`, `/rice`, `/salt`); product pages use their own photo.
+- **`/sitemap.xml`, `/robots.txt`** — generated from the data files. Vercel preview deployments are automatically `Disallow: /`.
+- **Structured data** — Organization + WebSite (sitewide), BreadcrumbList, Product (no offers/price), FAQPage, Person, Article.
+- **GA4** — set `NEXT_PUBLIC_GA_ID`. Nothing loads or is queued until the visitor accepts cookies. Events: `page_view`, `whatsapp_click`, `phone_click`, `email_click`, `quote_submit`, `inquiry_list_submit`, `catalogue_download` (request).

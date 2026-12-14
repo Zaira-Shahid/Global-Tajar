@@ -1,3 +1,4 @@
+import { BLUR } from "@/lib/images";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -29,7 +30,7 @@ export function DivisionCard({
       <div className="relative aspect-[4/3] overflow-hidden">
         <span aria-hidden className="absolute inset-x-0 top-0 z-10 h-1.5 bg-[var(--accent)]" />
         {image ? (
-          <Image src={image} alt="" fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
+          <Image placeholder="blur" blurDataURL={BLUR} src={image} alt="" fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
         ) : (
           /* TODO(client-photo) */ <Placeholder label={name} division={division} />
         )}

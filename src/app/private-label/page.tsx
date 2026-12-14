@@ -11,7 +11,7 @@ import { shop } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Private Label & OEM Manufacturing",
-  description: "We manufacture leather goods, rice and Himalayan salt under your brand: logo embossing, custom colours, private-label packaging, labels and barcodes. Brief to production in five steps.",
+  description: "We make leather goods, rice and Himalayan salt under your brand: logo embossing, custom colours, private-label packaging, labels and barcodes.",
   alternates: { canonical: "/private-label" },
 };
 

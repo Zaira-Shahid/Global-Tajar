@@ -38,7 +38,7 @@ export function Hero() {
 
   // Light parallax on scroll (transform/opacity only, one rAF per frame).
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || window.innerWidth < 768) return; // parallax: desktop only
     let raf = 0;
     const update = () => {
       raf = 0;
@@ -78,7 +78,7 @@ export function Hero() {
               sizes="100vw"
               quality={65}
               style={{ objectPosition: s.pos }}
-              className="animate-[kenburns_18s_ease-in-out_infinite_alternate] object-cover motion-reduce:animate-none"
+              className="object-cover motion-safe:md:animate-[kenburns_18s_ease-in-out_infinite_alternate]"
             />
           </div>
         ))}

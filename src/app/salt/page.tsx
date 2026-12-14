@@ -13,9 +13,8 @@ import { saltCategories, saltGrades } from "@/data/salt";
 import { gt } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "Pink Himalayan Salt Exporter — Edible, Lamps, Cooking Blocks & Bath Salt",
-  description:
-    "Himalayan pink salt from the Khewra Salt Mines, Pakistan: edible grades (fine to coarse), black and white salt, lamps, cooking blocks, bath and spa salt, animal lick and industrial salt. MOQ from 1 MT, private label available.",
+  title: "Pink Himalayan Salt Exporter",
+  description: "Himalayan salt from the Khewra mines: edible grades, black and white salt, lamps, cooking blocks, bath salt and more. MOQ from 1 MT, private label available.",
   alternates: { canonical: "/salt" },
 };
 

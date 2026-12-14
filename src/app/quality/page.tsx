@@ -7,8 +7,8 @@ import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { Certifications } from "@/components/home/Certifications";
 
 export const metadata: Metadata = {
-  title: "Quality & Certifications — Inspection and Compliance",
-  description: "Multi-stage quality control, pre-shipment photo reports and third-party inspection by SGS, Bureau Veritas or Intertek. ISO 9001:2015, HACCP and compliance documents available.",
+  title: "Quality & Certifications",
+  description: "Multi-stage quality control, pre-shipment photo reports and third-party inspection by SGS, Bureau Veritas or Intertek. ISO 9001:2015 and HACCP.",
   alternates: { canonical: "/quality" },
 };
 

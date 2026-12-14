@@ -6,3 +6,6 @@ export const shop = (file: string, w = 1200) =>
 
 /** Current globaltajar.com images. */
 export const gt = (file: string) => `https://globaltajar.com/images/${file}`;
+
+/** Tiny warm-cream placeholder shown while product photos load (used with next/image placeholder="blur"). */
+export const BLUR = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4JyBoZWlnaHQ9JzgnPjxyZWN0IHdpZHRoPSc4JyBoZWlnaHQ9JzgnIGZpbGw9JyNlZmU4ZGEnLz48L3N2Zz4=";

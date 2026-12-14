@@ -12,9 +12,8 @@ import { WhatsAppButton } from "@/components/inquiry/WhatsAppButton";
 import { ricePacking, riceSpecRows, riceVarieties } from "@/data/rice";
 
 export const metadata: Metadata = {
-  title: "Premium Basmati & Long-Grain Rice Exporter from Pakistan",
-  description:
-    "Export-grade Super Kernel, 1121 and 1509 Basmati, PK-386, IRRI-6/9 and broken rice from Punjab, Pakistan. Sortex-cleaned, export-packed, MOQ from 5 MT. Private label available.",
+  title: "Basmati & Long-Grain Rice Exporter",
+  description: "Super Kernel, 1121 and 1509 Basmati, PK-386, IRRI-6/9 and broken rice from Punjab, Pakistan. Sortex-cleaned, export-packed. MOQ from 5 MT.",
   alternates: { canonical: "/rice" },
 };
 

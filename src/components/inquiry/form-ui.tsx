@@ -1,5 +1,4 @@
 "use client";
-import { getCountries } from "react-phone-number-input/min";
 import en from "react-phone-number-input/locale/en.json";
 
 export const fieldCls =
@@ -39,9 +38,9 @@ export function Field({
 
 const labels = en as unknown as Record<string, string>;
 /** Country names (A–Z) from the phone library, keyed to the ISO code so the phone field can follow the selection. */
-export const countryOptions = getCountries()
-  .map((code) => ({ code, name: labels[code] }))
-  .filter((c) => !!c.name)
+export const countryOptions = Object.entries(labels)
+  .filter(([code]) => /^[A-Z]{2}$/.test(code) && code !== "ZZ") // ISO codes only (the file also holds UI strings)
+  .map(([code, name]) => ({ code, name }))
   .sort((a, b) => a.name.localeCompare(b.name));
 
 export const countryCodeByName = (name: string) => countryOptions.find((c) => c.name === name)?.code;

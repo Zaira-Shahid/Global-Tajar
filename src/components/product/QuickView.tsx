@@ -1,4 +1,5 @@
 "use client";
+import { BLUR } from "@/lib/images";
 import Image from "next/image";
 import { Modal } from "@/components/ui/Modal";
 import { Button } from "@/components/ui/Button";
@@ -14,7 +15,7 @@ export function QuickView({ product, onClose }: { product: FeaturedLeather | nul
       {product && (
         <div className="grid md:grid-cols-2">
           <div className="relative aspect-square bg-[#f1ece2]">
-            <Image src={product.image} alt={product.name} fill sizes="(min-width:768px) 448px, 100vw" className="object-cover" />
+            <Image placeholder="blur" blurDataURL={BLUR} src={product.image} alt={product.name} fill sizes="(min-width:768px) 448px, 100vw" className="object-cover" />
           </div>
           <div className="flex flex-col gap-4 p-6 md:p-8">
             <p className="text-xs font-semibold uppercase tracking-[0.15em] text-leather">{product.category}</p>

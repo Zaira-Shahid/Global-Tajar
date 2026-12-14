@@ -1,4 +1,5 @@
 "use client";
+import { BLUR } from "@/lib/images";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Eye } from "lucide-react";
@@ -33,6 +34,8 @@ export function ProductCard({ product, onQuickView, linked = false, headingLevel
   const imgs = (
     <>
       <Image
+        placeholder="blur"
+        blurDataURL={BLUR}
         src={product.image}
         alt={product.name}
         fill
@@ -41,6 +44,8 @@ export function ProductCard({ product, onQuickView, linked = false, headingLevel
         className="object-cover transition-opacity duration-500 group-hover:opacity-0"
       />
       <Image
+        placeholder="blur"
+        blurDataURL={BLUR}
         src={product.hover}
         alt=""
         fill

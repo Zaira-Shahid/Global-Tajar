@@ -17,6 +17,14 @@ import { LatestPosts } from "@/components/home/LatestPosts";
 import { FaqAccordion } from "@/components/home/FaqAccordion";
 import { FinalCta } from "@/components/home/FinalCta";
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: { absolute: "Global Tajar | Leather, Rice & Himalayan Salt Exporter" },
+  description: "Pakistan B2B exporter of handcrafted leather goods, premium Basmati rice and Pink Himalayan salt to 40+ countries. Wholesale, private label and OEM.",
+  alternates: { canonical: "/" },
+};
+
 export default function Home() {
   return (
     <>

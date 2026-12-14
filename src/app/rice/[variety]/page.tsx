@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DivisionProductPage } from "@/components/division/DivisionProductPage";
+import { clip } from "@/lib/seo";
 import { getRice, riceB2B, riceHomeSpecRows, riceSpecRows, riceVarieties } from "@/data/rice";
 
 export const dynamicParams = false;
@@ -13,8 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const v = getRice(variety);
   if (!v) return {};
   return {
-    title: `${v.name} Rice — Wholesale Export from Pakistan`,
-    description: `${v.tagline} MOQ ${v.spec.moq}. Private label and export packing available.`,
+    title: /rice/i.test(v.name) ? v.name : `${v.name} Rice`,
+    description: clip(`${v.name} rice, wholesale export from Pakistan. ${v.tagline} MOQ ${v.spec.moq}. Private label and export packing available.`),
     alternates: { canonical: `/rice/${v.slug}` },
   };
 }

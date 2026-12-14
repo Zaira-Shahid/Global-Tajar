@@ -10,7 +10,6 @@ export function FlipCard({ m }: { m: TeamMember }) {
       <button
         type="button"
         aria-pressed={flipped}
-        aria-label={`${m.name}, ${m.title}. Press to ${flipped ? "show photo" : "read bio"}`}
         onClick={() => setFlipped((f) => !f)}
         className={`relative block aspect-[3/4] w-full rounded-[14px] text-left transition-transform duration-700 ease-[var(--ease-premium)] [transform-style:preserve-3d] motion-reduce:transition-none md:group-hover:[transform:rotateY(180deg)] ${flipped ? "[transform:rotateY(180deg)]" : ""}`}
       >

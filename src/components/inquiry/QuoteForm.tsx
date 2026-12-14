@@ -38,6 +38,7 @@ export function QuoteForm({ siteKey, initial = {}, useInquiryList = true }: { si
     handleSubmit,
     setValue,
     getValues,
+    setError,
     formState: { errors, dirtyFields },
   } = useForm<QuoteValues>({
     resolver: zodResolver(quoteSchema),
@@ -93,9 +94,10 @@ export function QuoteForm({ siteKey, initial = {}, useInquiryList = true }: { si
       fd.set("turnstile", token);
       if (file) fd.set("attachment", file);
       const res = await fetch("/api/quote", { method: "POST", body: fd });
-      const j = (await res.json().catch(() => ({}))) as { ok?: boolean; ref?: string; error?: string };
+      const j = (await res.json().catch(() => ({}))) as { ok?: boolean; ref?: string; error?: string; fields?: Record<string, string[]> };
       if (!res.ok || !j.ok || !j.ref) {
         setServerError(j.error ?? "Something went wrong. Please try again or message us on WhatsApp.");
+        for (const [field, messages] of Object.entries(j.fields ?? {})) setError(field as keyof QuoteValues, { message: messages[0] });
         setResetKey((k) => k + 1);
         return;
       }

@@ -14,8 +14,8 @@ import { saltCategories } from "@/data/salt";
 import { gt, shop } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "Products — Leather Goods, Premium Rice, Pink Himalayan Salt",
-  description: "Browse Global Tajar's three export divisions: handcrafted leather goods, premium Basmati and long-grain rice, and Pink Himalayan salt. Wholesale, private label and OEM.",
+  title: "Products — Leather, Rice & Himalayan Salt",
+  description: "Browse Global Tajar's three export divisions: handcrafted leather goods, premium Basmati and long-grain rice, and Pink Himalayan salt.",
   alternates: { canonical: "/products" },
 };
 

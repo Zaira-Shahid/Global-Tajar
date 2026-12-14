@@ -1,4 +1,5 @@
 "use client";
+import { BLUR } from "@/lib/images";
 import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
@@ -53,7 +54,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
           {shown.map((it, i) => (
             <li key={it.id} className="break-inside-avoid">
               <button type="button" onClick={() => setOpen(i)} aria-label={`Open photo: ${it.caption}`} className={`group relative block w-full overflow-hidden rounded-[14px] bg-[#f1ece2] ${aspect[it.ratio]}`}>
-                <Image src={it.src} alt="" fill sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                <Image placeholder="blur" blurDataURL={BLUR} src={it.src} alt="" fill sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
                 <span className="absolute inset-x-0 bottom-0 translate-y-full bg-gradient-to-t from-navy-deep/90 to-transparent p-3 pt-8 text-xs text-cream transition-transform duration-300 group-hover:translate-y-0 group-focus-visible:translate-y-0">{it.caption}</span>
               </button>
             </li>

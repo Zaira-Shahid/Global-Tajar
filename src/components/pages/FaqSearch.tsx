@@ -28,12 +28,12 @@ export function FaqSearch({ groups }: { groups: FaqGroup[] }) {
 
       {filtered.length === 0 && <p className="mt-8 rounded-[14px] bg-white p-8 text-center text-ink/75 shadow-sm">No matching questions. Try another word, or ask our team directly.</p>}
 
-      {filtered.map((g) => (
-        <section key={g.group} className="mt-10" aria-labelledby={`${uid}-${g.group}`}>
-          <h2 id={`${uid}-${g.group}`} className="font-display text-2xl font-bold">{g.group}</h2>
+      {filtered.map((g, gi) => (
+        <section key={g.group} className="mt-10" aria-labelledby={`${uid}-g${gi}`}>
+          <h2 id={`${uid}-g${gi}`} className="font-display text-2xl font-bold">{g.group}</h2>
           <div className="mt-4 divide-y divide-black/10 rounded-[14px] border border-black/10 bg-white">
-            {g.items.map((it) => {
-              const id = `${uid}-${it.q}`;
+            {g.items.map((it, ii) => {
+              const id = `${uid}-g${gi}-q${ii}`; // ids must not contain spaces (aria-labelledby is a space-separated list)
               const isOpen = open === it.q || (!!needle && filtered.length > 0 && total <= 3);
               return (
                 <div key={it.q}>

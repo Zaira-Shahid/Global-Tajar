@@ -1,4 +1,5 @@
 "use client";
+import { BLUR } from "@/lib/images";
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -28,7 +29,7 @@ export function BlogList({ posts }: { posts: PostCard[] }) {
               <article className="h-full">
                 <Link href={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[14px] bg-white shadow-sm transition-shadow hover:shadow-[var(--shadow-card)]">
                   <div className="relative aspect-[16/10] overflow-hidden bg-[#f1ece2]">
-                    <Image src={p.cover} alt="" fill priority={i < 3} sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                    <Image placeholder="blur" blurDataURL={BLUR} src={p.cover} alt="" fill priority={i < 3} sizes="(min-width:1024px) 33vw, (min-width:768px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
                   </div>
                   <div className="flex flex-1 flex-col p-5">
                     <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-[#7a5f1a]">{p.category}</p>

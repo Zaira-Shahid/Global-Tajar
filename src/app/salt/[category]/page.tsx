@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DivisionProductPage } from "@/components/division/DivisionProductPage";
+import { clip } from "@/lib/seo";
 import { getSaltCategory, saltB2B, saltCategories, saltGrades } from "@/data/salt";
 
 export const dynamicParams = false;
@@ -13,8 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = getSaltCategory(category);
   if (!c) return {};
   return {
-    title: `${c.name} — Wholesale Export from Pakistan`,
-    description: `${c.blurb} MOQ ${c.moq}. Private label and custom packaging available.`,
+    title: c.name,
+    description: clip(`${c.name}, wholesale export from Pakistan. ${c.blurb} MOQ ${c.moq}. Private label available.`),
     alternates: { canonical: `/salt/${c.slug}` },
   };
 }

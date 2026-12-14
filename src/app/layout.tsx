@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import { site } from "@/data/site";
+import { siteUrl } from "@/lib/urls";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MainOffset } from "@/components/layout/MainOffset";
@@ -26,12 +27,37 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  metadataBase: new URL(siteUrl()),
   title: {
-    default: `${site.name} — Leather, Premium Rice & Pink Himalayan Salt Exporter`,
-    template: `%s | ${site.name}`,
+    default: "Global Tajar | Leather, Rice & Himalayan Salt Exporter",
+    template: "%s | Global Tajar",
   },
   description: site.tagline,
+  applicationName: site.name,
+  openGraph: { type: "website", siteName: site.name, locale: "en_US" },
+  twitter: { card: "summary_large_image" },
+};
+
+// Organization + WebSite structured data (sitewide). No street address is published until the client provides it.
+const orgLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": siteUrl() + "/#org",
+      name: site.name,
+      url: siteUrl(),
+      logo: "https://globaltajar.com/images/logo.png",
+      foundingDate: String(site.founded),
+      description: site.tagline,
+      email: site.email,
+      telephone: site.phone,
+      address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
+      contactPoint: [{ "@type": "ContactPoint", contactType: "sales", telephone: site.phone, email: site.email, availableLanguage: ["English", "Arabic", "Urdu"] }],
+      ...(Object.values(site.social).filter(Boolean).length ? { sameAs: Object.values(site.social).filter(Boolean) } : {}),
+    },
+    { "@type": "WebSite", "@id": siteUrl() + "/#website", url: siteUrl(), name: site.name, publisher: { "@id": siteUrl() + "/#org" } },
+  ],
 };
 
 export default function RootLayout({
@@ -47,7 +73,8 @@ export default function RootLayout({
           Skip to content
         </a>
         <Providers>
-          <Header />
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }} />
+        <Header />
         <MainOffset>{children}</MainOffset>
         <Footer />
         <WhatsAppFab />

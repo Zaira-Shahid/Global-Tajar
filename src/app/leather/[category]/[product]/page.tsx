@@ -11,6 +11,7 @@ import { RelatedRow } from "@/components/product/RelatedRow";
 import { getStyle, leatherStyles, stylesInCategory, styleUrl } from "@/data/leather";
 import { categoryBySlug, leatherCategories } from "@/data/leather-categories";
 import { shop } from "@/lib/images";
+import { clip } from "@/lib/seo";
 import { toCard } from "@/lib/leather-view";
 import { absUrl } from "@/lib/urls";
 import { site } from "@/data/site";
@@ -20,6 +21,7 @@ export const generateStaticParams = () => leatherStyles.map((s) => ({ category: 
 
 type Props = { params: Promise<{ category: string; product: string }> };
 
+const cat0 = (slug: string) => (categoryBySlug(slug)?.name ?? "goods").toLowerCase();
 const subName = new Map(leatherCategories.flatMap((c) => c.subcategories.map((s) => [s.slug, s.name] as const)));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -28,8 +30,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!s || s.category !== category) return {};
   const colours = s.colours.map((c) => c.name).filter((c) => c !== "Standard");
   return {
-    title: `${s.name} — Wholesale & Private Label`,
-    description: `${s.short} ${colours.length ? `Colours: ${colours.join(", ")}. ` : ""}MOQ and lead time on request.`.slice(0, 300),
+    title: s.name,
+    description: clip(`${s.name}: wholesale leather ${cat0(s.category)}${colours.length ? ` in ${colours.slice(0, 4).join(", ")}` : ""}. Private label available — MOQ and lead time on request. ${s.short}`),
     alternates: { canonical: styleUrl(s) },
     openGraph: { images: [{ url: shop(s.colours[0].images[0], 1200) }] },
   };

@@ -14,7 +14,7 @@ import { absUrl } from "@/lib/urls";
 import { waLink } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: "Our Leadership — The People Behind Global Tajar",
+  title: "Our Leadership",
   description: "Meet the leadership of Global Tajar: Col Dr Talat Mehmood (Retd), Founder & CEO, and the team behind every export shipment.",
   alternates: { canonical: "/leadership" },
 };

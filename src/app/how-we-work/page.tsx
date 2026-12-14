@@ -9,8 +9,8 @@ import { ProcessStepper } from "@/components/pages/ProcessStepper";
 import { exportDocuments, exportSupport, paymentTerms, shippingTerms } from "@/data/timeline";
 
 export const metadata: Metadata = {
-  title: "How We Work — Our Export Process from Inquiry to Delivery",
-  description: "A transparent six-step export process: inquiry, quotation, samples, production, inspection and shipping. EXW, FOB and CIF terms, full export documentation, T/T and L/C payment.",
+  title: "How We Work — Our Export Process",
+  description: "A transparent six-step export process from inquiry to delivery, with EXW, FOB and CIF terms, full export documentation and T/T or L/C payment.",
   alternates: { canonical: "/how-we-work" },
 };
 
@@ -51,7 +51,7 @@ export default function HowWeWorkPage() {
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {shippingTerms.map((t, i) => (
             <Reveal as="li" key={t.term} delay={i * 0.07} className="rounded-[14px] bg-white p-6 shadow-sm">
-              <p className="font-display text-3xl font-bold text-gold">{t.term}</p>
+              <p className="font-display text-3xl font-bold text-[#7a5f1a]">{t.term}</p>
               <p className="mt-3 text-sm leading-relaxed text-ink/75">{t.text}</p>
             </Reveal>
           ))}

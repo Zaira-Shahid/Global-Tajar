@@ -16,9 +16,8 @@ import { site } from "@/data/site";
 import { gt } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "About Global Tajar — Pakistan B2B Export Company",
-  description:
-    "Founded in 2013 in Lahore, Global Tajar exports leather goods, premium rice and Pink Himalayan salt to buyers in 40+ countries — working directly with manufacturers and managing the whole export chain.",
+  title: "About Global Tajar — Pakistan Export Company",
+  description: "Founded in 2013 in Lahore, Global Tajar exports leather goods, premium rice and Pink Himalayan salt to 40+ countries, working directly with manufacturers.",
   alternates: { canonical: "/about" },
 };
 

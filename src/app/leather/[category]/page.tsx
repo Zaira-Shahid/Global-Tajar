@@ -11,6 +11,7 @@ import { LeatherListing } from "@/components/product/LeatherListing";
 import { categoryCount, categoryCover, stylesInCategory } from "@/data/leather";
 import { categoryBySlug, leatherCategories } from "@/data/leather-categories";
 import { shop } from "@/lib/images";
+import { clip } from "@/lib/seo";
 import { toCard } from "@/lib/leather-view";
 
 export const dynamicParams = false;
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!c) return {};
   return {
     title: `${c.name} — Wholesale Leather Goods`,
-    description: `${c.short} ${categoryCount(c.slug)} styles available for wholesale, private label and OEM from Pakistan.`,
+    description: clip(`${c.short} ${categoryCount(c.slug)} styles for wholesale, private label and OEM from Pakistan.`),
     alternates: { canonical: `/leather/${c.slug}` },
   };
 }

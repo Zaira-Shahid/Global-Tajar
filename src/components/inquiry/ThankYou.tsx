@@ -32,6 +32,7 @@ function Inner() {
         sessionStorage.setItem(key, "1");
         track("quote_submit", { kind: s?.kind ?? "quote", country: s?.country, divisions: s?.divisions?.join(",") });
         if (s?.fromList) track("inquiry_list_submit", { items: s.fromList });
+        if (s?.kind === "catalogue") track("catalogue_download", { via: "request" });
       }
     } catch {
       /* ignore */
@@ -58,7 +59,6 @@ function Inner() {
           href={wa}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => track("whatsapp_click", { place: "thank_you" })}
           className="mt-4 inline-flex items-center gap-2 rounded-full bg-whatsapp px-6 py-3 text-sm font-semibold text-navy-deep hover:brightness-110"
         >
           <MessageCircle size={18} aria-hidden /> Also send on WhatsApp

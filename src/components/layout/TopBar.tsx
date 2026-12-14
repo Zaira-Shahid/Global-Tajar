@@ -6,7 +6,7 @@ const linkCls = "inline-flex items-center gap-1.5 transition-colors hover:text-g
 
 export function TopBar() {
   return (
-    <div className="hidden h-9 bg-navy-deep text-xs text-cream/85 md:block">
+    <aside aria-label="Quick contact" className="hidden h-9 bg-navy-deep text-xs text-cream/85 md:block">
       <div className="mx-auto flex h-full max-w-[1280px] items-center justify-between px-6">
         <ul className="flex items-center gap-6">
           <li>
@@ -42,6 +42,6 @@ export function TopBar() {
           ))}
         </ul>
       </div>
-    </div>
+    </aside>
   );
 }

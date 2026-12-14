@@ -25,7 +25,7 @@ const index: SearchEntry[] = [
 export default function NotFound() {
   return (
     <div className="mx-auto max-w-2xl px-5 py-20 text-center md:py-28">
-      <p className="font-display text-8xl font-bold text-gold md:text-9xl">404</p>
+      <p className="font-display text-8xl font-bold text-[#8a6a14] md:text-9xl">404</p>
       <h1 className="mt-4 font-display text-3xl font-bold md:text-4xl">This page could not be found</h1>
       <p className="mt-3 text-ink/75">The link may be old or mistyped. Search our products, or head to one of our divisions.</p>
       <NotFoundSearch index={index} />

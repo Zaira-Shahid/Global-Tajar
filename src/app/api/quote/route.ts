@@ -2,7 +2,7 @@ import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { verifyTurnstile } from "@/lib/turnstile";
 import { newRef, sendInquiryEmails } from "@/lib/mail";
 import { json, readAttachment } from "@/lib/api-helpers";
-import { quoteSchema } from "@/lib/quote-schema";
+import { serverQuoteSchema } from "@/lib/quote-schema.server";
 
 export const runtime = "nodejs";
 
@@ -27,7 +27,7 @@ export async function POST(req: Request) {
   // Honeypot: pretend success so bots learn nothing.
   if (raw && typeof raw === "object" && (raw as { website?: string }).website) return json({ ok: true, ref: "GT-OK" });
 
-  const parsed = quoteSchema.safeParse(raw);
+  const parsed = serverQuoteSchema.safeParse(raw);
   if (!parsed.success) return json({ ok: false, error: "Please check the highlighted fields.", fields: parsed.error.flatten().fieldErrors }, 400);
   const v = parsed.data;
 

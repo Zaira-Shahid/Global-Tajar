@@ -15,9 +15,8 @@ import { colourHex, swatchFile } from "@/data/colours";
 import { shop } from "@/lib/images";
 
 export const metadata: Metadata = {
-  title: "Leather Goods Exporter — Bags, Wallets, Jackets & Corporate Gifts",
-  description:
-    "Handcrafted full-grain leather goods made in Pakistan: duffle bags, backpacks, briefcases, wallets, belts, jackets and corporate gift sets. Wholesale, private label and OEM for EU, USA and Gulf buyers.",
+  title: "Leather Goods Exporter from Pakistan",
+  description: "Handcrafted full-grain leather bags, wallets, belts, jackets and corporate gifts from Pakistan. Wholesale, private label and OEM for EU, USA and Gulf buyers.",
   alternates: { canonical: "/leather" },
 };
 

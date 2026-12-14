@@ -1,4 +1,5 @@
 "use client";
+import { BLUR } from "@/lib/images";
 import { useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
@@ -45,6 +46,8 @@ export function ProductGallery({ name, colour, images }: { name: string; colour:
         }}
       >
         <Image
+        placeholder="blur"
+        blurDataURL={BLUR}
           key={images[idx].src}
           src={images[idx].src}
           alt={`${label}, view ${idx + 1} of ${images.length}`}
@@ -97,7 +100,7 @@ export function ProductGallery({ name, colour, images }: { name: string; colour:
                 aria-current={n === idx}
                 className={`relative block h-16 w-16 overflow-hidden rounded-lg border-2 bg-white sm:h-20 sm:w-20 ${n === idx ? "border-gold" : "border-transparent hover:border-navy/30"}`}
               >
-                <Image src={im.thumb} alt="" fill sizes="80px" quality={50} className="object-cover" />
+                <Image placeholder="blur" blurDataURL={BLUR} src={im.thumb} alt="" fill sizes="80px" quality={50} className="object-cover" />
               </button>
             </li>
           ))}

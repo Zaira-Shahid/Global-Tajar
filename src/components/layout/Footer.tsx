@@ -6,7 +6,8 @@ import { waLink } from "@/lib/whatsapp";
 import { Logo } from "./Logo";
 
 const h = "font-display text-lg font-bold text-gold";
-const a = "text-sm text-cream/75 transition-colors hover:text-gold";
+// inline-block + py-1 keeps every footer link at least 24px tall (WCAG 2.2 target size)
+const a = "inline-block py-1 text-sm text-cream/75 transition-colors hover:text-gold";
 
 export function Footer() {
   const socials = Object.entries(site.social).filter(([, url]) => url);
@@ -40,7 +41,7 @@ export function Footer() {
 
         <nav aria-label="Quick links">
           <h2 className={h}>Quick links</h2>
-          <ul className="mt-4 space-y-2.5">
+          <ul className="mt-3 space-y-0.5">
             {quickLinks.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className={a}>
@@ -57,7 +58,7 @@ export function Footer() {
               <h2 className={h}>
                 <Link href={d.href}>{d.label}</Link>
               </h2>
-              <ul className="mt-4 space-y-2.5">
+              <ul className="mt-3 space-y-0.5">
                 {d.links.slice(0, 5).map((l) => (
                   <li key={l.href}>
                     <Link href={l.href} className={a}>
@@ -74,17 +75,17 @@ export function Footer() {
           <h2 className={h}>Contact</h2>
           <ul className="mt-4 space-y-3 text-sm text-cream/75">
             <li>
-              <a href={site.phoneHref} className="inline-flex items-center gap-2 hover:text-gold">
+              <a href={site.phoneHref} className="inline-flex items-center gap-2 py-1 hover:text-gold">
                 <Phone size={16} aria-hidden /> {site.phone}
               </a>
             </li>
             <li>
-              <a href={waLink()} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-gold">
+              <a href={waLink()} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-1 hover:text-gold">
                 <MessageCircle size={16} aria-hidden /> WhatsApp us
               </a>
             </li>
             <li>
-              <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2 hover:text-gold">
+              <a href={`mailto:${site.email}`} className="inline-flex items-center gap-2 py-1 hover:text-gold">
                 <Mail size={16} aria-hidden /> {site.email}
               </a>
             </li>
@@ -115,7 +116,7 @@ export function Footer() {
               </li>
             ))}
           </ul>
-          <p>
+          <p className="leading-6">
             © {new Date().getFullYear()} {site.name}. All rights reserved.{" "}
             <Link href="/privacy" className="hover:text-gold">Privacy</Link> ·{" "}
             <Link href="/terms" className="hover:text-gold">Terms</Link>

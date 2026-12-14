@@ -1,5 +1,4 @@
 import { z } from "zod";
-import { isValidPhoneNumber } from "libphonenumber-js/min";
 
 // Shared by the browser form and the API routes (brief §11.1).
 export const DIVISIONS = ["Leather Goods", "Premium Rice", "Pink Himalayan Salt"] as const;
@@ -14,10 +13,12 @@ export const SHIPPING_TERMS = ["FOB", "CIF", "EXW", "Not sure yet"] as const;
 export const MAX_ATTACHMENT_MB = 4;
 export const ATTACHMENT_EXT = ["pdf", "png", "jpg", "jpeg", "webp", "svg", "ai", "eps", "doc", "docx", "xls", "xlsx", "zip"];
 
+// Light E.164 shape check for the browser (keeps the phone-number library out of the page bundle).
+// The API re-validates strictly with libphonenumber — see quote-schema.server.ts.
 const phone = z
   .string()
   .min(1, "Enter your WhatsApp / phone number")
-  .refine((v) => isValidPhoneNumber(v), "Enter a valid number including the country code");
+  .regex(/^\+[1-9]\d{6,14}$/, "Enter a valid number including the country code");
 
 const optionalEnum = <T extends readonly [string, ...string[]]>(vals: T) => z.union([z.enum(vals), z.literal("")]).optional();
 

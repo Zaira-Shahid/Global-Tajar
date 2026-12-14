@@ -8,6 +8,7 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { getPost, posts } from "@/data/posts";
 import { site } from "@/data/site";
 import { absUrl } from "@/lib/urls";
+import { clip } from "@/lib/seo";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => posts.map((p) => ({ slug: p.slug }));
@@ -19,8 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = getPost(slug);
   if (!p) return {};
   return {
-    title: p.title,
-    description: p.excerpt,
+    title: { absolute: p.title },
+    description: clip(p.excerpt),
     alternates: { canonical: `/blog/${p.slug}` },
     openGraph: { type: "article", title: p.title, description: p.excerpt, images: [{ url: p.cover }], publishedTime: p.date },
   };
