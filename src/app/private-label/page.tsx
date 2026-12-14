@@ -1,13 +1,13 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import { Boxes, Brush, CheckCircle2, ClipboardList, Factory, Palette, PenTool, Stamp } from "lucide-react";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHero } from "@/components/ui/PageHero";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { BeforeAfter } from "@/components/home/BeforeAfter";
 import { QuoteForm } from "@/components/inquiry/QuoteForm";
-import { shop } from "@/lib/images";
+import { shop, local } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Private Label & OEM Manufacturing",
@@ -77,10 +77,13 @@ export default function PrivateLabelPage() {
           <div>
             <SectionHeading align="left" eyebrow="Preview" title="See your logo on the product" sub="Drag the slider for an illustration of logo embossing. Real branded samples are produced for your approval." />
             <div className="mt-8 grid grid-cols-3 gap-3">
-              {/* TODO(client-photo): custom packaging gallery (brief §10) */}
-              {["Branded boxes", "Retail jars", "Printed bags"].map((l, i) => (
+              {/* Illustrative stock examples. TODO(client-photo): custom packaging gallery (brief §10) */}
+              {([["Branded boxes", "pack-box"], ["Retail jars", "pack-jars"], ["Printed bags", "pack-bag"]] as const).map(([l, file]) => (
                 <div key={l} className="aspect-square overflow-hidden rounded-[14px]">
-                  <Placeholder label={l} division={(["leather", "salt", "rice"] as const)[i]} />
+                  <figure className="relative h-full w-full">
+                    <Image src={local(file)} alt={`${l} (illustrative example)`} fill sizes="(min-width:1024px) 16vw, 33vw" className="object-cover" />
+                    <figcaption className="absolute inset-x-0 bottom-0 bg-navy-deep/75 px-2 py-1 text-center text-xs text-cream">{l}</figcaption>
+                  </figure>
                 </div>
               ))}
             </div>

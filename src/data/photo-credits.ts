@@ -126,5 +126,33 @@ export const photoCredits = [
     "author": "StockSnap",
     "license": "CC0",
     "source": "https://stocksnap.io/photo/hands-spa-HOCHOH7BHJ"
+  },
+  {
+    "file": "rice-broken.jpg",
+    "title": "Long white rice (cropped)",
+    "author": "WordPress Photo Directory",
+    "license": "CC0",
+    "source": "https://wordpress.org/photos/photo/37069274da"
+  },
+  {
+    "file": "pack-box.jpg",
+    "title": "Packaging",
+    "author": "elisafair",
+    "license": "CC BY 2.0",
+    "source": "https://www.flickr.com/photos/101666380@N07/11064767954"
+  },
+  {
+    "file": "pack-jars.jpg",
+    "title": "Eleven Herbs and Spices.jpg",
+    "author": "Casey Fleser from Nashville, TN",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eleven_Herbs_and_Spices.jpg"
+  },
+  {
+    "file": "pack-bag.jpg",
+    "title": "Perfectionism Rules: Perfect Circle and Perfect Triangle",
+    "author": "martina skender",
+    "license": "CC BY 2.0",
+    "source": "https://www.flickr.com/photos/37371703@N05/6888638776"
   }
 ];

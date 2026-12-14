@@ -40,7 +40,7 @@ export function LeadershipPreview({ ceo, team }: { ceo: typeof Ceo; team: TeamMe
         </div>
       </Reveal>
 
-      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto mt-8 grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {team.filter((m) => m.showOnHome).sort((a, b) => a.order - b.order).map((m, i) => (
           <Reveal key={m.name} delay={i * 0.08}>
             <FlipCard m={m} />

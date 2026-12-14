@@ -11,7 +11,7 @@ export function TeamGrid({ members }: { members: TeamMember[] }) {
   const [open, setOpen] = useState<TeamMember | null>(null);
   return (
     <>
-      <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <ul className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {members.map((m) => (
           <li key={m.slug}>
             <button

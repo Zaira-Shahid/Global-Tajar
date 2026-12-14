@@ -4,7 +4,7 @@ import { local } from "@/lib/images";
 // TODO(client-confirm): everything below except the facts verified on the current site is a typical export spec.
 // Verified on globaltajar.com: Super Kernel 8.3 mm+ (SGS certified) · 1121 Sella cooks to 22 mm · IRRI-6 at 5% / 25%
 // broken, MOQ 10 MT · Basmati MOQ 5 MT.
-// TODO(client-photo): variety photos are illustrative and Broken Rice has none (brief wants grain close-up, cooked rice, bag).
+// TODO(client-photo): variety photos are illustrative (brief wants grain close-up, cooked rice, bag).
 export type RiceSpec = {
   grainLength: string | null;
   moisture: string | null;
@@ -95,7 +95,7 @@ export const riceVarieties: RiceVariety[] = [
     slug: "broken-rice",
     name: "Broken Rice",
     tagline: "100%, 25% and 5% broken grades for industry and feed.",
-    image: null,
+    image: local("rice-broken"),
     types: ["100% broken", "25% broken", "5% broken"],
     description: "Broken rice in 100%, 25% and 5% broken grades for industrial, food-processing and feed buyers. Specifications are confirmed on quotation.",
     home: true,

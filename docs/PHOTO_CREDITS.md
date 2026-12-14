@@ -21,5 +21,5 @@ page. **Keep that page while any CC BY photo is in use.** The leather workshop a
 are not Global Tajar facilities and are labelled as illustrative.
 
 `public/images/site/` holds copies of the client's own photos and logo from the old globaltajar.com, saved because the
-domain stopped resolving in December 2026. The five team photos were recovered from the image cache (about 750 px wide,
+domain stopped resolving in December 2026. The team photos were recovered from the image cache (about 750 px wide,
 re-encoded) — ask the client for the originals.
