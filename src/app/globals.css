@@ -176,3 +176,9 @@ body {
 }
 .PhoneInputInput:focus { outline: 2px solid rgb(200 162 74 / 0.6); border-color: var(--navy); }
 .PhoneInputCountry { padding: 0.25rem 0.25rem 0.25rem 0.5rem; }
+
+/* Arabic: letter-spacing breaks joined letters, Latin display fonts have no Arabic glyphs, phone numbers stay left-to-right. */
+[dir="rtl"] * { letter-spacing: normal !important; }
+[dir="rtl"] body,
+[dir="rtl"] :is(h1, h2, h3, h4, .font-display) { font-family: var(--font-inter), "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif; }
+[dir="rtl"] a[href^="tel:"], [dir="rtl"] a[href^="mailto:"] { unicode-bidi: plaintext; }

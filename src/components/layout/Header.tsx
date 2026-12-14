@@ -10,6 +10,7 @@ import { useInquiry } from "@/lib/inquiry-store";
 import { Logo } from "./Logo";
 import { MegaMenu } from "./MegaMenu";
 import { TopBar } from "./TopBar";
+import { LanguageSwitcher } from "@/components/i18n/LanguageSwitcher";
 
 export function Header() {
   const pathname = usePathname();
@@ -263,6 +264,7 @@ export function Header() {
           >
             Get a Quote
           </Link>
+          <LanguageSwitcher className="mt-6 justify-center gap-6 text-base" />
         </div>
       )}
     </div>

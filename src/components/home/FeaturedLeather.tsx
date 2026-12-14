@@ -46,7 +46,7 @@ export function FeaturedLeather({ products: featuredLeather }: { products: P[] }
         </div>
       </div>
       <Reveal className="mt-12">
-        <div ref={emblaRef} className="-mx-5 overflow-hidden px-5 md:mx-0 md:px-0" aria-roledescription="carousel" aria-label="Featured leather products">
+        <div dir="ltr" ref={emblaRef} className="-mx-5 overflow-hidden px-5 md:mx-0 md:px-0" aria-roledescription="carousel" aria-label="Featured leather products">
           <ul className="flex gap-5 pb-8">
             {featuredLeather.map((p, i) => (
               <li

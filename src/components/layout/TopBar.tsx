@@ -1,3 +1,4 @@
+import { LanguageSwitcher } from "@/components/i18n/LanguageSwitcher";
 import { Clock, Mail, MessageCircle, Phone } from "lucide-react";
 import { site } from "@/data/site";
 import { waLink } from "@/lib/whatsapp";
@@ -28,19 +29,7 @@ export function TopBar() {
             <Clock size={13} aria-hidden /> {site.hours}
           </li>
         </ul>
-        <ul className="flex items-center gap-3" aria-label="Language">
-          <li>
-            <span aria-current="true" className="font-semibold text-gold">EN</span>
-          </li>
-          {["AR", "DE", "FR"].map((l) => (
-            <li key={l}>
-              <span aria-disabled="true" title="Coming soon" className="cursor-not-allowed text-cream/40">
-                {l}
-                <span className="sr-only"> (coming soon)</span>
-              </span>
-            </li>
-          ))}
-        </ul>
+        <LanguageSwitcher />
       </div>
     </aside>
   );

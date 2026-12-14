@@ -6,7 +6,7 @@ import Image from "next/image";
 export function BeforeAfter({ src, alt }: { src: string; alt: string }) {
   const [pos, setPos] = useState(30);
   return (
-    <div className="relative aspect-[3/2] select-none overflow-hidden rounded-[14px] bg-white shadow-[var(--shadow-card)]">
+    <div dir="ltr" className="relative aspect-[3/2] select-none overflow-hidden rounded-[14px] bg-white shadow-[var(--shadow-card)]">
       {/* Plain (left) */}
       <Image src={src} alt={`${alt} — plain, unbranded`} fill sizes="(min-width:1024px) 50vw, 100vw" className="object-contain p-4" />
       {/* Branded (right), revealed from the divider */}

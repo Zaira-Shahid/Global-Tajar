@@ -20,7 +20,7 @@ function arc(to: [number, number]): [number, number][] {
 export default function WorldMap() {
   const [tip, setTip] = useState<string | null>(null);
   return (
-    <div className="relative overflow-hidden rounded-[14px] bg-navy-deep p-2 shadow-[var(--shadow-card)]" onMouseLeave={() => setTip(null)}>
+    <div dir="ltr" className="relative overflow-hidden rounded-[14px] bg-navy-deep p-2 shadow-[var(--shadow-card)]" onMouseLeave={() => setTip(null)}>
       <ComposableMap projection="geoEqualEarth" projectionConfig={{ scale: 175 }} width={980} height={500} style={{ width: "100%", height: "auto" }} aria-label="World map of Global Tajar export markets" role="img">
         <Geographies geography={world as unknown as string}>
           {({ geographies }) =>

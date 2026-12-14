@@ -77,3 +77,11 @@ Code markers for these are `TODO(client-…)` / `TODO(legal-review)` comments.
 - Stand-ins to confirm or replace: leather MOQ and lead time, the packaging category list, and all photos listed on
   `/photo-credits`.
 - Factory video and gallery video section were removed until real videos exist.
+
+## Languages (AR / DE / FR)
+
+Pages render in English and are translated in the visitor's browser from `public/i18n/<lang>.json` (switcher in the top bar
+and mobile menu; `?lang=de` links work). The translations are machine-written and **need review by native speakers**.
+Still English: product names and descriptions, blog articles, legal pages, emails and WhatsApp messages.
+Changed English wording must also be updated in the three JSON files, otherwise that line shows in English.
+Search engines only see English; separate `/de`, `/ar`, `/fr` URLs would be the next step if that matters.

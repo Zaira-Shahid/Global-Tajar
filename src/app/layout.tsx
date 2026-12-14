@@ -1,3 +1,4 @@
+import { Translator } from "@/components/i18n/Translator";
 import { gt } from "@/lib/images";
 import { absUrl } from "@/lib/urls";
 import type { Metadata } from "next";
@@ -69,6 +70,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
       <body className="pb-16 md:pb-0">
+        <Translator />
         <SiteChrome>
           <a
             href="#main"
