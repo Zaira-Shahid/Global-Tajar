@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, FileText } from "lucide-react";
 import { catalogueHref, divisions } from "@/data/nav";
+import { packaging } from "@/data/packaging";
 
 export function MegaMenu({ onNavigate }: { onNavigate: () => void }) {
   return (
@@ -60,6 +61,14 @@ export function MegaMenu({ onNavigate }: { onNavigate: () => void }) {
           <Link href="/products" onClick={onNavigate} className="inline-flex items-center gap-2 font-semibold text-gold hover:text-gold-soft">
             View full catalogue <ArrowRight size={16} aria-hidden />
           </Link>
+          <span className="flex items-center gap-4 text-cream/85">
+            Packaging:
+            {packaging.map((p) => (
+              <Link key={p.slug} href={`/private-label#pack-${p.slug}`} onClick={onNavigate} className="hover:text-gold">
+                {p.name}
+              </Link>
+            ))}
+          </span>
           <Link href={catalogueHref} onClick={onNavigate} className="inline-flex items-center gap-2 text-cream/85 hover:text-cream">
             <FileText size={16} aria-hidden /> Request PDF catalogue
           </Link>

@@ -80,6 +80,7 @@ export const quickLinks: NavLink[] = [
   { label: "How We Work", href: "/how-we-work" },
   { label: "Quality & Certifications", href: "/quality" },
   { label: "Private Label / OEM", href: "/private-label" },
+  { label: "Packaging", href: "/private-label#packaging" },
   { label: "Global Reach", href: "/global-reach" },
   { label: "Gallery", href: "/gallery" },
   { label: "Blog", href: "/blog" },

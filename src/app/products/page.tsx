@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, ClipboardList, FileText, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { CtaBand } from "@/components/ui/CtaBand";
+import { PackagingCards } from "@/components/pages/PackagingCards";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
@@ -59,11 +60,15 @@ export default async function ProductsPage() {
           ))}
         </ul>
       </Section>
-      <Section className="bg-white">
+      <Section id="packaging" className="bg-white">
+        <SectionHeading eyebrow="Private Label" title="Packaging Categories" sub="Your brand on boxes, jars and bags, for leather, rice and salt orders." />
+        <PackagingCards />
+      </Section>
+      <Section>
         <SectionHeading eyebrow="How It Works" title="Request, Don't Checkout" />
         <ul className="mt-12 grid gap-5 md:grid-cols-3">
           {how.map((h, i) => (
-            <Reveal as="li" key={h.title} delay={i * 0.08} className="rounded-[14px] bg-cream p-7 text-center">
+            <Reveal as="li" key={h.title} delay={i * 0.08} className="rounded-[14px] bg-white p-7 text-center shadow-sm">
               <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-navy text-gold">
                 <h.icon size={26} aria-hidden />
               </span>

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import type { Metadata } from "next";
 import { Boxes, Brush, CheckCircle2, ClipboardList, Factory, Palette, PenTool, Stamp } from "lucide-react";
 import { CtaBand } from "@/components/ui/CtaBand";
@@ -7,7 +6,8 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { BeforeAfter } from "@/components/home/BeforeAfter";
 import { QuoteForm } from "@/components/inquiry/QuoteForm";
-import { shop, local } from "@/lib/images";
+import { PackagingCards } from "@/components/pages/PackagingCards";
+import { shop } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Private Label & OEM Manufacturing",
@@ -56,7 +56,12 @@ export default function PrivateLabelPage() {
         </ul>
       </Section>
 
-      <Section className="bg-white">
+      <Section id="packaging" className="bg-white">
+        <SectionHeading eyebrow="Packaging" title="Boxes, Jars & Bags" sub="Choose a packaging category; we confirm sizes, materials and minimum quantities on quotation." />
+        <PackagingCards />
+      </Section>
+
+      <Section>
         <SectionHeading eyebrow="How It Works" title="From Brief to Production" />
         <ol className="mt-12 grid gap-5 md:grid-cols-5">
           {steps.map((s, i) => (
@@ -76,17 +81,6 @@ export default function PrivateLabelPage() {
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div>
             <SectionHeading align="left" eyebrow="Preview" title="See your logo on the product" sub="Drag the slider for an illustration of logo embossing. Real branded samples are produced for your approval." />
-            <div className="mt-8 grid grid-cols-3 gap-3">
-              {/* Illustrative stock examples. TODO(client-photo): custom packaging gallery (brief §10) */}
-              {([["Branded boxes", "pack-box"], ["Retail jars", "pack-jars"], ["Printed bags", "pack-bag"]] as const).map(([l, file]) => (
-                <div key={l} className="aspect-square overflow-hidden rounded-[14px]">
-                  <figure className="relative h-full w-full">
-                    <Image src={local(file)} alt={`${l} (illustrative example)`} fill sizes="(min-width:1024px) 16vw, 33vw" className="object-cover" />
-                    <figcaption className="absolute inset-x-0 bottom-0 bg-navy-deep/75 px-2 py-1 text-center text-xs text-cream">{l}</figcaption>
-                  </figure>
-                </div>
-              ))}
-            </div>
           </div>
           <BeforeAfter src={shop("empty_bag.png", 1000)} alt="Leather duffle bag" />
         </div>
