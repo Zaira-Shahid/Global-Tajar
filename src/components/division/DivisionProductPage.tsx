@@ -14,6 +14,7 @@ import { TrustStrip } from "@/components/product/TrustStrip";
 import { DivisionCard } from "./DivisionCard";
 import type { B2B } from "@/data/leather";
 import { absUrl } from "@/lib/urls";
+import { isIllustrative } from "@/lib/images";
 import { site } from "@/data/site";
 
 export type RelatedItem = { slug: string; name: string; text: string; image: string | null };
@@ -60,7 +61,7 @@ export function DivisionProductPage({
     name,
     description,
     category: divisionName,
-    ...(image ? { image: [image] } : {}),
+    ...(image ? { image: [image.startsWith("/") ? absUrl(image) : image] } : {}),
     brand: { "@type": "Brand", name: site.name },
     url: absUrl(path),
     additionalProperty: specs.map((s) => ({ "@type": "PropertyValue", name: s.label, value: s.value })),
@@ -105,6 +106,9 @@ export function DivisionProductPage({
         <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: divisionName, href: basePath }, { label: name }]} />
         <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-14 [&>*]:min-w-0">
           <div className="relative aspect-square overflow-hidden rounded-[14px] bg-white shadow-sm">
+            {isIllustrative(image) && (
+              <span className="absolute bottom-3 right-3 z-10 rounded-full bg-navy-deep/75 px-3 py-1 text-xs text-cream">Illustrative photo</span>
+            )}
             <span aria-hidden className="absolute inset-x-0 top-0 z-10 h-1.5 bg-[var(--accent)]" />
             {image ? (
               <Image src={image} alt={name} fill priority sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />

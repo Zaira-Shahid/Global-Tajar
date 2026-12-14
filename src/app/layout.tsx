@@ -1,3 +1,5 @@
+import { gt } from "@/lib/images";
+import { absUrl } from "@/lib/urls";
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import { site } from "@/data/site";
@@ -48,7 +50,7 @@ const orgLd = {
       "@id": siteUrl() + "/#org",
       name: site.name,
       url: siteUrl(),
-      logo: "https://globaltajar.com/images/logo.png",
+      logo: absUrl(gt("logo.png")),
       foundingDate: String(site.founded),
       description: site.tagline,
       email: site.email,

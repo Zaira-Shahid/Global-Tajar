@@ -13,7 +13,7 @@ import { VerticalTimeline } from "@/components/pages/VerticalTimeline";
 import { getCertifications, getTeam, getTimeline } from "@/lib/content";
 import { coreValues, missionVision } from "@/data/timeline";
 import { site } from "@/data/site";
-import { gt } from "@/lib/images";
+import { gt, local } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "About Global Tajar — Pakistan Export Company",
@@ -25,7 +25,7 @@ const icons = [Award, Handshake, Timer, Leaf];
 const facilities = [
   { name: "Lahore facility", text: "Our head office and new facility, inaugurated in 2025." },
   { name: "Sialkot partner factories", text: "Leather goods manufacturing with our Sialkot partners." },
-  { name: "Khewra salt mines", text: "Himalayan salt sourced directly from Khewra, Punjab." },
+  { name: "Khewra salt mines", text: "Himalayan salt sourced directly from Khewra, Punjab.", photo: local("khewra-mine-walls") },
   { name: "Punjab rice mills", text: "Basmati and long-grain rice milled and packed in Punjab." },
 ];
 
@@ -125,7 +125,7 @@ export default async function AboutPage() {
           {facilities.map((f) => (
             <li key={f.name} className="overflow-hidden rounded-[14px] bg-cream shadow-sm">
               <div className="aspect-[4/3]">
-                <Placeholder label={f.name} division="leather" />
+                {f.photo ? <Image src={f.photo} alt={f.name} width={640} height={480} className="h-full w-full object-cover" /> : <Placeholder label={f.name} division="leather" />}
               </div>
               <p className="p-4 text-sm text-ink/75">{f.text}</p>
             </li>

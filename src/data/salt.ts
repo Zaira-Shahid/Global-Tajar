@@ -1,4 +1,4 @@
-import { gt } from "@/lib/images";
+import { gt, local } from "@/lib/images";
 
 // Categories per brief §8. MOQ: general 1 MT; lamps 500 pcs; retail jars 2,000 units (current site).
 // TODO(client-confirm): mesh sizes other than Fine (0.3–0.5 mm) and Coarse (2–5 mm) come from the brief as "Medium /
@@ -21,7 +21,7 @@ export const saltCategories: SaltCategory[] = [
     slug: "edible-pink-salt",
     name: "Edible Pink Salt",
     blurb: "Culinary Himalayan salt from fine to coarse, in bulk, retail jars and grinder bottles.",
-    image: gt("salt.webp"),
+    image: local("salt-pink-jar"),
     products: ["Fine (0.3–0.5 mm)", "Medium", "Coarse (2–5 mm)", "Granules", "Chunks", "Grinder bottles"],
     moq: "1 MT (retail jars: 2,000 units)",
     description: "Natural Himalayan pink salt for culinary use, sourced directly from the Khewra Salt Mines. Available from fine (0.3–0.5 mm) to coarse (2–5 mm), as granules and chunks, and in grinder bottles. Supplied in bulk or as retail-ready private-label jars.",
@@ -65,7 +65,7 @@ export const saltCategories: SaltCategory[] = [
     slug: "bath-spa",
     name: "Bath & Spa Salt",
     blurb: "Bath salt, massage stones and salt tiles for spa and wellness brands.",
-    image: null,
+    image: local("salt-spa"),
     products: ["Bath salt", "Massage stones", "Salt tiles / bricks"],
     moq: "On request",
     description: "Bath salt, massage stones and salt tiles or bricks for spa and wellness brands.",
@@ -116,12 +116,12 @@ export type SaltTile = {
   aspect: "aspect-square" | "aspect-[4/5]" | "aspect-[4/3]";
 };
 export const saltTiles: SaltTile[] = [
-  { category: "edible-pink-salt", name: "Edible Pink Salt", caption: "Fine to coarse · 0.3 – 5 mm", image: gt("salt.webp"), aspect: "aspect-[4/5]" },
+  { category: "edible-pink-salt", name: "Edible Pink Salt", caption: "Fine to coarse · 0.3 – 5 mm", image: local("salt-pink-jar"), aspect: "aspect-[4/5]" },
   { category: "lamps-decor", name: "Lamps & Décor", caption: "Natural, carved & USB lamps", image: null, aspect: "aspect-square" },
   { category: "black-white-himalayan", name: "Black & White Himalayan", caption: "Culinary salts in mixed grades", image: gt("s2.webp"), aspect: "aspect-square" },
   { category: "cooking-blocks", name: "Cooking Blocks", caption: "Plates, slabs & bowls", image: null, aspect: "aspect-[4/3]" },
   { category: "edible-pink-salt", name: "Fine Grade & Rock Chunks", caption: "Bulk grades for packers", image: gt("s1.webp"), aspect: "aspect-[4/3]" },
-  { category: "bath-spa", name: "Bath & Spa", caption: "Bath salt, massage stones, tiles", image: null, aspect: "aspect-[4/5]" },
+  { category: "bath-spa", name: "Bath & Spa", caption: "Bath salt, massage stones, tiles", image: local("salt-spa"), aspect: "aspect-[4/5]" },
   { category: "edible-pink-salt", name: "Coarse Pink Crystals", caption: "Culinary & bath grades", image: gt("s3.avif"), aspect: "aspect-square" },
   { category: "animal-lick", name: "Animal Lick", caption: "Mineral salt blocks", image: null, aspect: "aspect-[4/3]" },
 ];

@@ -15,10 +15,11 @@ import { certifications } from "@/data/certifications";
 import { companyTimeline } from "@/data/timeline";
 import { site } from "@/data/site";
 import { shop } from "@/lib/images";
+import { absUrl } from "@/lib/urls";
 
 const upload = process.argv.includes("--upload-images");
-const full = (file: string) => (file.startsWith("http") ? file : shop(file, 2000));
-const link = (file: string) => (file.startsWith("http") ? file : shop(file).split("?")[0]);
+const full = (file: string) => (file.startsWith("/") ? absUrl(file) : file.startsWith("http") ? file : shop(file, 2000));
+const link = (file: string) => (file.startsWith("/") ? absUrl(file) : file.startsWith("http") ? file : shop(file).split("?")[0]);
 const slug = (current: string) => ({ _type: "slug", current });
 const keyed = <T extends object>(items: T[], prefix: string) => items.map((it, i) => ({ _key: `${prefix}${i}`, ...it }));
 const upImage = (url: string) => ({ _type: "image", _sanityAsset: `image@${url}` });

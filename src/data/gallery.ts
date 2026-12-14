@@ -1,4 +1,4 @@
-import { gt, shop } from "@/lib/images";
+import { gt, local, shop } from "@/lib/images";
 import type { LeatherStyle } from "./leather";
 import type { LeatherCategory } from "./leather-categories";
 import type { TeamMember } from "./team";
@@ -29,10 +29,12 @@ export function buildGallery(styles: LeatherStyle[], categories: LeatherCategory
   );
   return [
     ...leather,
-    photo("rice-1", gt("r1.jpg"), "Super Kernel Basmati rice", "Rice", "square"),
-    photo("rice-2", gt("r2.jpg"), "IRRI long-grain white rice in a jute bag", "Rice", "tall"),
-    photo("rice-3", gt("r3.jpg"), "1121 Basmati rice grains", "Rice", "square"),
-    photo("salt-1", gt("salt.webp"), "Pink Himalayan salt in wooden bowls", "Salt", "wide"),
+    photo("rice-1", local("rice-basmati-grains"), "Long-grain rice", "Rice", "wide"),
+    photo("rice-2", local("rice-white-on-mat"), "White rice on a woven mat", "Rice", "square"),
+    photo("rice-3", local("paddy-closeup"), "Rice paddy", "Rice", "square"),
+    photo("salt-0", local("khewra-mine-lake"), "Khewra Salt Mine", "Salt", "wide"),
+    photo("salt-1", local("salt-pink-jar"), "Pink salt crystals in a jar", "Salt", "square"),
+    photo("salt-5", local("khewra-mine-walls"), "Salt walls in the Khewra mine", "Salt", "square"),
     photo("salt-2", gt("s1.webp"), "Fine pink salt and rock salt chunks", "Salt", "square"),
     photo("salt-3", gt("s2.webp"), "Black, white and pink Himalayan salts", "Salt", "square"),
     photo("salt-4", gt("s3.avif"), "Coarse pink salt crystals", "Salt", "square"),

@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { TiltCard } from "./TiltCard";
-import { gt } from "@/lib/images";
+import { local, shop } from "@/lib/images";
 
 const cards = [
   {
@@ -12,7 +12,7 @@ const cards = [
     title: "Leather Goods",
     text: "Bags, belts, wallets, jackets and corporate gifts — manufactured in Sialkot & Lahore for EU, USA and Gulf markets.",
     href: "/leather",
-    image: gt("leather.webp"),
+    image: shop("DSC04018_1_-min_1.jpg", 1200),
     contain: true,
     accent: "bg-leather",
   },
@@ -21,7 +21,7 @@ const cards = [
     title: "Premium Rice",
     text: "Super Kernel Basmati, 1121, 1509 and IRRI grades — milled, sorted and packed to international standards.",
     href: "/rice",
-    image: gt("r1.jpg"),
+    image: local("rice-white-on-mat"),
     contain: false,
     accent: "bg-rice",
   },
@@ -30,7 +30,7 @@ const cards = [
     title: "Pink Himalayan Salt",
     text: "100% natural Khewra salt in culinary, bulk, spa and décor grades — straight from the Khewra Salt Mines.",
     href: "/salt",
-    image: gt("salt.webp"),
+    image: local("salt-pink-jar"),
     contain: false,
     accent: "bg-salt",
   },

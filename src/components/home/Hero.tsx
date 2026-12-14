@@ -4,19 +4,19 @@ import Image from "next/image";
 import { MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { gt, shop } from "@/lib/images";
+import { local, shop } from "@/lib/images";
 import { site } from "@/data/site";
 import { waLink } from "@/lib/whatsapp";
 
 // TODO(client-video): when the hero video arrives, replace this slideshow with
 // <video autoPlay muted loop playsInline poster=...> (keep the first slide as the poster).
-// Slides are the sharpest real images available. The gt() rice photo (225 px) and ind.jpg (text collage)
-// are too low-res / busy for a full-bleed hero — revisit when client photos arrive.
+// One slide per division: leather (catalogue), Khewra mine (CC0), rice (CC0, illustrative), leather.
 const slides = [
   { src: shop("MAR07429_1_1_-min_1_1.jpg", 1920), alt: "Handcrafted leather duffle bag", pos: "50% 45%" },
-  { src: gt("salt.webp"), alt: "Pink Himalayan salt in wooden bowls", pos: "50% 50%" },
+  { src: local("khewra-mine-lake"), alt: "Inside the Khewra Salt Mine", pos: "50% 55%" },
+  { src: local("rice-white-on-mat"), alt: "Long-grain white rice", pos: "50% 50%" },
   { src: shop("Artboard5-100.jpg", 1920), alt: "Burgundy full-grain leather tote", pos: "70% 75%" },
-  { src: shop("DSC04018_1_-min_1.jpg", 1920), alt: "Leather duffle bag, Tourist 50L", pos: "50% 50%" },
+
 ];
 
 const words = ["Connecting", "Pakistan", "to", "the", "World"];

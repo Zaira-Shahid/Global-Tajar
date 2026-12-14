@@ -1,4 +1,4 @@
-import { gt, shop } from "@/lib/images";
+import { local, shop } from "@/lib/images";
 
 export type NavLink = { label: string; href: string };
 
@@ -45,7 +45,7 @@ export const divisions: Division[] = [
     key: "rice",
     label: "Premium Rice",
     href: "/rice",
-    image: gt("r1.jpg"),
+    image: local("rice-white-on-mat"),
     blurb: "Super Kernel, 1121, 1509 and IRRI export grades.",
     links: [
       { label: "Super Kernel Basmati", href: "/rice/super-kernel-basmati" },
@@ -60,7 +60,7 @@ export const divisions: Division[] = [
     key: "salt",
     label: "Pink Himalayan Salt",
     href: "/salt",
-    image: gt("salt.webp"),
+    image: local("salt-pink-jar"),
     blurb: "Edible, décor, spa and industrial Khewra salt.",
     links: [
       { label: "Edible Pink Salt", href: "/salt/edible-pink-salt" },

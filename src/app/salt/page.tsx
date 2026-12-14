@@ -11,7 +11,7 @@ import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { WhatsAppButton } from "@/components/inquiry/WhatsAppButton";
 import { saltGrades } from "@/data/salt";
 import { getSaltCategories } from "@/lib/content";
-import { gt } from "@/lib/images";
+import { local } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Pink Himalayan Salt Exporter",
@@ -44,8 +44,8 @@ export default async function SaltPage() {
         eyebrow="Salt Division"
         title="Pink Himalayan Salt from the Khewra Mines"
         text="Edible grades, black and white salt, lamps, cooking blocks, bath salt and more — natural Himalayan salt, graded, packed and shipped worldwide. MOQ from 1 MT."
-        image={gt("salt.webp")}
-        imageAlt="Pink Himalayan salt in wooden bowls"
+        image={local("khewra-mine-lake")}
+        imageAlt="Inside the Khewra Salt Mine"
         quoteLabel="Get Salt Quote"
         waDivision="Pink Himalayan Salt"
       />
@@ -69,8 +69,8 @@ export default async function SaltPage() {
             </ul>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] shadow-[var(--shadow-card)]">
-            {/* TODO(client-photo): Khewra mine photo / video (brief §8) */}
-            <Image src={gt("s1.webp")} alt="Fine pink salt and rock salt chunks in a wooden bowl" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-contain bg-white p-4" />
+            {/* Real Khewra photo (CC0). TODO(client-video): mine video (brief §8). */}
+            <Image src={local("khewra-mine-walls")} alt="Salt walls and brine pool inside the Khewra Salt Mine" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
           </div>
         </div>
       </Section>

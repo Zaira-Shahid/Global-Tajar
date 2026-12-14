@@ -13,8 +13,9 @@ import { posts } from "@/data/posts";
 import { certifications } from "@/data/certifications";
 import { companyTimeline } from "@/data/timeline";
 import { shop } from "@/lib/images";
+import { siteUrl } from "@/lib/urls";
 
-const file = (u: string) => u.replace(/\?.*$/, "");
+const file = (u: string) => u.replace(/\?.*$/, "").replace(siteUrl(), "");
 const images = (list: string[]) => list.map((f) => file(shop(f)));
 const fails: string[] = [];
 const check = (name: string, fn: () => void) => {

@@ -62,7 +62,7 @@ export default async function RicePage() {
       </Section>
 
       <Section id="varieties" className="bg-white">
-        <SectionHeading eyebrow="Varieties" title="Our Rice Range" />
+        <SectionHeading eyebrow="Varieties" title="Our Rice Range" sub="Photographs are illustrative; samples are available on request." />
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {riceVarieties.map((v, i) => (
             <Reveal as="li" key={v.slug} delay={(i % 3) * 0.06}>

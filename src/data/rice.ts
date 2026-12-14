@@ -1,10 +1,10 @@
-import { gt } from "@/lib/images";
+import { local } from "@/lib/images";
 
 // Fields per brief §7. `null` renders as "On request" until the client supplies the figure.
 // TODO(client-confirm): everything below except the facts verified on the current site is a typical export spec.
 // Verified on globaltajar.com: Super Kernel 8.3 mm+ (SGS certified) · 1121 Sella cooks to 22 mm · IRRI-6 at 5% / 25%
 // broken, MOQ 10 MT · Basmati MOQ 5 MT.
-// TODO(client-photo): 1509, PK-386 and Broken Rice have no photo (brief wants grain close-up, cooked rice, bag).
+// TODO(client-photo): variety photos are illustrative and Broken Rice has none (brief wants grain close-up, cooked rice, bag).
 export type RiceSpec = {
   grainLength: string | null;
   moisture: string | null;
@@ -45,7 +45,7 @@ export const riceVarieties: RiceVariety[] = [
     slug: "super-kernel-basmati",
     name: "Super Kernel Basmati",
     tagline: "Extra-long aged grains with exceptional aroma.",
-    image: gt("r1.jpg"),
+    image: local("rice-white-on-mat"),
     types: ["White (steam)", "Sella — golden & creamy", "Brown"],
     description: "Extra-long aged Basmati with a grain length of 8.3 mm and above and exceptional aroma, SGS certified. Available as white (steam), sella (parboiled, golden and creamy) and brown. Milled, sorted and packed to international food-grade standards for global retail and food service.",
     home: true,
@@ -55,7 +55,7 @@ export const riceVarieties: RiceVariety[] = [
     slug: "1121-basmati",
     name: "1121 Basmati",
     tagline: "Elongates to 22 mm on cooking — a Gulf and EU favourite.",
-    image: gt("r3.jpg"),
+    image: local("rice-basmati-grains"),
     types: ["Steam", "White sella", "Golden sella"],
     description: "Parboiled 1121 Basmati elongates to 22 mm on cooking and is a Gulf and EU market favourite. Available as steam, white sella and golden sella, milled and sorted to international standards.",
     home: true,
@@ -65,7 +65,7 @@ export const riceVarieties: RiceVariety[] = [
     slug: "1509-basmati",
     name: "1509 Basmati",
     tagline: "Early-maturing Basmati in steam and sella finishes.",
-    image: null,
+    image: local("paddy-closeup"),
     types: ["Steam", "Sella"],
     description: "1509 Basmati is available in steam and sella finishes, milled and sorted for export. Full specifications are confirmed on quotation.",
     home: true,
@@ -75,7 +75,7 @@ export const riceVarieties: RiceVariety[] = [
     slug: "pk-386",
     name: "PK-386",
     tagline: "Non-Basmati long grain for volume and food-service buyers.",
-    image: null,
+    image: local("paddy-in-hand"),
     types: ["White", "Sella"],
     description: "PK-386 is a non-Basmati long-grain rice available as white and sella, suited to volume and food-service buyers. Full specifications are confirmed on quotation.",
     home: false,
@@ -85,7 +85,7 @@ export const riceVarieties: RiceVariety[] = [
     slug: "irri-6-irri-9",
     name: "IRRI-6 / IRRI-9",
     tagline: "Long-grain white and parboiled — the volume workhorse.",
-    image: gt("r2.jpg"),
+    image: local("rice-long-white"),
     types: ["Long grain white", "Parboiled"],
     description: "Food-service grade long-grain rice in white and parboiled forms. IRRI-6 is available with 5% or 25% brokens, with a minimum order of 10 metric tons.",
     home: true,

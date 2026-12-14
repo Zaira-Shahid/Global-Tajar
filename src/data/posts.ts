@@ -1,4 +1,4 @@
-import { gt, shop } from "@/lib/images";
+import { local, shop } from "@/lib/images";
 
 // TODO(client-content): these three starter articles are written from facts on the current site and the brief, plus general
 // trade knowledge. They need the client's review and sign-off before launch (especially the "to be confirmed" figures).
@@ -57,7 +57,7 @@ export const posts: Post[] = [
     category: "Rice",
     title: "Basmati Rice Grades Explained: 1121, 1509 and Super Kernel",
     excerpt: "Grain length, steam versus sella, and how to specify the right Basmati and long-grain rice in an inquiry.",
-    cover: gt("r1.jpg"),
+    cover: local("rice-basmati-grains"),
     date: "2026-12-13",
     readMinutes: 4,
     related: [
@@ -87,7 +87,7 @@ export const posts: Post[] = [
     category: "Salt",
     title: "Pink Himalayan Salt: Grades, Mesh Sizes and Uses",
     excerpt: "From fine table salt to chunks and lamps — how Himalayan salt is graded and what each grade is used for.",
-    cover: gt("salt.webp"),
+    cover: local("salt-pink-jar"),
     date: "2026-12-13",
     readMinutes: 3,
     related: [
