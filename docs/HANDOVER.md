@@ -69,3 +69,11 @@ Code markers for these are `TODO(client-…)` / `TODO(legal-review)` comments.
 - The rate limit is per server instance.
 - No PDF catalogue or spec sheets yet — those buttons send a request instead.
 - No short training video was recorded; this document and CMS.md are the guide.
+
+## Open items added December 2026
+
+- **`globaltajar.com` did not resolve in DNS on 2026-12-14** (it did on 2026-12-12). Confirm the registration with the
+  registrar before launch; `info@globaltajar.com` and the canonical URLs depend on it.
+- Stand-ins to confirm or replace: leather MOQ and lead time, the packaging category list, and all photos listed on
+  `/photo-credits`.
+- Factory video and gallery video section were removed until real videos exist.

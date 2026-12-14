@@ -77,9 +77,9 @@ export default async function SaltPage() {
 
       <Section id="categories" className="bg-white">
         <SectionHeading eyebrow="Range" title="Salt Categories" />
-        <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-12 flex flex-wrap justify-center gap-5">
           {saltCategories.map((c, i) => (
-            <Reveal as="li" key={c.slug} delay={(i % 3) * 0.06}>
+            <Reveal as="li" key={c.slug} delay={(i % 3) * 0.06} className="w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)]">
               <DivisionCard division="salt" href={`/salt/${c.slug}`} name={c.name} text={c.blurb} image={c.image} chips={c.products.slice(0, 3)} meta={`MOQ ${c.moq.split(" (")[0]}`} />
             </Reveal>
           ))}

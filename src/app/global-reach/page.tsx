@@ -40,8 +40,9 @@ export default function GlobalReachPage() {
           ))}
         </ul>
         {/* TODO(client-content): short buyer case studies per region (brief §10) once the client supplies them */}
-        <p className="mt-8 flex items-center justify-center gap-2 text-center text-ink/75">
-          <Globe2 size={18} aria-hidden className="text-gold" /> Don’t see your country? Ask us — see <Link href="/how-we-work" className="font-semibold text-navy underline">how we work</Link>.
+        <p className="mt-8 text-center text-ink/75">
+          <Globe2 size={18} aria-hidden className="mr-2 inline-block align-[-3px] text-gold" />
+          Don’t see your country? Ask us, or see <Link href="/how-we-work" className="font-semibold text-navy underline">how we work</Link>.
         </p>
       </Section>
       <CtaBand title="Shipping to your country?" text="Tell us your destination port and we will quote the best route and terms." />

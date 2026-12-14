@@ -34,10 +34,10 @@ export type LeatherStyle = {
 };
 
 // TODO(client-confirm): MOQ 100 pcs/style is from the current site FAQ (other pages quote 15–100); lead time is not
-// confirmed. Both are shown as "to be confirmed" on product pages until the client signs off. Never show a price.
+// confirmed. TODO(client-confirm): stand-in figures until the client signs off. Never show a price.
 export const b2bDefaults: B2B = {
-  moq: "100 pcs per style (to be confirmed)",
-  leadTime: "30–45 days (to be confirmed)",
+  moq: "From 100 pcs per style",
+  leadTime: "30–45 days (indicative)",
   sample: true,
   customisation: ["Logo embossing / debossing", "Custom colours", "Lining", "Hardware", "Labels & barcodes", "Custom packaging"],
   packaging: ["Standard export carton", "Branded / private-label packaging", "Retail-ready gift packaging"],

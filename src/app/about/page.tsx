@@ -12,7 +12,7 @@ import { VerticalTimeline } from "@/components/pages/VerticalTimeline";
 import { getCertifications, getTeam, getTimeline } from "@/lib/content";
 import { coreValues, missionVision } from "@/data/timeline";
 import { site } from "@/data/site";
-import { gt, local } from "@/lib/images";
+import { local, shop } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "About Global Tajar — Pakistan Export Company",
@@ -54,7 +54,7 @@ export default async function AboutPage() {
             </div>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] shadow-[var(--shadow-card)]">
-            <Image src={gt("ind.jpg")} alt="Leather craftsmanship and finished leather products" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+            <Image src={shop("DSC04018_1_-min_1.jpg", 1400)} alt="Handcrafted leather duffle bag" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
           </div>
         </div>
       </Section>

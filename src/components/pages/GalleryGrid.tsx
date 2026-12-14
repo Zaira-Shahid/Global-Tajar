@@ -20,7 +20,7 @@ export function GalleryGrid({ items }: { items: GalleryItem[] }) {
     for (const i of items) m.set(i.category, (m.get(i.category) ?? 0) + 1);
     return m;
   }, [items]);
-  const chips: (GalleryCategory | "All")[] = ["All", ...galleryCategories];
+  const chips: (GalleryCategory | "All")[] = ["All", ...galleryCategories.filter((c) => counts.has(c))];
 
   return (
     <div>

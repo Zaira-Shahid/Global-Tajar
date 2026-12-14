@@ -41,7 +41,7 @@ export const posts: Post[] = [
       { type: "p", text: "Global Tajar works with partner factories across eight leather categories:" },
       { type: "ul", items: ["Travel bags — duffles, toiletry kits and passport holders", "Backpacks and rucksacks", "Business and office — briefcases, messenger bags, satchels, padfolios", "Women's bags — totes, handbags, mini totes, makeup bags", "Small leather goods — wallets, card holders, belt bags, desk accessories", "Belts and gloves", "Men's and women's leather jackets", "Corporate and gift sets"] },
       { type: "h2", text: "Minimum orders and lead time" },
-      { type: "p", text: "Leather goods start at 100 pieces per style (to be confirmed per product). Lead time depends on the style, the quantity and any customisation, and is confirmed on your quotation. If you want to test the market first, ask about a smaller trial order — we can sometimes accommodate one." },
+      { type: "p", text: "Leather goods start at 100 pieces per style (confirmed per product on your quotation). Lead time depends on the style, the quantity and any customisation, and is confirmed on your quotation. If you want to test the market first, ask about a smaller trial order — we can sometimes accommodate one." },
       { type: "h2", text: "Customisation and private label" },
       { type: "p", text: "Most styles can be produced under your own brand. Typical options include logo embossing or debossing, custom colours, linings, hardware, labels and barcodes, and custom packaging. Send your logo and any colour references with your inquiry so samples can be prepared with your branding." },
       { type: "h2", text: "How an order works" },

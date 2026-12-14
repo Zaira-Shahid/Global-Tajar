@@ -76,7 +76,7 @@ export default async function QualityPage() {
       </Section>
 
       <Certifications items={certs} showCta={false} />
-      <p className="bg-white px-5 pb-12 text-center text-sm text-ink/70">Certificate scans can be viewed and downloaded here once supplied — we only show certifications we can prove.</p>
+      <p className="bg-white px-5 pb-12 text-center text-sm text-ink/70">Certificate copies are available to buyers on request.</p>
 
       <Section>
         <div className="grid items-center gap-10 md:grid-cols-2">
