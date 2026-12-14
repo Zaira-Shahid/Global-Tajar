@@ -1,5 +1,5 @@
 import raw from "./leather.json";
-import { leatherCategories, categoryBySlug } from "./leather-categories";
+import { leatherCategories } from "./leather-categories";
 
 export type LeatherColour = { name: string; oldHandles: string[]; images: string[] };
 export type B2B = {
@@ -28,6 +28,9 @@ export type LeatherStyle = {
   publishedAt: string;
   colours: LeatherColour[];
   b2b: B2B;
+  featured?: boolean;
+  seoTitle?: string;
+  seoDescription?: string;
 };
 
 // TODO(client-confirm): MOQ 100 pcs/style is from the current site FAQ (other pages quote 15–100); lead time is not
@@ -48,15 +51,16 @@ export const leatherStyles: LeatherStyle[] = (raw as unknown as Raw[]).map((s) =
 }));
 
 export const getStyle = (slug: string) => leatherStyles.find((s) => s.slug === slug);
-export const stylesInCategory = (cat: string, sub?: string) =>
-  leatherStyles.filter((s) => s.categories.includes(cat) && (!sub || s.subcategory === sub));
-export const categoryCount = (cat: string) => stylesInCategory(cat).length;
+// `list` lets the CMS-backed pages (lib/content.ts) reuse these helpers with their own data.
+export const stylesInCategory = (cat: string, sub?: string, list: LeatherStyle[] = leatherStyles) =>
+  list.filter((s) => s.categories.includes(cat) && (!sub || s.subcategory === sub));
+export const categoryCount = (cat: string, list: LeatherStyle[] = leatherStyles) => stylesInCategory(cat, undefined, list).length;
 
 /** First photo of the first colour, as a path for shop(). */
 export const coverImage = (s: LeatherStyle) => s.colours[0]?.images[0] ?? "";
-export const categoryCover = (cat: string) => {
-  const c = categoryBySlug(cat);
-  const s = c && getStyle(c.coverStyle);
+export const categoryCover = (cat: string, list: LeatherStyle[] = leatherStyles, categories = leatherCategories) => {
+  const c = categories.find((x) => x.slug === cat);
+  const s = c && (list.find((x) => x.slug === c.coverStyle) ?? stylesInCategory(cat, undefined, list)[0]);
   return s ? coverImage(s) : "";
 };
 export const styleUrl = (s: Pick<LeatherStyle, "category" | "slug">) => `/leather/${s.category}/${s.slug}`;

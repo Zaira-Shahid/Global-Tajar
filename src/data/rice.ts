@@ -29,6 +29,8 @@ export type RiceVariety = {
   /** Shown as a tab on the home page. */
   home: boolean;
   spec: RiceSpec;
+  /** Set when the CMS provides its own wholesale box values. */
+  b2b?: { leadTime?: string; sample?: boolean; customisation?: string[]; packaging?: string[] };
 };
 
 export const ricePacking = {
@@ -128,8 +130,8 @@ export const riceHomeSpecRows = (v: RiceVariety) =>
 /** Shared B2B box content for rice pages. Lead time is not provided by the client yet. */
 export const riceB2B = (v: RiceVariety) => ({
   moq: v.spec.moq,
-  leadTime: "Confirmed on quotation",
-  sample: true,
-  customisation: ["Private-label printed bags", "Custom pack sizes"],
-  packaging: ["Retail packs: 1 / 2 / 5 / 10 kg", "PP bags: 25 / 50 kg", "Jute bags: 25 / 50 kg"],
+  leadTime: v.b2b?.leadTime || "Confirmed on quotation",
+  sample: v.b2b?.sample ?? true,
+  customisation: v.b2b?.customisation?.length ? v.b2b.customisation : ["Private-label printed bags", "Custom pack sizes"],
+  packaging: v.b2b?.packaging?.length ? v.b2b.packaging : ["Retail packs: 1 / 2 / 5 / 10 kg", "PP bags: 25 / 50 kg", "Jute bags: 25 / 50 kg"],
 });

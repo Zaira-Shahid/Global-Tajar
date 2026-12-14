@@ -1,5 +1,5 @@
 import { shop } from "@/lib/images";
-import { getStyle } from "./leather";
+import { getStyle, type LeatherStyle } from "./leather";
 import { categoryBySlug } from "./leather-categories";
 
 export type FeaturedLeather = {
@@ -29,16 +29,23 @@ const picks: { slug: string; image: string; hover: string; name?: string }[] = [
   { slug: "removable-hood-leather-jacket", image: "removable-hood-leather-jacket-943457_1.png", hover: "removable-hood-leather-jacket-213338_1.png" },
 ];
 
-export const featuredLeather: FeaturedLeather[] = picks.map((p) => {
-  const s = getStyle(p.slug);
-  if (!s) throw new Error(`featured-leather: unknown style "${p.slug}"`);
+/** Card data for one home-page pick (also used with CMS data — see lib/content.ts). */
+export function toFeatured(s: LeatherStyle, p: { image?: string; hover?: string; name?: string }, categoryName?: string): FeaturedLeather {
+  const first = s.colours[0];
   return {
     slug: s.slug,
     name: p.name ?? s.name,
-    category: categoryBySlug(s.category)?.name ?? s.category,
+    category: categoryName ?? categoryBySlug(s.category)?.name ?? s.category,
     categorySlug: s.category,
-    image: shop(p.image, 900),
-    hover: shop(p.hover, 900),
+    image: shop(p.image || first.images[0], 900),
+    hover: shop(p.hover || first.images[1] || first.images[0], 900),
     colours: s.colours.map((c) => c.name).filter((c) => c !== "Standard"),
   };
+}
+
+export const featuredPicks = picks;
+export const featuredLeather: FeaturedLeather[] = picks.map((p) => {
+  const s = getStyle(p.slug);
+  if (!s) throw new Error(`featured-leather: unknown style "${p.slug}"`);
+  return toFeatured(s, p);
 });

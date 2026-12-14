@@ -23,7 +23,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
   const sp = await searchParams;
   const siteKey = process.env.TURNSTILE_SITE_KEY;
   const request = REQUEST_KINDS.find((k) => k === one(sp.request)) as SampleValues["kind"] | undefined;
-  const product = one(sp.product) ? resolveProduct(one(sp.product)!) : null;
+  const product = one(sp.product) ? await resolveProduct(one(sp.product)!) : null;
   const divisionParam = divisionFromParam(one(sp.division));
   const divisions = [...new Set([product?.division, divisionParam].filter((d): d is (typeof DIVISIONS)[number] => !!d))];
 

@@ -9,7 +9,8 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { WhatsAppButton } from "@/components/inquiry/WhatsAppButton";
-import { ricePacking, riceSpecRows, riceVarieties } from "@/data/rice";
+import { ricePacking, riceSpecRows } from "@/data/rice";
+import { getRiceVarieties } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Basmati & Long-Grain Rice Exporter",
@@ -23,7 +24,10 @@ const intro = [
   { icon: Boxes, title: "Export packing", text: "Retail packs and bulk PP or jute bags, with private-label printing available." },
 ];
 
-export default function RicePage() {
+export const revalidate = 300;
+
+export default async function RicePage() {
+  const riceVarieties = await getRiceVarieties();
   // Comparison table: only rows where at least one variety has data; the rest are confirmed on quotation.
   const table = riceVarieties.map((v) => ({ v, rows: riceSpecRows(v) }));
   const labels = table[0].rows.map((r) => r.label).filter((_, i) => table.some((t) => t.rows[i].value !== "On request"));

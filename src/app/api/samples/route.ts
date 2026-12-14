@@ -1,6 +1,7 @@
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { verifyTurnstile } from "@/lib/turnstile";
 import { newRef, sendInquiryEmails } from "@/lib/mail";
+import { saveInquiry } from "@/lib/inquiries";
 import { json } from "@/lib/api-helpers";
 import { requestLabel, sampleSchema } from "@/lib/quote-schema";
 
@@ -31,6 +32,7 @@ export async function POST(req: Request) {
 
   const ref = newRef();
   const label = requestLabel[v.kind];
+  const saved = await saveInquiry(ref, v.kind, { name: v.name, company: v.company, email: v.email, country: v.country, products: v.products || undefined });
   const sent = await sendInquiryEmails({
     ref,
     subject: `${label} — ${v.company} (${v.country})`,
@@ -46,6 +48,6 @@ export async function POST(req: Request) {
       ["Source IP", ip],
     ],
   });
-  if (!sent.ok) return json({ ok: false, error: "We could not send your request right now. Please message us on WhatsApp or email info@globaltajar.com." }, 503);
+  if (!sent.ok && !saved) return json({ ok: false, error: "We could not send your request right now. Please message us on WhatsApp or email info@globaltajar.com." }, 503);
   return json({ ok: true, ref });
 }

@@ -2,16 +2,18 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DivisionProductPage } from "@/components/division/DivisionProductPage";
 import { clip } from "@/lib/seo";
-import { getSaltCategory, saltB2B, saltCategories, saltGrades } from "@/data/salt";
+import { saltB2B, saltGrades } from "@/data/salt";
+import { getSaltCategories } from "@/lib/content";
 
-export const dynamicParams = false;
-export const generateStaticParams = () => saltCategories.map((c) => ({ category: c.slug }));
+export const dynamicParams = true;
+export const revalidate = 300;
+export const generateStaticParams = async () => (await getSaltCategories()).map((c) => ({ category: c.slug }));
 
 type Props = { params: Promise<{ category: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category } = await params;
-  const c = getSaltCategory(category);
+  const c = (await getSaltCategories()).find((x) => x.slug === category);
   if (!c) return {};
   return {
     title: c.name,
@@ -22,7 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function SaltCategoryPage({ params }: Props) {
   const { category } = await params;
-  const c = getSaltCategory(category);
+  const saltCategories = await getSaltCategories();
+  const c = saltCategories.find((x) => x.slug === category);
   if (!c) notFound();
 
   const sized = saltGrades.filter((g) => g.size).map((g) => `${g.grade} ${g.size}`);

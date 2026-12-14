@@ -8,30 +8,29 @@ import { ProductDetail, type DetailColour } from "@/components/product/ProductDe
 import { ShippingTab } from "@/components/product/ShippingTab";
 import { TrustStrip } from "@/components/product/TrustStrip";
 import { RelatedRow } from "@/components/product/RelatedRow";
-import { getStyle, leatherStyles, stylesInCategory, styleUrl } from "@/data/leather";
-import { categoryBySlug, leatherCategories } from "@/data/leather-categories";
+import { stylesInCategory, styleUrl } from "@/data/leather";
+import { getLeather } from "@/lib/content";
 import { shop } from "@/lib/images";
 import { clip } from "@/lib/seo";
 import { toCard } from "@/lib/leather-view";
 import { absUrl } from "@/lib/urls";
 import { site } from "@/data/site";
 
-export const dynamicParams = false;
-export const generateStaticParams = () => leatherStyles.map((s) => ({ category: s.category, product: s.slug }));
+export const dynamicParams = true; // products added in the CMS appear without a rebuild
+export const revalidate = 300;
+export const generateStaticParams = async () => (await getLeather()).styles.map((s) => ({ category: s.category, product: s.slug }));
 
 type Props = { params: Promise<{ category: string; product: string }> };
 
-const cat0 = (slug: string) => (categoryBySlug(slug)?.name ?? "goods").toLowerCase();
-const subName = new Map(leatherCategories.flatMap((c) => c.subcategories.map((s) => [s.slug, s.name] as const)));
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category, product } = await params;
-  const s = getStyle(product);
+  const { styles, categories } = await getLeather();
+  const s = styles.find((x) => x.slug === product);
   if (!s || s.category !== category) return {};
   const colours = s.colours.map((c) => c.name).filter((c) => c !== "Standard");
   return {
-    title: s.name,
-    description: clip(`${s.name}: wholesale leather ${cat0(s.category)}${colours.length ? ` in ${colours.slice(0, 4).join(", ")}` : ""}. Private label available — MOQ and lead time on request. ${s.short}`),
+    title: s.seoTitle || s.name,
+    description: s.seoDescription || clip(`${s.name}: wholesale leather ${(categories.find((c) => c.slug === s.category)?.name ?? "goods").toLowerCase()}${colours.length ? ` in ${colours.slice(0, 4).join(", ")}` : ""}. Private label available — MOQ and lead time on request. ${s.short}`),
     alternates: { canonical: styleUrl(s) },
     openGraph: { images: [{ url: shop(s.colours[0].images[0], 1200) }] },
   };
@@ -39,9 +38,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ProductPage({ params }: Props) {
   const { category, product } = await params;
-  const s = getStyle(product);
+  const { styles, categories } = await getLeather();
+  const s = styles.find((x) => x.slug === product);
   if (!s || s.category !== category) notFound();
-  const cat = categoryBySlug(s.category)!;
+  const cat = categories.find((c) => c.slug === s.category) ?? { slug: s.category, name: s.category, subcategories: [] };
+  const subName = new Map(categories.flatMap((c) => c.subcategories.map((x) => [x.slug, x.name] as const)));
   const path = styleUrl(s);
 
   const colours: DetailColour[] = s.colours.map((c) => ({
@@ -66,10 +67,10 @@ export default async function ProductPage({ params }: Props) {
     { label: "Dimensions", value: "On request — included in the spec sheet" },
   ];
 
-  const related = [...stylesInCategory(s.category, s.subcategory), ...stylesInCategory(s.category)]
+  const related = [...stylesInCategory(s.category, s.subcategory, styles), ...stylesInCategory(s.category, undefined, styles)]
     .filter((x, i, a) => x.slug !== s.slug && a.findIndex((y) => y.slug === x.slug) === i)
     .slice(0, 8)
-    .map((x, i) => toCard(x, i));
+    .map((x, i) => toCard(x, i, categories.find((c) => c.slug === x.category)?.name));
 
   // Product structured data — intentionally NO offers/price (B2B).
   const ld = {

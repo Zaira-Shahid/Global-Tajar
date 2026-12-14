@@ -62,3 +62,8 @@ node --experimental-strip-types scripts/verify-data.mjs   # integrity checks
 - **`/sitemap.xml`, `/robots.txt`** — generated from the data files. Vercel preview deployments are automatically `Disallow: /`.
 - **Structured data** — Organization + WebSite (sitewide), BreadcrumbList, Product (no offers/price), FAQPage, Person, Article.
 - **GA4** — set `NEXT_PUBLIC_GA_ID`. Nothing loads or is queued until the visitor accepts cookies. Events: `page_view`, `whatsapp_click`, `phone_click`, `email_click`, `quote_submit`, `inquiry_list_submit`, `catalogue_download` (request).
+
+## Content management (Phase 9)
+
+Sanity Studio is built in at `/studio`; setup and day-to-day use are in [docs/CMS.md](docs/CMS.md).
+`npm run cms:export` produces the import file, `npm run cms:verify` checks CMS ↔ local content parity.

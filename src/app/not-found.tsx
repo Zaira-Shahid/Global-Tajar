@@ -1,11 +1,8 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { NotFoundSearch, type SearchEntry } from "@/components/pages/NotFoundSearch";
-import { leatherStyles, styleUrl } from "@/data/leather";
-import { leatherCategories } from "@/data/leather-categories";
-import { riceVarieties } from "@/data/rice";
-import { saltCategories } from "@/data/salt";
-import { posts } from "@/data/posts";
+import { styleUrl } from "@/data/leather";
+import { getLeather, getPosts, getRiceVarieties, getSaltCategories } from "@/lib/content";
 
 const pages: SearchEntry[] = [
   ["About Us", "/about"], ["Leadership", "/leadership"], ["How We Work", "/how-we-work"], ["Quality & Certifications", "/quality"],
@@ -13,16 +10,20 @@ const pages: SearchEntry[] = [
   ["Contact / Get a Quote", "/contact"], ["Request Catalogue", "/contact?request=catalogue"], ["Products", "/products"],
 ].map(([name, href]) => ({ name, href, type: "Page" }));
 
-const index: SearchEntry[] = [
-  ...pages,
-  ...leatherCategories.map((c) => ({ name: c.name, href: `/leather/${c.slug}`, type: "Leather category" })),
-  ...leatherStyles.map((s) => ({ name: s.name, href: styleUrl(s), type: "Leather product" })),
-  ...riceVarieties.map((r) => ({ name: r.name, href: `/rice/${r.slug}`, type: "Rice" })),
-  ...saltCategories.map((s) => ({ name: s.name, href: `/salt/${s.slug}`, type: "Salt" })),
-  ...posts.map((p) => ({ name: p.title, href: `/blog/${p.slug}`, type: "Article" })),
-];
+async function buildIndex(): Promise<SearchEntry[]> {
+  const [{ styles, categories }, rice, salt, posts] = await Promise.all([getLeather(), getRiceVarieties(), getSaltCategories(), getPosts()]);
+  return [
+    ...pages,
+    ...categories.map((c) => ({ name: c.name, href: `/leather/${c.slug}`, type: "Leather category" })),
+    ...styles.map((s) => ({ name: s.name, href: styleUrl(s), type: "Leather product" })),
+    ...rice.map((r) => ({ name: r.name, href: `/rice/${r.slug}`, type: "Rice" })),
+    ...salt.map((s) => ({ name: s.name, href: `/salt/${s.slug}`, type: "Salt" })),
+    ...posts.map((p) => ({ name: p.title, href: `/blog/${p.slug}`, type: "Article" })),
+  ];
+}
 
-export default function NotFound() {
+export default async function NotFound() {
+  const index = await buildIndex();
   return (
     <div className="mx-auto max-w-2xl px-5 py-20 text-center md:py-28">
       <p className="font-display text-8xl font-bold text-[#8a6a14] md:text-9xl">404</p>

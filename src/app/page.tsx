@@ -1,4 +1,4 @@
-import { featuredLeather } from "@/data/featured-leather";
+import { getCertifications, getFaq, getFeaturedLeather, getPosts, getRiceVarieties, getSettings, getTeam, getTestimonials } from "@/lib/content";
 import { Hero } from "@/components/home/Hero";
 import { StatsBar } from "@/components/home/StatsBar";
 import { Divisions } from "@/components/home/Divisions";
@@ -25,25 +25,30 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-export default function Home() {
+export const revalidate = 300;
+
+export default async function Home() {
+  const [featured, rice, { ceo, team }, faq, posts, certifications, testimonials, settings] = await Promise.all([
+    getFeaturedLeather(), getRiceVarieties(), getTeam(), getFaq(), getPosts(), getCertifications(), getTestimonials(), getSettings(),
+  ]);
   return (
     <>
       <Hero />
-      <StatsBar />
+      <StatsBar stats={settings.stats} />
       <Divisions />
-      <FeaturedLeather products={featuredLeather} />
-      <RiceShowcase />
+      <FeaturedLeather products={featured} />
+      <RiceShowcase varieties={rice.filter((v) => v.home)} />
       <SaltShowcase />
       <AboutTeaser />
       <WhyChooseUs />
       <HowWeWork />
       <PrivateLabel />
       <GlobalReach />
-      <Certifications />
-      <LeadershipPreview />
-      <Testimonials />
-      <LatestPosts />
-      <FaqAccordion />
+      <Certifications items={certifications} />
+      <LeadershipPreview ceo={ceo} team={team} />
+      <Testimonials items={testimonials} />
+      <LatestPosts posts={posts.slice(0, 3)} />
+      <FaqAccordion items={faq.home} />
       <FinalCta />
     </>
   );

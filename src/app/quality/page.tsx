@@ -5,6 +5,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { Certifications } from "@/components/home/Certifications";
+import { getCertifications } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Quality & Certifications",
@@ -27,7 +28,10 @@ const stages = [
 ];
 const inspectors = ["SGS", "Bureau Veritas", "Intertek"];
 
-export default function QualityPage() {
+export const revalidate = 300;
+
+export default async function QualityPage() {
+  const certs = await getCertifications();
   return (
     <>
       <PageHero
@@ -71,7 +75,7 @@ export default function QualityPage() {
         </ul>
       </Section>
 
-      <Certifications showCta={false} />
+      <Certifications items={certs} showCta={false} />
       <p className="bg-white px-5 pb-12 text-center text-sm text-ink/70">Certificate scans can be viewed and downloaded here once supplied — we only show certifications we can prove.</p>
 
       <Section>

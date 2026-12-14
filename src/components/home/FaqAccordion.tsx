@@ -3,9 +3,9 @@ import { useId, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
-import { homeFaq } from "@/data/faq";
+import type { Faq } from "@/data/faq";
 
-export function FaqAccordion() {
+export function FaqAccordion({ items: homeFaq }: { items: Faq[] }) {
   const [open, setOpen] = useState<number | null>(0);
   const uid = useId();
   const schema = {

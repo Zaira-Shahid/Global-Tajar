@@ -8,7 +8,8 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { TeamGrid } from "@/components/pages/TeamGrid";
-import { ceo, team, teamStrengths } from "@/data/team";
+import { teamStrengths } from "@/data/team";
+import { getTeam } from "@/lib/content";
 import { site } from "@/data/site";
 import { absUrl } from "@/lib/urls";
 import { waLink } from "@/lib/whatsapp";
@@ -21,7 +22,10 @@ export const metadata: Metadata = {
 
 const strengthIcons = [Globe2, Languages, Zap];
 
-export default function LeadershipPage() {
+export const revalidate = 300;
+
+export default async function LeadershipPage() {
+  const { ceo, team } = await getTeam();
   const members = [...team].sort((a, b) => a.order - b.order);
   const person = (name: string, job: string, image: string) => ({
     "@type": "Person",

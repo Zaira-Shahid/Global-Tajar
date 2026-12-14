@@ -5,19 +5,21 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { CtaBand } from "@/components/ui/CtaBand";
-import { getPost, posts } from "@/data/posts";
+import { getPosts } from "@/lib/content";
 import { site } from "@/data/site";
 import { absUrl } from "@/lib/urls";
 import { clip } from "@/lib/seo";
 
-export const dynamicParams = false;
-export const generateStaticParams = () => posts.map((p) => ({ slug: p.slug }));
+export const dynamicParams = true; // posts added in the CMS appear without a rebuild; unknown slugs still 404
+export const revalidate = 300;
+export const generateStaticParams = async () => (await getPosts()).map((p) => ({ slug: p.slug }));
+const findPost = async (slug: string) => (await getPosts()).find((p) => p.slug === slug);
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const p = getPost(slug);
+  const p = await findPost(slug);
   if (!p) return {};
   return {
     title: { absolute: p.title },
@@ -31,7 +33,8 @@ const fmt = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "numer
 
 export default async function PostPage({ params }: Props) {
   const { slug } = await params;
-  const p = getPost(slug);
+  const posts = await getPosts();
+  const p = posts.find((x) => x.slug === slug);
   if (!p) notFound();
   const url = absUrl(`/blog/${p.slug}`);
   const u = encodeURIComponent(url);

@@ -11,6 +11,7 @@ import { BackToTop } from "@/components/layout/BackToTop";
 import { CookieBar } from "@/components/layout/CookieBar";
 import { InquiryListDrawer } from "@/components/inquiry/InquiryListDrawer";
 import { Analytics } from "@/components/layout/Analytics";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { Providers } from "@/components/Providers";
 import "./globals.css";
 
@@ -66,23 +67,29 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
       <body className="pb-16 md:pb-0">
-        <a
-          href="#main"
-          className="sr-only z-[60] rounded bg-gold px-4 py-2 font-semibold text-navy-deep focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
-        >
-          Skip to content
-        </a>
+        <SiteChrome>
+          <a
+            href="#main"
+            className="sr-only z-[60] rounded bg-gold px-4 py-2 font-semibold text-navy-deep focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+          >
+            Skip to content
+          </a>
+        </SiteChrome>
         <Providers>
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }} />
-        <Header />
-        <MainOffset>{children}</MainOffset>
-        <Footer />
-        <WhatsAppFab />
-        <MobileCtaBar />
-        <BackToTop />
-        <CookieBar />
-        <InquiryListDrawer />
-        <Analytics />
+          <SiteChrome>
+            <Header />
+          </SiteChrome>
+          <MainOffset>{children}</MainOffset>
+          <SiteChrome>
+            <Footer />
+            <WhatsAppFab />
+            <MobileCtaBar />
+            <BackToTop />
+            <CookieBar />
+            <InquiryListDrawer />
+          </SiteChrome>
+          <Analytics />
         </Providers>
       </body>
     </html>

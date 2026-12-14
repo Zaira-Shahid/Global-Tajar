@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { FileText, Mail, MessageCircle, Phone, Clock, MapPin } from "lucide-react";
 import { site } from "@/data/site";
-import { catalogueHref, certBadges, divisions, quickLinks } from "@/data/nav";
+import { catalogueHref, divisions, quickLinks } from "@/data/nav";
+import { getCertifications, getSettings } from "@/lib/content";
 import { waLink } from "@/lib/whatsapp";
 import { Logo } from "./Logo";
 
@@ -9,8 +10,9 @@ const h = "font-display text-lg font-bold text-gold";
 // inline-block + py-1 keeps every footer link at least 24px tall (WCAG 2.2 target size)
 const a = "inline-block py-1 text-sm text-cream/75 transition-colors hover:text-gold";
 
-export function Footer() {
-  const socials = Object.entries(site.social).filter(([, url]) => url);
+export async function Footer() {
+  const [settings, certs] = await Promise.all([getSettings(), getCertifications()]);
+  const socials = Object.entries(settings.social);
   return (
     <footer className="bg-navy text-cream">
       <div className="mx-auto grid max-w-[1280px] gap-10 px-6 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.4fr_1.2fr]">
@@ -92,9 +94,9 @@ export function Footer() {
             <li className="inline-flex items-center gap-2">
               <Clock size={16} aria-hidden /> {site.hours}
             </li>
-            {site.address && (
+            {settings.address && (
               <li className="inline-flex items-start gap-2">
-                <MapPin size={16} aria-hidden className="mt-0.5" /> {site.address}
+                <MapPin size={16} aria-hidden className="mt-0.5" /> {settings.address}
               </li>
             )}
           </ul>
@@ -110,9 +112,9 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1280px] flex-col gap-4 px-6 py-6 text-xs text-cream/60 md:flex-row md:items-center md:justify-between">
           <ul className="flex flex-wrap gap-2" aria-label="Certifications">
-            {certBadges.map((c) => (
-              <li key={c} className="rounded-full border border-cream/25 px-3 py-1 text-cream/80">
-                {c}
+            {certs.map((c) => (
+              <li key={c.name} className="rounded-full border border-cream/25 px-3 py-1 text-cream/80">
+                {c.name}
               </li>
             ))}
           </ul>

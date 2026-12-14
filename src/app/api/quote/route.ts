@@ -1,6 +1,7 @@
 import { clientIp, rateLimit } from "@/lib/rate-limit";
 import { verifyTurnstile } from "@/lib/turnstile";
 import { newRef, sendInquiryEmails } from "@/lib/mail";
+import { saveInquiry } from "@/lib/inquiries";
 import { json, readAttachment } from "@/lib/api-helpers";
 import { serverQuoteSchema } from "@/lib/quote-schema.server";
 
@@ -38,6 +39,13 @@ export async function POST(req: Request) {
   if (!att.ok) return json({ ok: false, error: att.error }, 400);
 
   const ref = newRef();
+  // Record it in the CMS first (attachment file names only — files are emailed, not stored).
+  const saved = await saveInquiry(ref, "quote", {
+    name: v.name, company: v.company, email: v.email, phone: v.phone, country: v.country, buyerType: v.buyerType || undefined,
+    divisions: v.divisions.join(", "), products: v.products || undefined, quantity: `${v.quantity} ${v.unit}`,
+    privateLabel: v.privateLabel || undefined, shippingTerm: v.shippingTerm || undefined, port: v.port || undefined,
+    message: v.message || undefined, attachmentName: att.file?.filename,
+  });
   const sent = await sendInquiryEmails({
     ref,
     subject: `New quote request — ${v.company} (${v.country}) — ${v.divisions.join(", ")}`,
@@ -62,8 +70,8 @@ export async function POST(req: Request) {
       ["Source IP", ip],
     ],
   });
-  if (!sent.ok) return json({ ok: false, error: "We could not send your request right now. Please message us on WhatsApp or email info@globaltajar.com." }, 503);
+  // Succeed if the team can see it either way (email sent, or stored in the CMS).
+  if (!sent.ok && !saved) return json({ ok: false, error: "We could not send your request right now. Please message us on WhatsApp or email info@globaltajar.com." }, 503);
 
-  // TODO(phase-9): also save the inquiry to Sanity (status: New).
   return json({ ok: true, ref });
 }

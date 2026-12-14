@@ -7,10 +7,7 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
-import { leatherStyles } from "@/data/leather";
-import { leatherCategories } from "@/data/leather-categories";
-import { riceVarieties } from "@/data/rice";
-import { saltCategories } from "@/data/salt";
+import { getLeather, getRiceVarieties, getSaltCategories } from "@/lib/content";
 import { gt, shop } from "@/lib/images";
 
 export const metadata: Metadata = {
@@ -19,10 +16,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/products" },
 };
 
-const cards = [
-  { key: "leather", title: "Leather Goods", href: "/leather", image: shop("MAR07429_1_1_-min_1_1.jpg", 900), text: "Duffles, backpacks, briefcases, totes, wallets, belts, jackets and corporate gifts.", meta: `${leatherCategories.length} categories · ${leatherStyles.length} styles`, accent: "bg-leather" },
-  { key: "rice", title: "Premium Rice", href: "/rice", image: gt("r1.jpg"), text: "Super Kernel, 1121 and 1509 Basmati, PK-386, IRRI-6/9 and broken rice.", meta: `${riceVarieties.length} varieties · MOQ from 5 MT`, accent: "bg-rice" },
-  { key: "salt", title: "Pink Himalayan Salt", href: "/salt", image: gt("salt.webp"), text: "Edible grades, black and white salt, lamps, cooking blocks, bath and spa, industrial.", meta: `${saltCategories.length} categories · MOQ from 1 MT`, accent: "bg-salt" },
+const buildCards = (leatherCount: string, riceCount: number, saltCount: number) => [
+  { key: "leather", title: "Leather Goods", href: "/leather", image: shop("MAR07429_1_1_-min_1_1.jpg", 900), text: "Duffles, backpacks, briefcases, totes, wallets, belts, jackets and corporate gifts.", meta: leatherCount, accent: "bg-leather" },
+  { key: "rice", title: "Premium Rice", href: "/rice", image: gt("r1.jpg"), text: "Super Kernel, 1121 and 1509 Basmati, PK-386, IRRI-6/9 and broken rice.", meta: `${riceCount} varieties · MOQ from 5 MT`, accent: "bg-rice" },
+  { key: "salt", title: "Pink Himalayan Salt", href: "/salt", image: gt("salt.webp"), text: "Edible grades, black and white salt, lamps, cooking blocks, bath and spa, industrial.", meta: `${saltCount} categories · MOQ from 1 MT`, accent: "bg-salt" },
 ];
 const how = [
   { icon: ClipboardList, title: "Choose products", text: "Add items to your Inquiry List as you browse." },
@@ -30,7 +27,11 @@ const how = [
   { icon: MessageCircle, title: "We reply in 24 hours", text: "MOQ, lead time and specifications for your quantity." },
 ];
 
-export default function ProductsPage() {
+export const revalidate = 300;
+
+export default async function ProductsPage() {
+  const [leather, rice, salt] = await Promise.all([getLeather(), getRiceVarieties(), getSaltCategories()]);
+  const cards = buildCards(`${leather.categories.length} categories · ${leather.styles.length} styles`, rice.length, salt.length);
   return (
     <>
       <PageHero crumbs={[{ label: "Home", href: "/" }, { label: "Products" }]} eyebrow="Our Catalogue" title="Three divisions, one trusted exporter" text="Everything is quoted to your quantity, specification and destination — wholesale, private label and OEM.">

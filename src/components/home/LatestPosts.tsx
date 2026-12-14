@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
-import { latestPosts } from "@/data/posts";
+type Teaser = { slug: string; category: string; title: string; cover: string };
 
-export function LatestPosts() {
+export function LatestPosts({ posts: latestPosts }: { posts: Teaser[] }) {
   return (
     <Section id="blog">
       <SectionHeading eyebrow="Insights" title="Export Guides & News" sub="Practical guidance for buyers sourcing from Pakistan." />

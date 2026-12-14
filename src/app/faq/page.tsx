@@ -3,7 +3,7 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/SectionHeading";
 import { FaqSearch } from "@/components/pages/FaqSearch";
-import { faqGroups } from "@/data/faq";
+import { getFaq } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "FAQ — MOQ, Samples, Shipping and Payment",
@@ -11,7 +11,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/faq" },
 };
 
-export default function FaqPage() {
+export const revalidate = 300;
+
+export default async function FaqPage() {
+  const { groups: faqGroups } = await getFaq();
   const ld = {
     "@context": "https://schema.org",
     "@type": "FAQPage",

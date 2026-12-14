@@ -1,8 +1,9 @@
 import { Clock, Globe2, ShieldCheck } from "lucide-react";
-import { certifications } from "@/data/certifications";
+import { getCertifications } from "@/lib/content";
 import { site } from "@/data/site";
 
-export function TrustStrip() {
+export async function TrustStrip() {
+  const certifications = await getCertifications();
   return (
     <ul className="grid gap-4 rounded-[14px] bg-navy p-6 text-cream sm:grid-cols-3" aria-label="Why buy from Global Tajar">
       <li className="flex items-center gap-3">

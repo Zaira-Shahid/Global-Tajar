@@ -5,12 +5,12 @@ import { BadgeCheck, Landmark, Leaf, Microscope, Ship } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
-import { certifications } from "@/data/certifications";
+import type { Certification } from "@/data/certifications";
 
 const icons = { iso: BadgeCheck, sgs: Microscope, haccp: Leaf, tdap: Landmark, exim: Ship };
 const CertLightbox = dynamic(() => import("./CertLightbox"), { ssr: false });
 
-export function Certifications({ showCta = true }: { showCta?: boolean }) {
+export function Certifications({ items: certifications, showCta = true }: { items: Certification[]; showCta?: boolean }) {
   const [open, setOpen] = useState<number | null>(null);
   const withScan = certifications.filter((c) => c.scan);
   return (
@@ -18,7 +18,7 @@ export function Certifications({ showCta = true }: { showCta?: boolean }) {
       <SectionHeading eyebrow="Trust & Compliance" title="Certified & Compliant" sub="Documentation available on request for every shipment." />
       <ul className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-5">
         {certifications.map((c, i) => {
-          const Icon = icons[c.key as keyof typeof icons];
+          const Icon = icons[c.key as keyof typeof icons] ?? BadgeCheck;
           const inner = (
             <>
               <Icon size={30} aria-hidden className="text-gold" />

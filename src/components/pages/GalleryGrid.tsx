@@ -3,7 +3,7 @@ import { BLUR } from "@/lib/images";
 import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import { galleryCategories, type GalleryCategory, type GalleryItem } from "@/data/gallery";
+import { galleryCategories, type GalleryCategory, type GalleryItem } from "@/data/gallery-types";
 
 const Lightbox = dynamic(() => import("@/components/home/CertLightbox"), { ssr: false });
 const PAGE = 16;

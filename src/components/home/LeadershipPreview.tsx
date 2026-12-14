@@ -4,11 +4,11 @@ import { Button } from "@/components/ui/Button";
 import { Counter } from "@/components/ui/Counter";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
-import { ceo, team } from "@/data/team";
+import type { ceo as Ceo, TeamMember } from "@/data/team";
 import { FlipCard } from "./FlipCard";
 import { waLink } from "@/lib/whatsapp";
 
-export function LeadershipPreview() {
+export function LeadershipPreview({ ceo, team }: { ceo: typeof Ceo; team: TeamMember[] }) {
   return (
     <Section id="leadership">
       <SectionHeading eyebrow="Leadership" title="The People Behind the Brand" sub="Experienced professionals with deep roots in international trade, manufacturing and global logistics." />

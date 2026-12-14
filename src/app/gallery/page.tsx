@@ -4,7 +4,8 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { GalleryGrid } from "@/components/pages/GalleryGrid";
-import { galleryItems } from "@/data/gallery";
+import { buildGallery } from "@/data/gallery";
+import { getLeather, getTeam } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Gallery — Leather, Rice, Salt and Our Team",
@@ -12,7 +13,11 @@ export const metadata: Metadata = {
   alternates: { canonical: "/gallery" },
 };
 
-export default function GalleryPage() {
+export const revalidate = 300;
+
+export default async function GalleryPage() {
+  const [{ styles, categories }, { ceo, team }] = await Promise.all([getLeather(), getTeam()]);
+  const galleryItems = buildGallery(styles, categories, ceo, team);
   return (
     <>
       <PageHero crumbs={[{ label: "Home", href: "/" }, { label: "Gallery" }]} eyebrow="Factory & Gallery" title="A closer look" text="Products, people and process. Select any photo to enlarge it." />

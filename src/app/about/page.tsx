@@ -10,8 +10,8 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { Certifications } from "@/components/home/Certifications";
 import { VerticalTimeline } from "@/components/pages/VerticalTimeline";
-import { ceo } from "@/data/team";
-import { companyTimeline, coreValues, missionVision } from "@/data/timeline";
+import { getCertifications, getTeam, getTimeline } from "@/lib/content";
+import { coreValues, missionVision } from "@/data/timeline";
 import { site } from "@/data/site";
 import { gt } from "@/lib/images";
 
@@ -29,7 +29,10 @@ const facilities = [
   { name: "Punjab rice mills", text: "Basmati and long-grain rice milled and packed in Punjab." },
 ];
 
-export default function AboutPage() {
+export const revalidate = 300;
+
+export default async function AboutPage() {
+  const [{ ceo }, timeline, certs] = await Promise.all([getTeam(), getTimeline(), getCertifications()]);
   return (
     <>
       <PageHero
@@ -95,7 +98,7 @@ export default function AboutPage() {
       <Section id="journey" className="bg-white">
         <SectionHeading eyebrow="Our Journey" title="A Decade of Growth" sub="Every milestone reflects years of hard work and trust earned from international clients." />
         <div className="mt-14">
-          <VerticalTimeline items={companyTimeline} />
+          <VerticalTimeline items={timeline} />
         </div>
       </Section>
 
@@ -146,7 +149,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Certifications />
+      <Certifications items={certs} />
       <CtaBand title="Let's build a long-term partnership" text="Join 500+ international buyers who trust Global Tajar for consistent quality and reliable delivery." />
     </>
   );

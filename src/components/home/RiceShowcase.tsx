@@ -4,9 +4,9 @@ import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { Placeholder } from "@/components/ui/Placeholder";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
-import { homeRiceVarieties as riceVarieties, riceHomeSpecRows } from "@/data/rice";
+import { riceHomeSpecRows, type RiceVariety } from "@/data/rice";
 
-export function RiceShowcase() {
+export function RiceShowcase({ varieties: riceVarieties }: { varieties: RiceVariety[] }) {
   const [i, setI] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const v = riceVarieties[i];

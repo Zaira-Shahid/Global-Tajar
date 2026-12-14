@@ -2,16 +2,18 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DivisionProductPage } from "@/components/division/DivisionProductPage";
 import { clip } from "@/lib/seo";
-import { getRice, riceB2B, riceHomeSpecRows, riceSpecRows, riceVarieties } from "@/data/rice";
+import { riceB2B, riceHomeSpecRows, riceSpecRows } from "@/data/rice";
+import { getRiceVarieties } from "@/lib/content";
 
-export const dynamicParams = false;
-export const generateStaticParams = () => riceVarieties.map((v) => ({ variety: v.slug }));
+export const dynamicParams = true;
+export const revalidate = 300;
+export const generateStaticParams = async () => (await getRiceVarieties()).map((v) => ({ variety: v.slug }));
 
 type Props = { params: Promise<{ variety: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { variety } = await params;
-  const v = getRice(variety);
+  const v = (await getRiceVarieties()).find((x) => x.slug === variety);
   if (!v) return {};
   return {
     title: /rice/i.test(v.name) ? v.name : `${v.name} Rice`,
@@ -22,7 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function RiceVarietyPage({ params }: Props) {
   const { variety } = await params;
-  const v = getRice(variety);
+  const riceVarieties = await getRiceVarieties();
+  const v = riceVarieties.find((x) => x.slug === variety);
   if (!v) notFound();
   const related = riceVarieties.filter((x) => x.slug !== v.slug).slice(0, 3);
   return (

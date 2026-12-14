@@ -9,11 +9,15 @@
     "lint": "eslint",
     "data:leather": "node scripts/fetch-leather.mjs && node scripts/build-leather.mjs",
     "predev": "node scripts/copy-flags.mjs",
-    "prebuild": "node scripts/copy-flags.mjs"
+    "prebuild": "node scripts/copy-flags.mjs",
+    "cms:export": "tsx scripts/sanity-export.ts",
+    "cms:verify": "tsx scripts/sanity-export.ts && tsx scripts/verify-cms.ts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
     "@hookform/resolvers": "^7.0.15",
+    "@sanity/client": "^7.28.0",
+    "@sanity/vision": "^4.22.1",
     "clsx": "^2.1.1",
     "embla-carousel-react": "^8.6.0",
     "framer-motion": "^15.0.2",
@@ -22,12 +26,15 @@
     "libphonenumber-js": "^1.13.18",
     "lucide-react": "^1.91.0",
     "next": "15.5.29",
+    "next-sanity": "^11.6.13",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-hook-form": "^7.93.0",
     "react-phone-number-input": "^3.4.18",
     "react-simple-maps": "^5.0.5",
     "resend": "^6.44.0",
+    "sanity": "^4.22.1",
+    "styled-components": "^6.7.0",
     "world-atlas": "^2.0.2",
     "yet-another-react-lightbox": "^3.33.2",
     "zod": "^4.6.7",
@@ -41,7 +48,9 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
+    "groq-js": "^1.30.3",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }

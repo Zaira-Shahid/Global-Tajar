@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { leatherStyles, styleUrl } from "@/data/leather";
-import { leatherCategories } from "@/data/leather-categories";
-import { posts } from "@/data/posts";
-import { riceVarieties } from "@/data/rice";
-import { saltCategories } from "@/data/salt";
+import { styleUrl } from "@/data/leather";
+import { getLeather, getPosts, getRiceVarieties, getSaltCategories } from "@/lib/content";
 import { absUrl } from "@/lib/urls";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const revalidate = 300;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const [{ styles: leatherStyles, categories: leatherCategories }, posts, riceVarieties, saltCategories] = await Promise.all([getLeather(), getPosts(), getRiceVarieties(), getSaltCategories()]);
   const now = new Date();
   const entry = (path: string, priority: number, changeFrequency: "weekly" | "monthly" | "yearly" = "monthly") => ({
     url: absUrl(path),

@@ -1,15 +1,14 @@
 import { Counter } from "@/components/ui/Counter";
 import { Reveal } from "@/components/ui/Reveal";
-import { site } from "@/data/site";
+type Stats = { countries: number; years: number; buyers: number; divisions: number };
 
-const items = [
-  { value: site.stats.countries, label: "Countries served", suffix: "+" },
-  { value: site.stats.years, label: "Years of export experience", suffix: "+" },
-  { value: site.stats.buyers, label: "International buyers", suffix: "+" },
-  { value: site.stats.divisions, label: "Product divisions", suffix: "" },
-];
-
-export function StatsBar() {
+export function StatsBar({ stats }: { stats: Stats }) {
+  const items = [
+  { value: stats.countries, label: "Countries served", suffix: "+" },
+  { value: stats.years, label: "Years of export experience", suffix: "+" },
+  { value: stats.buyers, label: "International buyers", suffix: "+" },
+  { value: stats.divisions, label: "Product divisions", suffix: "" },
+  ];
   return (
     <section id="stats" className="relative z-10 -mt-16 px-5 md:px-6" aria-label="Global Tajar in numbers">
       <Reveal className="mx-auto grid max-w-[1100px] grid-cols-2 rounded-[14px] border border-white/60 bg-white/80 shadow-[var(--shadow-card)] backdrop-blur-xl md:grid-cols-4">

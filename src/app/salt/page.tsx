@@ -9,7 +9,8 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { Section, SectionHeading } from "@/components/ui/SectionHeading";
 import { WhatsAppButton } from "@/components/inquiry/WhatsAppButton";
-import { saltCategories, saltGrades } from "@/data/salt";
+import { saltGrades } from "@/data/salt";
+import { getSaltCategories } from "@/lib/content";
 import { gt } from "@/lib/images";
 
 export const metadata: Metadata = {
@@ -31,7 +32,10 @@ const packaging = [
   { title: "Lamps & décor", text: "Branded gift and retail packaging for salt lamps and candle holders." },
 ];
 
-export default function SaltPage() {
+export const revalidate = 300;
+
+export default async function SaltPage() {
+  const saltCategories = await getSaltCategories();
   return (
     <div data-division="salt">
       <DivisionHero
