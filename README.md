@@ -67,3 +67,7 @@ node --experimental-strip-types scripts/verify-data.mjs   # integrity checks
 
 Sanity Studio is built in at `/studio`; setup and day-to-day use are in [docs/CMS.md](docs/CMS.md).
 `npm run cms:export` produces the import file, `npm run cms:verify` checks CMS ↔ local content parity.
+
+## Launch & handover (Phase 10)
+
+See [docs/HANDOVER.md](docs/HANDOVER.md). Redirects from the old sites are in [redirects.ts](redirects.ts); `npm run qa` checks a running site.

@@ -11,7 +11,8 @@
     "predev": "node scripts/copy-flags.mjs",
     "prebuild": "node scripts/copy-flags.mjs",
     "cms:export": "tsx scripts/sanity-export.ts",
-    "cms:verify": "tsx scripts/sanity-export.ts && tsx scripts/verify-cms.ts"
+    "cms:verify": "tsx scripts/sanity-export.ts && tsx scripts/verify-cms.ts",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

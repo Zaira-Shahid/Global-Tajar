@@ -116,7 +116,9 @@ export function Header() {
                 type="button"
                 aria-expanded={mega}
                 aria-controls="mega-products"
-                onClick={() => setMega((v) => !v)}
+                // Mouse / touch: hovering has already opened it, so a click must not toggle it shut (that made it
+                // impossible to open by tapping). Keyboard (Enter / Space, detail 0) toggles.
+                onClick={(e) => setMega((v) => (e.detail === 0 ? !v : true))}
                 onKeyDown={(e) => {
                   if (e.key === "ArrowDown") {
                     e.preventDefault();
