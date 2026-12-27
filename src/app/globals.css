@@ -1,5 +1,4 @@
 @import "tailwindcss";
-
 /* Global Tajar design tokens — see GLOBAL_TAJAR_BUILD_PLAN.md §2 */
 :root {
   --navy: #0f2a44;
@@ -11,6 +10,7 @@
   --leather: #7a4a2a;
   --rice: #5e7f3a;
   --salt: #d98c8c;
+  --honey: #d99a24;
   --whatsapp: #25d366;
 
   --radius-card: 14px;
@@ -28,6 +28,7 @@
   --color-leather: var(--leather);
   --color-rice: var(--rice);
   --color-salt: var(--salt);
+  --color-honey: var(--honey);
   --color-whatsapp: var(--whatsapp);
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -70,6 +71,7 @@ body {
 [data-division="leather"] { --accent: var(--leather); }
 [data-division="rice"] { --accent: var(--rice); }
 [data-division="salt"] { --accent: var(--salt); }
+[data-division="honey"] { --accent: var(--honey); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -153,6 +155,7 @@ body {
 [data-division="leather"] { --accent-text: #7a4a2a; }
 [data-division="rice"] { --accent-text: #3f5a24; }
 [data-division="salt"] { --accent-text: #9a4a4a; }
+[data-division="honey"] { --accent-text: #80500d; }
 
 @keyframes drawer-in {
   from { transform: translateX(100%); }

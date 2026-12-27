@@ -1,3 +1,4 @@
+
 import { local, shop } from "@/lib/images";
 
 export type NavLink = { label: string; href: string };
@@ -15,7 +16,7 @@ export const mainNav: NavLink[] = [
 ];
 
 export type Division = {
-  key: "leather" | "rice" | "salt";
+  key: "leather" | "rice" | "salt" | "honey";
   label: string;
   href: string;
   image: string;
@@ -72,6 +73,21 @@ export const divisions: Division[] = [
       { label: "Industrial Salt", href: "/salt/industrial-salt" },
     ],
   },
+  {
+    key: "honey",
+    label: "Natural Honey",
+    href: "/honey",
+    image: local("sidr-honey"),
+    blurb: "A selection of floral honey varieties for wholesale and export.",
+    links: [
+      { label: "Sidr (Beri) Honey", href: "/honey/sidr-honey" },
+      { label: "Acacia (Palosa) Honey", href: "/honey/acacia-honey" },
+      { label: "Wildflower Honey", href: "/honey/wildflower-honey" },
+      { label: "Wild Forest Honey", href: "/honey/wild-forest-honey" },
+      { label: "Orange Blossom Honey", href: "/honey/orange-blossom-honey" },
+      { label: "Mountain Honey", href: "/honey/mountain-honey" },
+    ],
+  },
 ];
 
 export const quickLinks: NavLink[] = [
@@ -88,9 +104,8 @@ export const quickLinks: NavLink[] = [
   { label: "Contact", href: "/contact" },
 ];
 
-// TODO(verify): show only certifications the client confirms (plan §Phase 2 #12).
+// TODO(verify): show only certifications the client confirms.
 export const certBadges = ["ISO 9001:2015", "SGS", "HACCP", "TDAP", "EXIM Bank"];
 
 /** Request the catalogue via the quote system until a real PDF is supplied. */
-// TODO(client-catalogue): replace with the PDF URL once the client provides it.
 export const catalogueHref = "/contact?request=catalogue";
