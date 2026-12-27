@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-export type Division = "Leather" | "Rice" | "Salt";
+export type Division = "Leather" | "Rice" | "Salt" | "Honey";
 export type InquiryItem = {
   id: string;
   name: string;
@@ -12,11 +12,23 @@ export type InquiryItem = {
 };
 
 /** Quantity unit per division (matches the quote form). */
-export const unitFor = (d: Division) => (d === "Leather" ? "pcs" : "MT");
-/** Starting quantity = the stated MOQ (leather 100 pcs/style, rice 5 MT, salt 1 MT). */
-export const defaultQty: Record<Division, number> = { Leather: 100, Rice: 5, Salt: 1 };
-export const divisionLabel: Record<Division, string> = { Leather: "Leather Goods", Rice: "Premium Rice", Salt: "Pink Himalayan Salt" };
+export const unitFor = (d: Division) =>
+  d === "Leather" ? "pcs" : d === "Honey" ? "kg" : "MT";
 
+/** Starting quantity per division. */
+export const defaultQty: Record<Division, number> = {
+  Leather: 100,
+  Rice: 5,
+  Salt: 1,
+  Honey: 1,
+};
+
+export const divisionLabel: Record<Division, string> = {
+  Leather: "Leather Goods",
+  Rice: "Premium Rice",
+  Salt: "Pink Himalayan Salt",
+  Honey: "Natural Honey",
+};
 type InquiryState = {
   items: InquiryItem[];
   open: boolean;

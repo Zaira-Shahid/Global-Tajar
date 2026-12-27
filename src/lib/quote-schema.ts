@@ -1,9 +1,9 @@
 import { z } from "zod";
 
 // Shared by the browser form and the API routes (brief §11.1).
-export const DIVISIONS = ["Leather Goods", "Premium Rice", "Pink Himalayan Salt"] as const;
+export const DIVISIONS = ["Leather Goods", "Premium Rice", "Pink Himalayan Salt", "Natural Honey"] as const;
 export const BUYER_TYPES = ["Importer", "Wholesaler", "Retailer", "Brand", "Other"] as const;
-export const UNITS = ["pcs", "MT", "containers"] as const;
+export const UNITS = ["pcs", "MT", "containers", "kg"] as const;
 export const SHIPPING_TERMS = ["FOB", "CIF", "EXW", "Not sure yet"] as const;
 
 /**
